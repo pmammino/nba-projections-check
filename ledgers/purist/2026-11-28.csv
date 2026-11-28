@@ -1,0 +1,9 @@
+date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-11-28,purist,morning,5668,Ryan Rollins,MIL,OKC,pra,betmgm,26.5,under,105.0,0.4878,0.4518,0.9323,0.4445,0.48050000000000004,,2,2.8155,1.0,93.8489,pending,,,,
+2026-11-28,purist,morning,6965,Nate Ament,MIL,OKC,pr,caesars,16.5,under,-105.0,0.5122,0.4762,0.9538,0.4416,0.47759999999999997,,5,2.8155,1.0,93.8489,pending,,,,
+2026-11-28,purist,morning,3884,Buddy Hield,CHI,IND,pra,hardrock,20.5,under,-105.0,0.5122,0.4797,0.9403,0.42810000000000004,0.4606,,4,2.8155,1.0,93.8489,pending,,,,
+2026-11-28,purist,morning,6550,VJ Edgecombe,PHI,HOU,pra,betmgm,27.5,under,100.0,0.5,0.4653,0.9243,0.4243,0.459,,2,2.8155,1.0,93.8489,pending,,,,
+2026-11-28,purist,morning,5679,Andrew Nembhard,IND,CHI,ra,hardrock,10.5,under,110.0,0.4762,0.4494,0.8873,0.41109999999999997,0.43789999999999996,,4,2.8155,1.0,93.8489,pending,,,,
+2026-11-28,purist,morning,5158,Tyrese Maxey,PHI,HOU,pa,fanduel,32.5,under,-106.0,0.5146,0.4808,0.9143,0.39970000000000006,0.4335,,5,2.8155,1.0,93.8489,pending,,,,
+2026-11-28,purist,morning,4801,Coby White,CHA,BKN,pra,betmgm,24.5,under,-105.0,0.5122,0.4797,0.8253,0.31310000000000004,0.3456,,7,2.8155,1.0,93.8489,pending,,,,
+2026-11-28,purist,morning,4806,Naz Reid,CHA,BKN,pra,betrivers,29.5,under,-110.0,0.5238,0.488,0.8028,0.2789999999999999,0.31479999999999997,0.5241,8,2.8155,1.0,93.8489,pending,,,,
