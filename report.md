@@ -1,18 +1,18 @@
 # NBA paper trading report
 
-_Updated 2026-11-28 22:01Z_
+_Updated 2026-11-29 11:55Z_
 
 ## Personas
 
 | persona | bets | settled | staked | pnl | roi |
 |---|---|---|---|---|---|
-| firehose | 2341 | 1823 | 2341.0 | -106.99 | -4.6% |
-| disciplined | 20 | 10 | 20.0 | +3.38 | +16.9% |
-| shopper | 20 | 10 | 20.0 | +3.82 | +19.1% |
-| kelly | 43 | 24 | 97.6 | -49.40 | -50.6% |
-| budget | 20 | 10 | 40.0 | +7.80 | +19.5% |
-| purist | 29 | 16 | 85.4 | -6.15 | -7.2% |
-| sharp | 19 | 10 | 19.0 | +5.32 | +28.0% |
+| firehose | 2341 | 2177 | 2341.0 | -138.49 | -5.9% |
+| disciplined | 20 | 15 | 20.0 | +4.01 | +20.0% |
+| shopper | 20 | 15 | 20.0 | +4.81 | +24.1% |
+| kelly | 43 | 35 | 97.6 | -56.73 | -58.1% |
+| budget | 20 | 15 | 40.0 | +9.63 | +24.1% |
+| purist | 29 | 24 | 85.4 | -6.16 | -7.2% |
+| sharp | 19 | 15 | 19.0 | +2.63 | +13.9% |
 
 Personas show what a strategy would have *felt* like. Only the filter table below, with
 far more bets, can say whether the simulator is real.
@@ -21,10 +21,10 @@ far more bets, can say whether the simulator is real.
 
 | preset | bets | settled | roi | ±2σ | verdict | CLV beat rate |
 |---|---|---|---|---|---|---|
-| Realistic | 2071 | 1599 | +0.1% | 5.0% | indistinguishable from zero | 27% (n=75) |
-| Sharp books | 44 | 30 | +21.2% | 34.4% | too few bets to call | 0% (n=2) |
-| Ladders | 8193 | 6448 | -20.4% | 5.4% | negative | 48% (n=192) |
-| Everything | 37468 | 31098 | -15.3% | 2.3% | negative | 23% (n=738) |
+| Realistic | 2071 | 1924 | -0.3% | 4.6% | indistinguishable from zero | 27% (n=75) |
+| Sharp books | 44 | 40 | +16.5% | 30.7% | too few bets to call | 0% (n=2) |
+| Ladders | 8193 | 7578 | -18.9% | 5.0% | negative | 48% (n=192) |
+| Everything | 37468 | 35468 | -14.9% | 2.2% | negative | 23% (n=738) |
 
 ## Is the feed's floor/ceiling calibrated?
 
@@ -33,17 +33,17 @@ for that stat (an over-tight band prices every long-shot over as value).
 
 | stat | n | below floor (real / exp) | above ceiling (real / exp) | inside band (real / exp) |
 |---|---|---|---|---|
-| ast | 384 | 6% / 7% | 17% / 18% | 77% / 75% |
-| blk | 384 | 0% / 0% | 15% / 15% | 85% / 85% |
-| dreb | 384 | 7% / 10% | 16% / 19% | 76% / 71% |
-| fga | 384 | 5% / 17% | 17% / 22% | 78% / 61% |
-| fgm | 384 | 4% / 11% | 16% / 20% | 80% / 69% |
-| fta | 384 | 11% / 6% | 18% / 18% | 71% / 76% |
-| ftm | 384 | 8% / 5% | 18% / 17% | 74% / 78% |
-| oreb | 384 | 1% / 1% | 21% / 15% | 78% / 83% |
-| pts | 384 | 3% / 14% | 19% / 23% | 78% / 63% |
-| reb | 384 | 4% / 12% | 18% / 21% | 77% / 67% |
-| stl | 384 | 0% / 0% | 15% / 15% | 84% / 85% |
-| threes | 384 | 6% / 4% | 14% / 15% | 80% / 82% |
-| threesa | 384 | 5% / 11% | 19% / 18% | 75% / 72% |
-| tov | 384 | 3% / 3% | 17% / 16% | 80% / 81% |
+| ast | 464 | 5% / 7% | 18% / 18% | 77% / 75% |
+| blk | 464 | 0% / 0% | 14% / 15% | 86% / 85% |
+| dreb | 464 | 7% / 10% | 16% / 19% | 77% / 71% |
+| fga | 464 | 5% / 17% | 17% / 22% | 78% / 61% |
+| fgm | 464 | 4% / 11% | 18% / 19% | 78% / 70% |
+| fta | 464 | 11% / 6% | 18% / 17% | 72% / 76% |
+| ftm | 464 | 8% / 5% | 18% / 17% | 74% / 78% |
+| oreb | 464 | 1% / 1% | 22% / 15% | 77% / 83% |
+| pts | 464 | 3% / 14% | 20% / 23% | 77% / 63% |
+| reb | 464 | 4% / 12% | 18% / 21% | 78% / 67% |
+| stl | 464 | 0% / 0% | 16% / 15% | 84% / 85% |
+| threes | 464 | 6% / 4% | 15% / 14% | 79% / 81% |
+| threesa | 464 | 6% / 11% | 19% / 18% | 74% / 72% |
+| tov | 464 | 3% / 3% | 16% / 16% | 81% / 81% |
