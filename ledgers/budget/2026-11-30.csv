@@ -1,0 +1,6 @@
+date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-11-30,budget,morning,4449,Kevin Huerter,DET,DEN,pra,draftkings,19.5,under,-103.0,0.5074,0.4756,0.8978,0.3904000000000001,0.4222,,5,2.2583,1.0,100.0,pending,,,,
+2026-11-30,budget,morning,5932,Ausar Thompson,DET,DEN,pra,betmgm,26.5,under,-110.0,0.5238,0.4899,0.8868,0.363,0.39690000000000003,0.5253,8,2.0998,1.0,100.0,pending,,,,
+2026-11-30,budget,morning,3186,Kyrie Irving,DAL,BOS,pa,draftkings,24.5,under,-104.0,0.5098,0.4776,0.8503,0.3404999999999999,0.3726999999999999,,7,1.9697,1.0,100.0,pending,,,,
+2026-11-30,budget,morning,5418,Day'Ron Sharpe,BKN,OKC,ra,fanduel,12.5,under,-104.0,0.5098,0.4759,0.8378,0.32799999999999996,0.3619,,7,1.8974,1.0,100.0,pending,,,,
+2026-11-30,budget,morning,5809,Victor Wembanyama,SAS,MIL,pr,draftkings,43.5,under,-113.0,0.5305,0.4969,0.8373,0.3068000000000001,0.34040000000000004,,7,1.7747,1.0,100.0,pending,,,,
