@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-11-30,sharp,morning,5932,Ausar Thompson,DET,DEN,pra,betmgm,26.5,under,-110.0,0.5238,0.4899,0.8868,0.363,0.39690000000000003,0.5253,8,1.0,1.0,100.0,pending,,,,
+2026-11-30,sharp,pregame,5932,Ausar Thompson,DET,DEN,pra,betmgm,26.5,under,-105.0,0.5122,0.4797,0.8868,0.37460000000000004,0.4071,0.5122,7,1.0,1.0,100.0,pending,,,,
+2026-11-30,sharp,pregame,6336,Daniss Jenkins,DET,DEN,pra,betrivers,27.5,under,-118.0,0.5413,0.503,0.8853,0.344,0.3823,0.5485,3,1.0,1.0,100.0,pending,,,,
+2026-11-30,sharp,pregame,5896,Brandon Miller,CHA,WAS,pra,betmgm,28.5,under,-105.0,0.5122,0.4797,0.7744,0.2622,0.29469999999999996,0.5192,7,1.0,1.0,100.0,pending,,,,
 2026-11-30,sharp,morning,5414,Herbert Jones,NOP,SAC,pts,betmgm,8.5,under,100.0,0.5,0.4653,0.7059,0.20589999999999997,0.24059999999999998,0.5,8,1.0,1.0,100.0,pending,,,,
 2026-11-30,sharp,morning,5728,Julian Champagnie,SAS,MIL,threes,draftkings,2.5,under,131.0,0.4329,0.4059,0.597,0.16409999999999997,0.1911,0.4581,8,1.0,1.0,100.0,pending,,,,
-2026-11-30,sharp,morning,5668,Ryan Rollins,MIL,SAS,pts,draftkings,11.5,under,100.0,0.5,0.4711,0.6314,0.13139999999999996,0.16029999999999994,0.504,8,1.0,1.0,100.0,pending,,,,
-2026-11-30,sharp,morning,6336,Daniss Jenkins,DET,DEN,reb,betmgm,3.5,under,100.0,0.5,0.4653,0.6244,0.12439999999999996,0.15909999999999996,0.5,8,1.0,1.0,100.0,pending,,,,

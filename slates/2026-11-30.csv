@@ -8,6 +8,7 @@ player_id,name,team
 3297,Anthony Davis,WAS
 3305,Harrison Barnes,SAS
 3356,Khris Middleton,WAS
+3445,Steven Adams,HOU
 3574,Julius Randle,BKN
 3575,Marcus Smart,HOU
 3577,Aaron Gordon,DEN
@@ -18,6 +19,7 @@ player_id,name,team
 3739,Tyus Jones,DEN
 3865,Domantas Sabonis,SAC
 3882,Jamal Murray,DEN
+3914,Caris LeVert,MIL
 3935,Fred VanVleet,HOU
 3952,Alex Caruso,OKC
 3977,Royce O'Neale,CHA
@@ -37,6 +39,7 @@ player_id,name,team
 4397,Marvin Bagley,DEN
 4412,Collin Sexton,LAL
 4426,Mitchell Robinson,BOS
+4433,Gary Trent,MIL
 4449,Kevin Huerter,DET
 4454,Grayson Allen,CHA
 4458,Jarred Vanderbilt,LAL
@@ -44,6 +47,7 @@ player_id,name,team
 4470,Duncan Robinson,DET
 4533,Jordan McLaughlin,SAS
 4588,Javonte Green,DET
+4631,Gabe Vincent,SAC
 4776,De'Andre Hunter,SAC
 4777,Zion Williamson,NOP
 4780,Tyler Herro,MIL
@@ -112,6 +116,7 @@ player_id,name,team
 5960,Jaime Jaquez,MIL
 5962,Marcus Sasser,DAL
 6050,Pete Nance,MIL
+6178,Elijah Harkless,DET
 6240,Alex Sarr,WAS
 6249,Zaccharie Risacher,DAL
 6250,Stephon Castle,SAS
@@ -161,5 +166,6 @@ player_id,name,team
 6982,Bennett Stirtz,OKC
 6983,Cameron Carr,LAL
 6984,Chris Cenac,BOS
+6993,Tarris Reed,SAS
 6999,Trevon Brazile,DEN
 7004,Emanuel Sharp,SAC
