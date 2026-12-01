@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
 2026-12-01,sharp,pregame,3456,Giannis Antetokounmpo,MIA,ATL,pra,betmgm,47.5,under,-115.0,0.5349,0.5,0.8698,0.3349,0.3698,0.5419,7,1.0,1.0,100.0,pending,,,,
 2026-12-01,sharp,morning,6562,Yaxel Lendeborg,GSW,UTA,threes,betmgm,1.5,under,-110.0,0.5238,0.4899,0.6774,0.15359999999999996,0.1875,0.5379,8,1.0,1.0,100.0,pending,,,,
+2026-12-01,sharp,pregame,5201,Immanuel Quickley,TOR,HOU,reb,draftkings,3.5,under,103.0,0.4926,0.4616,0.6454,0.1528,0.18379999999999996,0.4939,8,1.0,1.0,100.0,pending,,,,
 2026-12-01,sharp,pregame,4373,Anfernee Simons,PHI,MEM,threes,betmgm,2.5,under,-115.0,0.5349,0.5,0.6829,0.1479999999999999,0.18289999999999995,0.5399,8,1.0,1.0,100.0,pending,,,,
 2026-12-01,sharp,morning,5337,Ayo Dosunmu,MIN,POR,threes,betrivers,2.5,under,100.0,0.5,0.4646,0.6394,0.13939999999999997,0.17479999999999996,0.5101,8,1.0,1.0,100.0,pending,,,,
-2026-12-01,sharp,morning,4774,Ty Jerome,MEM,PHI,ast,betrivers,5.5,under,-137.0,0.5781,0.5387,0.6649,0.0868000000000001,0.1262000000000001,0.5905,8,1.0,1.0,100.0,pending,,,,
