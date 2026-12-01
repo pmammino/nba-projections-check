@@ -3,8 +3,8 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-11-30,kelly,morning,4375,Michael Porter Jr.,BKN,OKC,pts,draftkings,34.5,over,2000.0,0.0476,0.0445,0.1697,0.12209999999999999,0.12519999999999998,,6,1.2248,1.0,40.8253,pending,,,0.052007759557726005,0.0044
 2026-11-30,kelly,pregame,5338,Sam Hauser,BOS,DAL,reb,hardrock,8.5,over,2500.0,0.0385,0.036,0.1362,0.09769999999999998,0.10019999999999998,,2,1.0375,1.0,40.8253,pending,,,,
 2026-11-30,kelly,morning,4780,Tyler Herro,MIL,SAS,reb,draftkings,8.5,over,1780.0,0.0532,0.0497,0.1837,0.1305,0.134,,3,1.2248,1.0,40.8253,pending,,,0.06927917756343759,0.0161
-2026-11-30,kelly,morning,6931,Darius Acuff Jr.,SAC,NOP,pts,betmgm,39.5,over,1450.0,0.0645,0.0603,0.1987,0.13419999999999999,0.1384,,6,1.2248,1.0,40.8253,pending,,,,
-2026-11-30,kelly,morning,5699,Keegan Murray,SAC,NOP,pts,fanduel,24.5,over,1697.0,0.0556,0.052,0.1692,0.11359999999999999,0.1172,,6,1.2248,1.0,40.8253,pending,,,,
+2026-11-30,kelly,morning,6931,Darius Acuff Jr.,SAC,NOP,pts,betmgm,39.5,over,1450.0,0.0645,0.0603,0.1987,0.13419999999999999,0.1384,,6,1.2248,1.0,40.8253,pending,,,0.08900756564307964,0.0245
+2026-11-30,kelly,morning,5699,Keegan Murray,SAC,NOP,pts,fanduel,24.5,over,1697.0,0.0556,0.052,0.1692,0.11359999999999999,0.1172,,6,1.2248,1.0,40.8253,pending,,,0.08344459279038718,0.0278
 2026-11-30,kelly,morning,6268,Yves Missi,NOP,SAC,blk,fanduel,4.5,over,2497.0,0.0385,0.0356,0.1167,0.07819999999999999,0.0811,,3,0.83,1.0,40.8253,pending,,,,
 2026-11-30,kelly,pregame,4108,Jayson Tatum,BOS,DAL,pts,draftkings,44.5,over,1620.0,0.0581,0.0544,0.1747,0.1166,0.12029999999999999,,5,1.2248,1.0,40.8253,pending,,,0.058447756933148236,0.0003
 2026-11-30,kelly,pregame,3574,Julius Randle,BKN,OKC,pts,caesars,33.5,over,1300.0,0.0714,0.0668,0.2096,0.1382,0.1428,,1,1.2248,1.0,40.8253,pending,,,,
