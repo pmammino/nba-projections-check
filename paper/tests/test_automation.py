@@ -691,11 +691,13 @@ def test_publish_commits_only_when_something_changed_and_pushes(tmp_path):
     subprocess.run(["git", "init", "-q", "--bare", "-b", "paper-data", str(remote)], check=True)
     subprocess.run(["git", "init", "-q", "-b", "paper-data", str(work)], check=True)
     subprocess.run(["git", "-C", str(work), "remote", "add", "origin", str(remote)], check=True)
-    assert publish(work) is False                                          # empty: nothing to commit
+    assert publish(work) is True                                           # first push adds the no-deploy vercel.json
+    assert (work / "web" / "vercel.json").exists()
+    assert publish(work) is False                                          # nothing else: nothing to commit
     (work / "report.md").write_text("one")
     assert publish(work) is True
     assert publish(work) is False                                          # unchanged: no second commit
     (work / "report.md").write_text("two")
     assert publish(work) is True
     log = subprocess.run(["git", "-C", str(remote), "log", "--oneline", "paper-data"], capture_output=True, text=True).stdout
-    assert len(log.strip().splitlines()) == 2
+    assert len(log.strip().splitlines()) == 3
