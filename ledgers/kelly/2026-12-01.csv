@@ -8,6 +8,6 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-01,kelly,morning,5903,Taylor Hendricks,MEM,PHI,pts,fanduel,19.5,over,1698.0,0.0556,0.052,0.1642,0.10860000000000002,0.11220000000000002,,5,1.1735,1.0,40.8253,pending,,,0.07990713846037635,0.0243
 2026-12-01,kelly,morning,3018,James Harden,CLE,IND,pts,draftkings,34.5,over,1780.0,0.0532,0.0497,0.1542,0.101,0.10450000000000001,,6,1.0888,1.0,40.8253,pending,,,,
 2026-12-01,kelly,morning,5111,Tre Jones,CHI,NYK,pts,fanduel,19.5,over,1057.0,0.0864,0.0808,0.2346,0.1482,0.1538,,5,1.2248,1.0,40.8253,pending,,,0.09837678307919331,0.012
-2026-12-01,kelly,pregame,5287,Jonathan Kuminga,MIN,POR,pts,draftkings,24.5,over,1080.0,0.0847,0.0793,0.2246,0.1399,0.14529999999999998,,6,1.2248,1.0,40.8253,pending,,,,
+2026-12-01,kelly,pregame,5287,Jonathan Kuminga,MIN,POR,pts,draftkings,24.5,over,1080.0,0.0847,0.0793,0.2246,0.1399,0.14529999999999998,,6,1.2248,1.0,40.8253,pending,,,0.08496176720475784,0.0003
 2026-12-01,kelly,morning,3711,Devin Booker,PHX,LAC,pts,fanduel,39.5,over,1298.0,0.0715,0.0669,0.1892,0.11770000000000001,0.1223,,6,1.2248,1.0,40.8253,pending,,,0.07476635514018691,0.0033
 2026-12-01,kelly,morning,4383,Miles Bridges,PHX,LAC,reb,hardrock,12.5,over,2250.0,0.0426,0.0398,0.1122,0.0696,0.07239999999999999,,3,0.7424,1.0,40.8253,pending,,,0.05021209901673644,0.0076
