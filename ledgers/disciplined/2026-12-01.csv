@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-01,disciplined,morning,3572,Joel Embiid,PHI,MEM,pr,draftkings,32.5,under,-109.0,0.5215,0.4878,0.9683,0.4468000000000001,0.48050000000000004,,7,1.0,1.0,100.0,pending,,,0.5178338573163764,-0.0037
-2026-12-01,disciplined,morning,3580,Jusuf Nurkic,UTA,GSW,ra,draftkings,15.5,under,-112.0,0.5283,0.4939,0.9618,0.4335,0.4679,,6,1.0,1.0,100.0,pending,,,0.5085316599358314,-0.0198
-2026-12-01,disciplined,morning,5397,Bones Hyland,MIN,POR,pra,draftkings,19.5,under,-106.0,0.5146,0.4817,0.9348,0.4202,0.45309999999999995,,4,1.0,1.0,100.0,pending,,,0.5100545366036049,-0.0045
-2026-12-01,disciplined,morning,3870,Jakob Poeltl,TOR,HOU,pra,draftkings,20.5,under,-102.0,0.505,0.4753,0.9083,0.4033,0.433,,5,1.0,1.0,100.0,pending,,,,
-2026-12-01,disciplined,pregame,4761,Ja Morant,POR,MIN,pa,draftkings,25.5,under,-108.0,0.5192,0.4867,0.9218,0.40259999999999996,0.43509999999999993,,7,1.0,1.0,100.0,pending,,,,
+2026-12-01,disciplined,morning,3572,Joel Embiid,PHI,MEM,pr,draftkings,32.5,under,-109.0,0.5215,0.4878,0.9683,0.4468000000000001,0.48050000000000004,,7,1.0,1.0,100.0,won,25.0,0.9174,0.5178338573163764,-0.0037
+2026-12-01,disciplined,morning,3580,Jusuf Nurkic,UTA,GSW,ra,draftkings,15.5,under,-112.0,0.5283,0.4939,0.9618,0.4335,0.4679,,6,1.0,1.0,100.0,lost,16.0,-1.0,0.5085316599358314,-0.0198
+2026-12-01,disciplined,morning,5397,Bones Hyland,MIN,POR,pra,draftkings,19.5,under,-106.0,0.5146,0.4817,0.9348,0.4202,0.45309999999999995,,4,1.0,1.0,100.0,lost,29.0,-1.0,0.5100545366036049,-0.0045
+2026-12-01,disciplined,morning,3870,Jakob Poeltl,TOR,HOU,pra,draftkings,20.5,under,-102.0,0.505,0.4753,0.9083,0.4033,0.433,,5,1.0,1.0,100.0,lost,21.0,-1.0,,
+2026-12-01,disciplined,pregame,4761,Ja Morant,POR,MIN,pa,draftkings,25.5,under,-108.0,0.5192,0.4867,0.9218,0.40259999999999996,0.43509999999999993,,7,1.0,1.0,100.0,won,15.0,0.9259,,
