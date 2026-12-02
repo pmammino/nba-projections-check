@@ -13,6 +13,7 @@ player_id,name,team
 3572,Joel Embiid,PHI
 3574,Julius Randle,BKN
 3577,Aaron Gordon,DEN
+3586,Kyle Anderson,TOR
 3612,Nikola Jokic,DEN
 3614,Jordan Clarkson,NYK
 3711,Devin Booker,PHX
@@ -253,5 +254,6 @@ player_id,name,team
 6978,Christian Anderson,CHA
 6982,Bennett Stirtz,OKC
 6984,Chris Cenac,BOS
+6997,Braden Smith,IND
 6999,Trevon Brazile,DEN
 7004,Emanuel Sharp,SAC

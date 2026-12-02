@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-12-02,sharp,pregame,4159,John Collins,DET,MEM,threes,fanduel,1.5,over,200.0,0.3333,0.3147,0.4715,0.1382,0.1568,0.3336,8,1.0,1.0,100.0,pending,,,,
 2026-12-02,sharp,morning,5932,Ausar Thompson,DET,MEM,pts,betmgm,11.5,under,-111.0,0.5261,0.491,0.6534,0.12729999999999997,0.1624,0.5282,8,1.0,1.0,100.0,pending,,,,
 2026-12-02,sharp,morning,4781,PJ Washington,DAL,ORL,threes,betmgm,1.5,under,105.0,0.4878,0.4554,0.6119,0.12409999999999999,0.15649999999999997,0.4939,8,1.0,1.0,100.0,pending,,,,
 2026-12-02,sharp,morning,6546,Jeremiah Fears,NOP,LAL,pts,draftkings,16.5,under,-105.0,0.5122,0.4833,0.6309,0.11870000000000003,0.1476,0.5142,8,1.0,1.0,100.0,pending,,,,
 2026-12-02,sharp,morning,6548,Cooper Flagg,DAL,ORL,threes,fanduel,1.5,under,-102.0,0.505,0.4735,0.6189,0.1139,0.14540000000000003,0.5061,8,1.0,1.0,100.0,pending,,,,
-2026-12-02,sharp,morning,6931,Darius Acuff Jr.,SAC,PHX,pts,draftkings,25.5,under,-105.0,0.5122,0.4833,0.6199,0.10770000000000002,0.1366,0.5192,7,1.0,1.0,100.0,pending,,,,
