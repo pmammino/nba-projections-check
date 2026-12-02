@@ -60,6 +60,7 @@ player_id,name,team
 4412,Collin Sexton,LAL
 4414,Landry Shamet,NYK
 4426,Mitchell Robinson,BOS
+4433,Gary Trent,MIL
 4449,Kevin Huerter,DET
 4454,Grayson Allen,CHA
 4456,Jevon Carter,ORL
@@ -67,6 +68,7 @@ player_id,name,team
 4462,Kenrich Williams,OKC
 4470,Duncan Robinson,DET
 4533,Jordan McLaughlin,SAS
+4562,Jock Landale,ATL
 4588,Javonte Green,DET
 4631,Gabe Vincent,SAC
 4749,Darius Garland,LAC
@@ -177,6 +179,7 @@ player_id,name,team
 5960,Jaime Jaquez,MIL
 6034,Jalen Slawson,IND
 6050,Pete Nance,MIL
+6178,Elijah Harkless,DET
 6249,Zaccharie Risacher,DAL
 6253,PJ Hall,CHA
 6256,Nikola Topic,OKC
@@ -205,6 +208,7 @@ player_id,name,team
 6305,Jaylen Wells,MEM
 6323,Jamison Battle,TOR
 6336,Daniss Jenkins,DET
+6354,Tolu Smith,DET
 6378,RayJ Dennis,ATL
 6541,Derik Queen,NOP
 6542,Khaman Maluach,PHX
@@ -220,6 +224,7 @@ player_id,name,team
 6559,Egor Demin,BKN
 6560,Danny Wolf,BKN
 6567,Ryan Kalkbrenner,CHA
+6568,Chaz Lanier,DET
 6575,Walter Clayton,DAL
 6576,Joan Beringer,MIN
 6581,Javon Small,MEM
