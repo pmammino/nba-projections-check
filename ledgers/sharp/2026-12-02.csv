@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-02,sharp,pregame,3711,Devin Booker,PHX,SAC,pra,draftkings,36.5,under,-123.0,0.5516,0.5162,0.8208,0.2692,0.3046,0.5523,3,1.0,1.0,100.0,pending,,,,
+2026-12-02,sharp,pregame,3711,Devin Booker,PHX,SAC,pra,draftkings,36.5,under,-123.0,0.5516,0.5162,0.8208,0.2692,0.3046,0.5523,3,1.0,1.0,100.0,pending,,,0.5101214574898785,-0.0415
 2026-12-02,sharp,pregame,4777,Zion Williamson,NOP,LAL,pra,fanduel,31.5,under,-118.0,0.5413,0.5104,0.7989,0.25760000000000005,0.2885000000000001,0.5465,6,1.0,1.0,100.0,pending,,,0.5283645512270287,-0.0129
-2026-12-02,sharp,pregame,6552,Maxime Raynaud,SAC,PHX,reb,draftkings,4.5,under,-121.0,0.5475,0.5133,0.7869,0.23940000000000006,0.27360000000000007,0.5711,8,1.0,1.0,100.0,pending,,,,
+2026-12-02,sharp,pregame,6552,Maxime Raynaud,SAC,PHX,reb,draftkings,4.5,under,-121.0,0.5475,0.5133,0.7869,0.23940000000000006,0.27360000000000007,0.5711,8,1.0,1.0,100.0,pending,,,0.540791402051783,-0.0067
 2026-12-02,sharp,pregame,4801,Coby White,CHA,BOS,pra,betmgm,24.5,under,-125.0,0.5556,0.5203,0.7779,0.22230000000000005,0.25760000000000005,0.5592,6,1.0,1.0,100.0,pending,,,0.5327102803738317,-0.0229
 2026-12-02,sharp,pregame,3870,Jakob Poeltl,TOR,SAS,pts,betmgm,11.5,under,100.0,0.5,0.4653,0.6809,0.18089999999999995,0.21559999999999996,0.5323,8,1.0,1.0,100.0,pending,,,0.49345821333055007,-0.0065
