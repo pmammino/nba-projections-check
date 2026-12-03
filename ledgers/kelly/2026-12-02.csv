@@ -1,5 +1,5 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-02,kelly,morning,5896,Brandon Miller,CHA,BOS,pts,hardrock,34.5,over,2250.0,0.0426,0.0398,0.1737,0.1311,0.1339,,6,0.8559,1.0,28.5295,pending,,,,
+2026-12-02,kelly,morning,5896,Brandon Miller,CHA,BOS,pts,hardrock,34.5,over,2250.0,0.0426,0.0398,0.1737,0.1311,0.1339,,6,0.8559,1.0,28.5295,pending,,,0.0520367171075911,0.0094
 2026-12-02,kelly,morning,5287,Jonathan Kuminga,MIN,LAC,pts,hardrock,29.5,over,2250.0,0.0426,0.0398,0.1677,0.1251,0.12789999999999999,,6,0.8559,1.0,28.5295,pending,,,,
 2026-12-02,kelly,morning,4405,Jalen Brunson,NYK,MIL,pts,hardrock,44.5,over,2250.0,0.0426,0.0398,0.1652,0.12260000000000001,0.1254,,6,0.8559,1.0,28.5295,pending,,,,
 2026-12-02,kelly,morning,5336,Cade Cunningham,DET,MEM,pts,betmgm,29.5,over,1300.0,0.0714,0.0668,0.2726,0.2012,0.2058,,6,0.8559,1.0,28.5295,pending,,,,
