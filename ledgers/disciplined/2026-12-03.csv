@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-03,disciplined,morning,3580,Jusuf Nurkic,UTA,POR,ra,draftkings,14.5,under,101.0,0.4975,0.4665,0.9398,0.44229999999999997,0.47329999999999994,,7,1.0,1.0,100.0,pending,,,,
-2026-12-03,disciplined,morning,3884,Buddy Hield,CHI,CLE,pa,draftkings,15.5,under,-104.0,0.5098,0.4776,0.9083,0.39849999999999997,0.43069999999999997,,5,1.0,1.0,100.0,pending,,,,
-2026-12-03,disciplined,morning,4761,Ja Morant,POR,UTA,pra,draftkings,27.5,under,-111.0,0.5261,0.4948,0.8898,0.3637,0.395,,7,1.0,1.0,100.0,pending,,,,
-2026-12-03,disciplined,morning,5169,Jalen Smith,CHI,CLE,pra,draftkings,26.5,under,-109.0,0.5215,0.4888,0.8748,0.35330000000000006,0.386,,6,1.0,1.0,100.0,pending,,,,
-2026-12-03,disciplined,pregame,3456,Giannis Antetokounmpo,MIA,WAS,pr,draftkings,41.5,under,-114.0,0.5327,0.499,0.8693,0.3366,0.37029999999999996,,5,1.0,1.0,100.0,pending,,,,
+2026-12-03,disciplined,morning,3580,Jusuf Nurkic,UTA,POR,ra,draftkings,14.5,under,101.0,0.4975,0.4665,0.9333,0.4358,0.4668,,7,1.0,1.0,100.0,pending,,,,
+2026-12-03,disciplined,morning,3884,Buddy Hield,CHI,CLE,pa,draftkings,15.5,under,-104.0,0.5098,0.4776,0.9038,0.394,0.4262,,5,1.0,1.0,100.0,pending,,,,
+2026-12-03,disciplined,morning,4761,Ja Morant,POR,UTA,pra,draftkings,27.5,under,-111.0,0.5261,0.4948,0.8808,0.3547,0.386,,7,1.0,1.0,100.0,pending,,,,
+2026-12-03,disciplined,pregame,6989,Meleek Thomas,CLE,CHI,pa,draftkings,12.5,under,-113.0,0.5305,0.498,0.8813,0.3508,0.3833,,5,1.0,1.0,100.0,pending,,,,
+2026-12-03,disciplined,morning,5945,Bilal Coulibaly,WAS,MIA,pts,draftkings,6.5,under,-105.0,0.5122,0.4824,0.6784,0.16620000000000001,0.196,0.4808,7,1.0,1.0,100.0,pending,,,0.49286131089860197,-0.0193
