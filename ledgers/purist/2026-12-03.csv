@@ -1,7 +1,7 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-03,purist,morning,3580,Jusuf Nurkic,UTA,POR,ra,draftkings,14.5,under,101.0,0.4975,0.4665,0.9398,0.44229999999999997,0.47329999999999994,,7,2.8621,1.0,95.4044,pending,,,,
-2026-12-03,purist,morning,3884,Buddy Hield,CHI,CLE,pa,caesars,15.5,under,-104.0,0.5098,0.4751,0.9008,0.391,0.4257,,5,2.8621,1.0,95.4044,pending,,,0.4898785425101214,-0.0199
-2026-12-03,purist,pregame,3456,Giannis Antetokounmpo,MIA,WAS,pr,betmgm,42.5,under,-111.0,0.5261,0.491,0.8868,0.3607,0.39580000000000004,,3,2.8621,1.0,95.4044,pending,,,0.5160051216389245,-0.0101
-2026-12-03,purist,morning,5169,Jalen Smith,CHI,CLE,pa,caesars,17.5,under,-104.0,0.5098,0.4751,0.8708,0.361,0.3957,,4,2.8621,1.0,95.4044,pending,,,0.5101214574898785,0.0003
-2026-12-03,purist,morning,4761,Ja Morant,POR,UTA,pra,draftkings,27.5,under,-111.0,0.5261,0.4948,0.8798,0.3537,0.385,,7,2.8621,1.0,95.4044,pending,,,,
-2026-12-03,purist,pregame,3197,Klay Thompson,MIA,WAS,pa,draftkings,16.5,under,-120.0,0.5455,0.5101,0.8178,0.2723,0.3077,,4,2.8621,1.0,95.4044,pending,,,0.5257888584487621,-0.0197
+2026-12-03,purist,pregame,3580,Jusuf Nurkic,UTA,POR,pa,betmgm,14.5,under,115.0,0.4651,0.4335,0.9308,0.46569999999999995,0.49729999999999996,,5,2.8621,1.0,95.4044,pending,,,,
+2026-12-03,purist,pregame,4761,Ja Morant,POR,UTA,pra,caesars,27.5,under,-109.0,0.5215,0.4869,0.8848,0.36330000000000007,0.39790000000000003,0.4899,8,2.8621,1.0,95.4044,pending,,,,
+2026-12-03,purist,morning,3197,Klay Thompson,MIA,WAS,reb,betmgm,1.5,under,145.0,0.4082,0.3797,0.6759,0.26769999999999994,0.29619999999999996,,4,2.8621,1.0,95.4044,pending,,,0.3757745418005213,-0.0324
+2026-12-03,purist,morning,5722,Peyton Watson,CLE,CHI,reb,betmgm,4.5,under,105.0,0.4878,0.4554,0.7084,0.22060000000000002,0.253,0.4808,8,2.8621,1.0,95.4044,pending,,,0.4693877551020408,-0.0184
+2026-12-03,purist,morning,3456,Giannis Antetokounmpo,MIA,WAS,stl,hardrock,0.5,under,155.0,0.3922,0.3616,0.6064,0.21420000000000006,0.24480000000000007,,5,2.8621,1.0,95.4044,pending,,,0.31464174454828664,-0.0776
+2026-12-03,purist,morning,6277,Jaylon Tyson,CLE,CHI,ast,thescore,2.5,under,-120.0,0.5455,0.5101,0.7159,0.1704,0.20579999999999998,,7,2.8621,1.0,95.4044,pending,,,0.5666176400797615,0.0211

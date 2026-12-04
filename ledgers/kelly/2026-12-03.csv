@@ -1,10 +1,10 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-12-03,kelly,pregame,6924,Darryn Peterson,UTA,POR,reb,draftkings,9.5,over,1900.0,0.05,0.0468,0.1617,0.11170000000000001,0.1149,,5,0.8386,1.0,28.5295,pending,,,,
 2026-12-03,kelly,pregame,3018,James Harden,CLE,CHI,pts,draftkings,34.5,over,1840.0,0.0515,0.0482,0.1592,0.10770000000000002,0.11100000000000002,,6,0.8096,1.0,28.5295,pending,,,0.06230529595015574,0.0108
+2026-12-03,kelly,pregame,5899,Keyonte George,UTA,POR,reb,draftkings,7.5,over,1640.0,0.0575,0.0537,0.1657,0.10819999999999999,0.11199999999999999,,5,0.819,1.0,28.5295,pending,,,,
 2026-12-03,kelly,morning,3456,Giannis Antetokounmpo,MIA,WAS,pts,draftkings,44.5,over,1400.0,0.0667,0.0623,0.1817,0.115,0.1194,,6,0.8559,1.0,28.5295,pending,,,0.07189072609633354,0.0052
 2026-12-03,kelly,morning,4369,Trae Young,WAS,MIA,pts,fanduel,29.5,over,1496.0,0.0627,0.0586,0.1632,0.1005,0.10460000000000001,,6,0.765,1.0,28.5295,pending,,,0.06675567423230974,0.0041
 2026-12-03,kelly,pregame,3197,Klay Thompson,MIA,WAS,pts,fanduel,24.5,over,1057.0,0.0864,0.0808,0.2166,0.13019999999999998,0.13579999999999998,,6,0.8559,1.0,28.5295,pending,,,0.0916254352208173,0.0052
 2026-12-03,kelly,morning,5799,Sidy Cissoko,POR,UTA,reb,fanduel,7.5,over,1297.0,0.0716,0.0669,0.1777,0.1061,0.1108,,5,0.8152,1.0,28.5295,pending,,,,
-2026-12-03,kelly,morning,6924,Darryn Peterson,UTA,POR,reb,draftkings,8.5,over,1260.0,0.0735,0.0688,0.1802,0.1067,0.1114,,3,0.8212,1.0,28.5295,pending,,,,
 2026-12-03,kelly,pregame,5169,Jalen Smith,CHI,CLE,reb,hardrock,12.5,over,700.0,0.125,0.1169,0.3046,0.17959999999999998,0.18769999999999998,,6,0.8559,1.0,28.5295,pending,,,0.12461059190031151,-0.0004
 2026-12-03,kelly,pregame,5938,Matas Buzelis,CHI,CLE,reb,draftkings,9.5,over,1080.0,0.0847,0.0793,0.2001,0.1154,0.1208,,7,0.8559,1.0,28.5295,pending,,,0.1002389934044675,0.0155
-2026-12-03,kelly,morning,3029,Jrue Holiday,POR,UTA,pts,fanduel,24.5,over,1058.0,0.0864,0.0808,0.1902,0.1038,0.10940000000000001,,6,0.8107,1.0,28.5295,pending,,,,
