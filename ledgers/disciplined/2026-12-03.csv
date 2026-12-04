@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-03,disciplined,morning,3580,Jusuf Nurkic,UTA,POR,ra,draftkings,14.5,under,101.0,0.4975,0.4665,0.9398,0.44229999999999997,0.47329999999999994,,7,1.0,1.0,100.0,pending,,,,
-2026-12-03,disciplined,morning,4761,Ja Morant,POR,UTA,pra,draftkings,27.5,under,-111.0,0.5261,0.4948,0.8848,0.3587,0.39,,7,1.0,1.0,100.0,pending,,,,
+2026-12-03,disciplined,morning,3580,Jusuf Nurkic,UTA,POR,ra,draftkings,14.5,under,101.0,0.4975,0.4665,0.9443,0.44680000000000003,0.4778,,7,1.0,1.0,100.0,pending,,,0.47366327014861453,-0.0238
+2026-12-03,disciplined,morning,4761,Ja Morant,POR,UTA,pra,draftkings,27.5,under,-111.0,0.5261,0.4948,0.8773,0.35119999999999996,0.38249999999999995,,7,1.0,1.0,100.0,pending,,,0.4898785425101214,-0.0362
 2026-12-03,disciplined,morning,5722,Peyton Watson,CLE,CHI,reb,draftkings,4.5,under,-110.0,0.5238,0.4899,0.7084,0.1846,0.21850000000000003,0.4808,8,1.0,1.0,100.0,pending,,,0.4693877551020408,-0.0544
 2026-12-03,disciplined,morning,6277,Jaylon Tyson,CLE,CHI,ast,draftkings,2.5,under,-121.0,0.5475,0.5122,0.7159,0.1684,0.2037,,7,1.0,1.0,100.0,pending,,,0.5659383087406731,0.0184
 2026-12-03,disciplined,morning,5945,Bilal Coulibaly,WAS,MIA,pts,draftkings,6.5,under,-105.0,0.5122,0.4824,0.6784,0.16620000000000001,0.196,0.4808,7,1.0,1.0,100.0,pending,,,0.49286131089860197,-0.0193
