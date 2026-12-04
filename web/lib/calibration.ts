@@ -14,6 +14,16 @@
 
 export interface Cal {
   n: number; below: number; exp_below: number; above: number; exp_above: number; inside: number; exp_inside: number;
+  q_lo?: number; q_hi?: number;   // the percentiles the floor/ceiling were fitted as (default 25 / 75)
+}
+
+/** One line when the model has been told the feed's floor/ceiling is not a true 25th/75th percentile. */
+export function levelNote(c: Cal): string | null {
+  const moved = (q: number | undefined, d: number) => q !== undefined && Math.abs(q - d) > 0.005;
+  const parts: string[] = [];
+  if (moved(c.q_lo, 0.25)) parts.push(`the floor is priced as the ${Math.round(c.q_lo! * 100)}th percentile, not the 25th`);
+  if (moved(c.q_hi, 0.75)) parts.push(`the ceiling as the ${Math.round(c.q_hi! * 100)}th, not the 75th`);
+  return parts.length ? `Adjusted: results showed ${parts.join(" and ")}, so prices use that.` : null;
 }
 
 export type Frequency = "rare" | "ok" | "frequent";

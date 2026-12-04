@@ -78,16 +78,17 @@ PI_GRID = (0.0, 0.05, 0.1, 0.15, 0.2, 0.3, 0.4, 0.5, 0.6)
 _FIT_CACHE: dict = {}
 
 
-def fit_count(mean: float, lo: float, hi: float):
-    """-> (pmf, k, error). `lo`/`hi` are the published 25th/75th percentiles. Cached on
+def fit_count(mean: float, lo: float, hi: float, q_lo: float = 0.25, q_hi: float = 0.75):
+    """-> (pmf, k, error). `lo`/`hi` are the published floor/ceiling, treated as the `q_lo`/`q_hi`
+    quantiles (25th/75th unless levels.py has measured otherwise for the stat). Cached on
     the (rounded) inputs: a slate repeats the same fits at every capture."""
-    key = (round(float(mean), 6), float(lo), float(hi))
+    key = (round(float(mean), 6), float(lo), float(hi), round(float(q_lo), 4), round(float(q_hi), 4))
     if key not in _FIT_CACHE:
         _FIT_CACHE[key] = _fit_count(*key)
     return _FIT_CACHE[key]
 
 
-def _fit_count(mean: float, lo: float, hi: float):
+def _fit_count(mean: float, lo: float, hi: float, q_lo: float = 0.25, q_hi: float = 0.75):
     mean = max(float(mean), 0.0)
     n = _support(mean, hi)
     if mean <= 1e-12:
@@ -102,7 +103,7 @@ def _fit_count(mean: float, lo: float, hi: float):
         P[:, 0] += pi
         C = np.cumsum(P, axis=1)
         loss = np.zeros(len(K_GRID))
-        for target, q in ((0.25, lo), (0.75, hi)):
+        for target, q in ((q_lo, lo), (q_hi, hi)):
             q = min(int(round(q)), n)
             below = C[:, q - 1] if q >= 1 else np.zeros(len(K_GRID))
             loss += np.maximum(0.0, below - target) + np.maximum(0.0, target - C[:, q])

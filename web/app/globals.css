@@ -61,3 +61,4 @@ button.on { background: var(--accent); color: #fff; border-color: var(--accent);
 .card p { margin: 6px 0 0; font-size: 14px; }
 .cardhead { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 .cardtitle { font-weight: 600; margin-top: 6px; }
+.adjusted { font-size: 13px; color: var(--muted); border-top: 1px dashed var(--border); padding-top: 6px; }

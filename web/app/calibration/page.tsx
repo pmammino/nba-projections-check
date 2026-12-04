@@ -1,6 +1,6 @@
 import { getSummary } from "@/lib/data";
 import { label, pctPlain, STAT_LABEL } from "@/lib/format";
-import { assess, overall, MIN_GAMES, type Status } from "@/lib/calibration";
+import { assess, levelNote, overall, MIN_GAMES, type Status } from "@/lib/calibration";
 
 export const revalidate = 300;
 
@@ -49,6 +49,7 @@ export default async function Calibration() {
                   <div className="cardtitle">{a.title}</div>
                   <p>{a.summary}</p>
                   <p className="muted">{a.action}</p>
+                  {levelNote(c) && <p className="adjusted">{levelNote(c)}</p>}
                 </div>
               );
             })}
@@ -87,6 +88,10 @@ export default async function Calibration() {
             they are. The same logic applies at the ceiling, mirrored.</p>
             <p><strong>Both too rare</strong> is “too cautious”: harmless but blurry. <strong>Both too common</strong> is
             the dangerous one, a model more sure of itself than it should be.</p>
+            <p><strong>Self-correcting.</strong> RotoWire calls the floor a 25th percentile, but graded games showed that
+            for points, rebounds and field goals it behaves more like a 10th. The system now measures this for each stat
+            from the results it has graded, and prices using the measured level (shown on the card as “Adjusted”). The
+            check above is against those adjusted prices.</p>
             <p><strong>What this does not tell you.</strong> It checks the shape of the model's predictions, not whether
             it beats the betting market. The Overview and Paper pages answer that. A stat can look healthy here and still
             lose money, or look off here and still win.</p>

@@ -51,7 +51,7 @@ export interface SiteSummary {
   personas: PersonaSummary[]; presets: PresetSummary[]; latestDate: string | null;
   today: Record<string, string | number | null>[];
   calibration: Record<string, { n: number; below: number; exp_below: number; above: number; exp_above: number;
-                                inside: number; exp_inside: number }>;
+                                inside: number; exp_inside: number; q_lo?: number; q_hi?: number }>;
   defaults: Filters;
 }
 

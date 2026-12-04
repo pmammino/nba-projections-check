@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { MIN_GAMES, assess, overall, tolerance, type Cal } from "./calibration";
+import { MIN_GAMES, assess, levelNote, overall, tolerance, type Cal } from "./calibration";
 
 const cal = (over: Partial<Cal> = {}): Cal => ({
   n: 600, below: 0.12, exp_below: 0.12, above: 0.2, exp_above: 0.2, inside: 0.68, exp_inside: 0.68, ...over,
@@ -79,5 +79,13 @@ describe("overall", () => {
     expect(o.status).toBe("ok");
     expect(o.detail).toMatch(/not whether it beats the betting market/);
     expect(o.counts.early).toBe(1);
+  });
+});
+
+describe("levelNote", () => {
+  it("says nothing at 25/75 and explains an adjusted floor", () => {
+    expect(levelNote(cal())).toBeNull();
+    expect(levelNote(cal({ q_lo: 0.25, q_hi: 0.75 }))).toBeNull();
+    expect(levelNote(cal({ q_lo: 0.091 }))).toMatch(/floor is priced as the 9th percentile, not the 25th/);
   });
 });

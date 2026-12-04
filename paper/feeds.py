@@ -195,8 +195,10 @@ class FeedBook:
     a distribution fitted to (mean, floor, ceiling). `supports()` is False for the combo
     markets: three marginals cannot price a sum."""
 
-    def __init__(self, snap, n=dist.N_DRAWS):
+    def __init__(self, snap, n=dist.N_DRAWS, levels=None):
+        """`levels`: {stat: (q_lo, q_hi)}, the percentiles the floor/ceiling really sit at (levels.py)."""
         self.snap, self.n, self._cache, self._fit = snap, n, {}, {}
+        self.levels = levels or {}
         self.col = {pid: i for i, pid in enumerate(snap)}
 
     def supports(self, stat) -> bool:
@@ -219,7 +221,7 @@ class FeedBook:
             elif stat in PROB_STATS:
                 self._fit[key] = (np.array([1 - m, m]), None, 0.0)
             else:
-                self._fit[key] = dist.fit_count(m, lo, hi)
+                self._fit[key] = dist.fit_count(m, lo, hi, *self.levels.get(stat, (0.25, 0.75)))
         return self._fit[key]
 
     def draws(self, player_id, stat):
@@ -237,20 +239,21 @@ class FeedBook:
         return self.has(player_id) and self.fit(player_id, stat) is not None
 
 
-def calibration(root, dates, slot="morning"):
+def calibration(root, dates, slot="morning", levels=None):
     """Does the feed's floor/ceiling mean what it says? Per stat: how often the actual
     fell below the floor / above the ceiling, against what the FITTED distribution says
     should happen, and the share inside the band. For integer stats the band holds >= 50%,
     so compare realised with expected, not with 0.50. This is the first thing to read
     before trusting a price: an over-tight band prices every long-shot over as value."""
-    from . import store
+    from . import levels as levels_mod, store
     from .markets import STAT_DEFS, stat_actual
+    levels = levels_mod.load(root) if levels is None else levels
     acc = {}
     for d in dates:
         snap, act = load_snapshot(root, d, slot), store.load_actuals(root, d)
         if not snap or not act:
             continue
-        book = FeedBook(snap)
+        book = FeedBook(snap, levels=levels)
         by = {a["player_id"]: a for a in act}
         for pid in snap:
             box = by.get(pid)
@@ -280,5 +283,6 @@ def calibration(root, dates, slot="morning"):
         n = a["n"]
         out[stat] = {"n": n, "below": a["below"] / n, "exp_below": a["e_below"] / n,
                      "above": a["above"] / n, "exp_above": a["e_above"] / n,
-                     "inside": a["inside"] / n, "exp_inside": a["e_inside"] / n}
+                     "inside": a["inside"] / n, "exp_inside": a["e_inside"] / n,
+                     "q_lo": levels.get(stat, (0.25, 0.75))[0], "q_hi": levels.get(stat, (0.25, 0.75))[1]}
     return out
