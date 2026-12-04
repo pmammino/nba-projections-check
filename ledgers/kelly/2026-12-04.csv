@@ -1,7 +1,7 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-04,kelly,morning,5158,Tyrese Maxey,PHI,ATL,pts,draftkings,39.5,over,1680.0,0.0562,0.0525,0.1692,0.11299999999999999,0.1167,,6,0.8541,1.0,28.5295,pending,,,,
+2026-12-04,kelly,pregame,5158,Tyrese Maxey,PHI,ATL,pts,draftkings,39.5,over,1820.0,0.0521,0.0487,0.1687,0.11659999999999998,0.12,,6,0.8559,1.0,28.5295,pending,,,,
 2026-12-04,kelly,morning,6971,Morez Johnson Jr.,DAL,SAS,reb,caesars,7.5,over,750.0,0.1176,0.11,0.3111,0.1935,0.2011,,6,0.8559,1.0,28.5295,pending,,,,
+2026-12-04,kelly,pregame,6550,VJ Edgecombe,PHI,ATL,pts,fanduel,24.5,over,1298.0,0.0715,0.0669,0.1812,0.1097,0.1143,,6,0.8425,1.0,28.5295,pending,,,,
 2026-12-04,kelly,morning,6250,Stephon Castle,SAS,DAL,pts,draftkings,29.5,over,1400.0,0.0667,0.0623,0.1652,0.09850000000000002,0.10290000000000002,,6,0.753,1.0,28.5295,pending,,,,
 2026-12-04,kelly,morning,5809,Victor Wembanyama,SAS,DAL,pts,fanduel,44.5,over,1297.0,0.0716,0.0669,0.1717,0.1001,0.10479999999999999,,6,0.7691,1.0,28.5295,pending,,,,
-2026-12-04,kelly,morning,5385,Dyson Daniels,ATL,PHI,reb,draftkings,13.5,over,1020.0,0.0893,0.0835,0.2021,0.1128,0.1186,,6,0.8559,1.0,28.5295,pending,,,,
-2026-12-04,kelly,morning,5329,Jalen Johnson,ATL,PHI,pts,thescore,34.5,over,1000.0,0.0909,0.085,0.2001,0.1092,0.1151,,6,0.8559,1.0,28.5295,pending,,,,
+2026-12-04,kelly,pregame,5385,Dyson Daniels,ATL,PHI,reb,fanduel,13.5,over,1059.0,0.0863,0.0807,0.2021,0.1158,0.12140000000000001,,6,0.8559,1.0,28.5295,pending,,,,

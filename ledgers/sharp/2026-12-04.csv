@@ -1,5 +1,5 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
 2026-12-04,sharp,morning,5670,Dominick Barlow,PHI,ATL,pts,betrivers,9.5,under,-110.0,0.5238,0.488,0.7559,0.23209999999999997,0.2679,0.5371,8,1.0,1.0,100.0,pending,,,,
 2026-12-04,sharp,morning,5204,Naji Marshall,DAL,SAS,pts,draftkings,10.5,under,-102.0,0.505,0.4761,0.6714,0.1664,0.19529999999999997,0.5061,8,1.0,1.0,100.0,pending,,,,
-2026-12-04,sharp,morning,2344,LeBron James,PHI,ATL,ast,betrivers,7.5,under,-103.0,0.5074,0.4714,0.6324,0.125,0.16099999999999998,0.5302,8,1.0,1.0,100.0,pending,,,,
+2026-12-04,sharp,pregame,5385,Dyson Daniels,ATL,PHI,pts,betmgm,10.5,under,100.0,0.5,0.4653,0.6264,0.12639999999999996,0.16109999999999997,0.502,8,1.0,1.0,100.0,pending,,,,
 2026-12-04,sharp,morning,6548,Cooper Flagg,DAL,SAS,ast,fanduel,6.5,under,-102.0,0.505,0.4718,0.569,0.06399999999999995,0.09719999999999995,0.5061,7,1.0,1.0,100.0,pending,,,,
