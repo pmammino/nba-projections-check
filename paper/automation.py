@@ -361,6 +361,7 @@ def auto(root, client, now=None, overrides=None, log=print, n_sims=2000, session
                         log(f"  {slot}: {s['fixtures']} fixtures, {s['matched']}/{s['quotes']} quotes matched"
                             + (f", {len(s['unmatched'])} players unmatched" if s["unmatched"] else ""))
     step("grade", lambda: grade_pending(root, client, log))
+    step("levels", lambda: __import__("paper.levels", fromlist=["refit"]).refit(root, log))
     step("report", lambda: write_report(root))
     step("export site data", lambda: __import__("paper.export", fromlist=["export_site"]).export_site(root))
     return errors
