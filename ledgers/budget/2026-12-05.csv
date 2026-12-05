@@ -1,0 +1,5 @@
+date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-12-05,budget,morning,5152,Deni Avdija,POR,MEM,pa,caesars,31.5,under,-102.0,0.505,0.4735,0.9013,0.3963,0.4278,,6,2.5907,1.0,100.0,pending,,,,
+2026-12-05,budget,morning,4761,Ja Morant,POR,MEM,pra,thescore,27.5,under,-105.0,0.5122,0.4797,0.8973,0.3851,0.41759999999999997,,5,2.5175,1.0,100.0,pending,,,,
+2026-12-05,budget,morning,5932,Ausar Thompson,DET,BOS,ra,fanduel,12.5,under,106.0,0.4854,0.4542,0.8648,0.3794,0.4106,,7,2.4802,1.0,100.0,pending,,,,
+2026-12-05,budget,morning,5291,Isaiah Joe,DET,BOS,ra,draftkings,5.5,under,111.0,0.4739,0.4433,0.8428,0.3689,0.39949999999999997,,2,2.4116,1.0,100.0,pending,,,,

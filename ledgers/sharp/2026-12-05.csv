@@ -1,0 +1,3 @@
+date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-12-05,sharp,morning,5124,Paul Reed,DET,BOS,pts,draftkings,9.5,over,-105.0,0.5122,0.4824,0.6389,0.12670000000000003,0.15650000000000003,0.5371,8,1.0,1.0,100.0,pending,,,,
+2026-12-05,sharp,morning,4108,Jayson Tatum,BOS,DET,threes,draftkings,2.5,under,119.0,0.4566,0.429,0.5715,0.1149,0.14250000000000002,0.4581,8,1.0,1.0,100.0,pending,,,,
