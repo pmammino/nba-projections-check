@@ -1,5 +1,5 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-04,purist,morning,3572,Joel Embiid,PHI,ATL,pra,betmgm,38.5,under,-105.0,0.5122,0.4797,0.9823,0.47009999999999996,0.5025999999999999,,4,2.8621,1.0,95.4044,pending,,,0.5,-0.0122
-2026-12-04,purist,morning,5329,Jalen Johnson,ATL,PHI,pra,draftkings,40.5,under,-109.0,0.5215,0.4878,0.9183,0.39680000000000004,0.4305,,6,2.8621,1.0,95.4044,pending,,,0.5191613936020822,-0.0023
-2026-12-04,purist,morning,3186,Kyrie Irving,DAL,SAS,pra,betmgm,31.5,under,-105.0,0.5122,0.4797,0.8638,0.3516,0.3841,0.5061,8,2.8621,1.0,95.4044,pending,,,,
-2026-12-04,purist,morning,5809,Victor Wembanyama,SAS,DAL,pr,betmgm,43.5,under,-110.0,0.5238,0.4899,0.8618,0.33799999999999997,0.3719,,3,2.8621,1.0,95.4044,pending,,,,
+2026-12-04,purist,morning,3186,Kyrie Irving,DAL,SAS,pra,betmgm,31.5,under,-105.0,0.5122,0.4797,0.8623,0.35009999999999997,0.38259999999999994,0.5061,8,2.8621,1.0,95.4044,pending,,,,
+2026-12-04,purist,pregame,4781,PJ Washington,DAL,SAS,pra,caesars,21.5,under,-110.0,0.5238,0.488,0.8608,0.33699999999999997,0.3728,,6,2.8621,1.0,95.4044,pending,,,,
+2026-12-04,purist,morning,5670,Dominick Barlow,PHI,ATL,pts,betrivers,9.5,under,-110.0,0.5238,0.488,0.7559,0.23209999999999997,0.2679,0.5371,8,2.8621,1.0,95.4044,pending,,,0.5549621717846017,0.0312
+2026-12-04,purist,morning,4373,Anfernee Simons,PHI,ATL,reb,thescore,1.5,under,120.0,0.4545,0.4248,0.6764,0.2219,0.2516,,4,2.8621,1.0,95.4044,pending,,,0.49610232998837167,0.0416
