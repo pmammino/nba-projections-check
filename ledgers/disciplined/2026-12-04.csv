@@ -1,5 +1,5 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-04,disciplined,morning,3186,Kyrie Irving,DAL,SAS,pra,draftkings,31.5,under,-106.0,0.5146,0.4817,0.8623,0.3477,0.38059999999999994,0.5061,8,1.0,1.0,100.0,pending,,,,
-2026-12-04,disciplined,pregame,4781,PJ Washington,DAL,SAS,pr,draftkings,19.5,under,-105.0,0.5122,0.4797,0.8398,0.3276,0.3601,,7,1.0,1.0,100.0,pending,,,,
+2026-12-04,disciplined,morning,3186,Kyrie Irving,DAL,SAS,pra,draftkings,31.5,under,-106.0,0.5146,0.4817,0.8563,0.3417,0.37459999999999993,0.5061,8,1.0,1.0,100.0,pending,,,0.5266101206919408,0.012
+2026-12-04,disciplined,pregame,4781,PJ Washington,DAL,SAS,pr,draftkings,19.5,under,-105.0,0.5122,0.4797,0.8303,0.31810000000000005,0.3506,,7,1.0,1.0,100.0,pending,,,0.4799619889671055,-0.0322
 2026-12-04,disciplined,pregame,3450,Kentavious Caldwell-Pope,PHI,ATL,pts,draftkings,7.5,over,252.0,0.2841,0.2657,0.5255,0.24139999999999995,0.2598,,4,1.0,1.0,100.0,pending,,,0.27089259108763375,-0.0132
 2026-12-04,disciplined,pregame,5670,Dominick Barlow,PHI,ATL,pts,draftkings,8.5,under,-102.0,0.505,0.4761,0.7264,0.22140000000000004,0.2503,,6,1.0,1.0,100.0,pending,,,0.47796390973582303,-0.027
