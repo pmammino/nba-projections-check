@@ -21,6 +21,7 @@ player_id,name,team
 3739,Tyus Jones,DEN
 3741,Karl-Anthony Towns,NYK
 3854,Kris Dunn,LAC
+3856,Dejounte Murray,PHX
 3861,Brandon Ingram,LAC
 3865,Domantas Sabonis,SAC
 3882,Jamal Murray,DEN
@@ -56,6 +57,7 @@ player_id,name,team
 4458,Jarred Vanderbilt,LAL
 4462,Kenrich Williams,OKC
 4599,Jae'Sean Tate,HOU
+4631,Gabe Vincent,SAC
 4749,Darius Garland,LAC
 4771,Jaxson Hayes,UTA
 4773,Kevin Porter,ORL
@@ -73,6 +75,7 @@ player_id,name,team
 5254,Sam Merrill,CLE
 5270,Alpha Diallo,DEN
 5287,Jonathan Kuminga,MIN
+5309,Anthony Gill,WAS
 5334,Austin Reaves,LAL
 5337,Ayo Dosunmu,MIN
 5341,Sandro Mamukelashvili,LAL
@@ -137,6 +140,7 @@ player_id,name,team
 6545,Jase Richardson,ORL
 6547,Nique Clifford,OKC
 6551,Ace Bailey,UTA
+6552,Maxime Raynaud,SAC
 6557,Kasparas Jakucionis,MIL
 6569,Tyrese Proctor,CLE
 6576,Joan Beringer,MIN
