@@ -1,5 +1,5 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-06,sharp,pregame,5668,Ryan Rollins,MIL,UTA,ast,betrivers,5.5,under,-120.0,0.5455,0.5069,0.7959,0.25040000000000007,0.28900000000000003,0.5458,8,1.0,1.0,100.0,pending,,,,
+2026-12-06,sharp,pregame,5668,Ryan Rollins,MIL,UTA,ast,betrivers,5.5,under,-120.0,0.5455,0.5069,0.7959,0.25040000000000007,0.28900000000000003,0.5458,8,1.0,1.0,100.0,pending,,,0.550106011658918,0.0046
 2026-12-06,sharp,morning,4749,Darius Garland,LAC,MIN,reb,betrivers,2.5,under,-118.0,0.5413,0.504,0.7749,0.23360000000000003,0.27090000000000003,0.5419,8,1.0,1.0,100.0,pending,,,,
 2026-12-06,sharp,pregame,5379,Jalen Suggs,ORL,CLE,threes,betrivers,1.5,under,130.0,0.4348,0.4049,0.6154,0.18059999999999993,0.21049999999999996,0.4433,8,1.0,1.0,100.0,pending,,,,
 2026-12-06,sharp,morning,4387,Shai Gilgeous-Alexander,OKC,LAL,ast,betrivers,6.5,under,-117.0,0.5392,0.502,0.6989,0.15969999999999995,0.19689999999999996,0.5458,8,1.0,1.0,100.0,pending,,,,
