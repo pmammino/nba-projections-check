@@ -1,7 +1,7 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
 2026-12-05,kelly,morning,5799,Sidy Cissoko,POR,MEM,pts,fanduel,14.5,over,1058.0,0.0864,0.0808,0.1987,0.11229999999999998,0.11789999999999999,,5,0.7109,1.0,23.6953,pending,,,,
-2026-12-05,kelly,morning,4159,John Collins,DET,BOS,reb,betmgm,9.5,over,950.0,0.0952,0.0891,0.2076,0.1124,0.11850000000000001,,6,0.7109,1.0,23.6953,pending,,,,
+2026-12-05,kelly,morning,4159,John Collins,DET,BOS,reb,betmgm,9.5,over,950.0,0.0952,0.0891,0.2076,0.1124,0.11850000000000001,,6,0.7109,1.0,23.6953,pending,,,0.10384215991692625,0.0086
 2026-12-05,kelly,morning,5137,Isaiah Stewart,MEM,POR,pts,fanduel,16.5,over,846.0,0.1057,0.0989,0.2276,0.1219,0.12869999999999998,,2,0.7109,1.0,23.6953,pending,,,,
 2026-12-05,kelly,morning,4774,Ty Jerome,MEM,POR,pts,betmgm,34.5,over,1300.0,0.0714,0.0668,0.1487,0.0773,0.0819,,6,0.493,1.0,23.6953,pending,,,,
-2026-12-05,kelly,pregame,5124,Paul Reed,DET,BOS,pts,fanduel,14.5,over,437.0,0.1862,0.1742,0.3786,0.1924,0.2044,,6,0.7109,1.0,23.6953,pending,,,,
-2026-12-05,kelly,morning,5932,Ausar Thompson,DET,BOS,reb,draftkings,12.5,over,1060.0,0.0862,0.0806,0.1697,0.08349999999999999,0.08909999999999998,,5,0.5413,1.0,23.6953,pending,,,,
+2026-12-05,kelly,pregame,5124,Paul Reed,DET,BOS,pts,fanduel,14.5,over,437.0,0.1862,0.1742,0.3786,0.1924,0.2044,,6,0.7109,1.0,23.6953,pending,,,0.20768431983385252,0.0215
+2026-12-05,kelly,morning,5932,Ausar Thompson,DET,BOS,reb,draftkings,12.5,over,1060.0,0.0862,0.0807,0.1697,0.08349999999999999,0.089,,5,0.5413,1.0,23.6953,pending,,,0.09345794392523363,0.0073
