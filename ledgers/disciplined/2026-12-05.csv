@@ -1,5 +1,5 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-05,disciplined,pregame,4761,Ja Morant,POR,MEM,pa,draftkings,25.5,under,-103.0,0.5074,0.4756,0.9108,0.4034000000000001,0.43520000000000003,,4,1.0,1.0,100.0,pending,,,,
-2026-12-05,disciplined,pregame,5799,Sidy Cissoko,POR,MEM,ra,draftkings,5.5,under,111.0,0.4739,0.444,0.8753,0.4014,0.43129999999999996,,6,1.0,1.0,100.0,pending,,,,
+2026-12-05,disciplined,pregame,4761,Ja Morant,POR,MEM,pa,draftkings,25.5,under,-103.0,0.5074,0.4756,0.9108,0.4034000000000001,0.43520000000000003,,4,1.0,1.0,100.0,pending,,,0.4748455476710096,-0.0326
+2026-12-05,disciplined,pregame,5799,Sidy Cissoko,POR,MEM,ra,draftkings,5.5,under,111.0,0.4739,0.444,0.8753,0.4014,0.43129999999999996,,6,1.0,1.0,100.0,pending,,,0.44574961542782154,-0.0282
 2026-12-05,disciplined,morning,4159,John Collins,DET,BOS,pts,draftkings,14.5,over,284.0,0.2604,0.2435,0.486,0.22559999999999997,0.2425,,6,1.0,1.0,100.0,pending,,,0.2427479062993081,-0.0177
 2026-12-05,disciplined,morning,5124,Paul Reed,DET,BOS,pts,draftkings,14.5,over,399.0,0.2004,0.1874,0.3796,0.1792,0.19219999999999998,,6,1.0,1.0,100.0,pending,,,0.19073049780659923,-0.0097
