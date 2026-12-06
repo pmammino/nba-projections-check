@@ -1,0 +1,6 @@
+date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-12-06,sharp,morning,4749,Darius Garland,LAC,MIN,reb,betrivers,2.5,under,-118.0,0.5413,0.504,0.7749,0.23360000000000003,0.27090000000000003,0.5419,8,1.0,1.0,100.0,pending,,,,
+2026-12-06,sharp,morning,4387,Shai Gilgeous-Alexander,OKC,LAL,ast,betrivers,6.5,under,-117.0,0.5392,0.502,0.6989,0.15969999999999995,0.19689999999999996,0.5458,8,1.0,1.0,100.0,pending,,,,
+2026-12-06,sharp,morning,5221,Jaden McDaniels,MIN,LAC,threes,betmgm,1.5,under,115.0,0.4651,0.4335,0.6184,0.15329999999999994,0.18489999999999995,0.4808,8,1.0,1.0,100.0,pending,,,,
+2026-12-06,sharp,morning,3580,Jusuf Nurkic,UTA,MIL,ast,hardrock,6.5,under,-155.0,0.6078,0.5721,0.7404,0.13259999999999994,0.1682999999999999,0.6214,7,1.0,1.0,100.0,pending,,,,
+2026-12-06,sharp,morning,3865,Domantas Sabonis,SAC,DEN,pts,betrivers,13.5,over,-109.0,0.5215,0.4851,0.6464,0.12490000000000001,0.1613,0.5232,8,1.0,1.0,100.0,pending,,,,
