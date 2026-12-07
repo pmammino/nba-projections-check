@@ -1,9 +1,9 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-07,purist,pregame,3014,Stephen Curry,GSW,NOP,pa,draftkings,26.5,under,-109.0,0.5215,0.4878,0.8973,0.3758,0.4095,,7,3.0391,1.0,101.3045,pending,,,,
-2026-12-07,purist,pregame,3870,Jakob Poeltl,TOR,CHA,pra,betmgm,18.5,under,-105.0,0.5122,0.4754,0.8638,0.3516,0.3884,,6,3.0391,1.0,101.3045,pending,,,,
-2026-12-07,purist,morning,3922,Pascal Siakam,IND,MIA,pra,betmgm,33.5,under,-111.0,0.5261,0.491,0.8658,0.3397,0.3748,0.5142,8,3.0391,1.0,101.3045,pending,,,,
-2026-12-07,purist,pregame,3456,Giannis Antetokounmpo,MIA,IND,pr,betmgm,40.5,under,-105.0,0.5122,0.4797,0.8463,0.33410000000000006,0.36660000000000004,,5,3.0391,1.0,101.3045,pending,,,,
-2026-12-07,purist,morning,4454,Grayson Allen,CHA,TOR,ra,hardrock,5.5,under,110.0,0.4762,0.4494,0.7719,0.2957,0.3225,,5,3.0391,1.0,101.3045,pending,,,,
+2026-12-07,purist,morning,3884,Buddy Hield,CHI,BKN,ra,fanduel,6.5,under,110.0,0.4762,0.4452,0.9033,0.4271,0.4581,,7,3.0391,1.0,101.3045,pending,,,,
+2026-12-07,purist,pregame,3014,Stephen Curry,GSW,NOP,pa,draftkings,26.5,under,-109.0,0.5215,0.4878,0.9068,0.3853000000000001,0.41900000000000004,,7,3.0391,1.0,101.3045,pending,,,,
+2026-12-07,purist,morning,5169,Jalen Smith,CHI,BKN,pa,thescore,17.5,under,-105.0,0.5122,0.4797,0.8863,0.3741,0.40659999999999996,,5,3.0391,1.0,101.3045,pending,,,,
+2026-12-07,purist,pregame,3870,Jakob Poeltl,TOR,CHA,pra,betmgm,18.5,under,-105.0,0.5122,0.4754,0.8648,0.3526,0.3894,,6,3.0391,1.0,101.3045,pending,,,,
+2026-12-07,purist,morning,3197,Klay Thompson,MIA,IND,pa,hardrock,17.5,under,-105.0,0.5122,0.4797,0.8628,0.3506,0.3831,,5,3.0391,1.0,101.3045,pending,,,0.5020226049992393,-0.0102
+2026-12-07,purist,pregame,3456,Giannis Antetokounmpo,MIA,IND,pr,betmgm,40.5,under,-105.0,0.5122,0.4797,0.8563,0.34409999999999996,0.37659999999999993,,5,3.0391,1.0,101.3045,pending,,,,
+2026-12-07,purist,morning,4814,Grant Williams,CHA,TOR,pra,thescore,11.5,under,-110.0,0.5238,0.4899,0.8083,0.2845,0.3184,,2,3.0391,1.0,101.3045,pending,,,,
 2026-12-07,purist,morning,2816,Al Horford,GSW,NOP,pts,thescore,5.5,under,100.0,0.5,0.4694,0.7569,0.2569,0.28750000000000003,,3,3.0391,1.0,101.3045,pending,,,,
-2026-12-07,purist,morning,5122,Patrick Williams,CHI,BKN,pts,betrivers,5.5,under,100.0,0.5,0.4661,0.6704,0.1704,0.20429999999999998,,6,3.0391,1.0,101.3045,pending,,,,
-2026-12-07,purist,pregame,5264,Isaac Okoro,CHI,BKN,reb,betrivers,2.5,under,112.0,0.4717,0.4388,0.6289,0.1572,0.1901,,7,3.0391,1.0,101.3045,pending,,,,
