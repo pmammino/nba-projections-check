@@ -1,11 +1,11 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
 2026-12-06,kelly,pregame,4780,Tyler Herro,MIL,UTA,pts,hardrock,39.5,over,2000.0,0.0476,0.0445,0.1677,0.12009999999999998,0.12319999999999999,,6,0.7109,1.0,23.6953,pending,,,0.051949941036816924,0.0043
 2026-12-06,kelly,morning,5287,Jonathan Kuminga,MIN,LAC,pts,draftkings,29.5,over,1920.0,0.0495,0.0463,0.1737,0.12419999999999999,0.12739999999999999,,6,0.7109,1.0,23.6953,pending,,,0.07189072609633354,0.0224
-2026-12-06,kelly,morning,3882,Jamal Murray,DEN,SAC,pts,draftkings,39.5,over,1560.0,0.0602,0.0563,0.1987,0.13849999999999998,0.14239999999999997,,6,0.7109,1.0,23.6953,pending,,,,
+2026-12-06,kelly,morning,3882,Jamal Murray,DEN,SAC,pts,draftkings,39.5,over,1560.0,0.0602,0.0563,0.1987,0.13849999999999998,0.14239999999999997,,6,0.7109,1.0,23.6953,pending,,,0.06230529595015574,0.0021
 2026-12-06,kelly,pregame,4396,Luka Doncic,LAL,OKC,pts,hardrock,49.5,over,1600.0,0.0588,0.055,0.1927,0.13390000000000002,0.13770000000000002,,4,0.7109,1.0,23.6953,pending,,,0.062346860523838324,0.0035
 2026-12-06,kelly,pregame,5910,Anthony Black,ORL,CLE,pts,draftkings,24.5,over,2000.0,0.0476,0.0445,0.1557,0.1081,0.11120000000000001,,6,0.6723,1.0,23.6953,pending,,,0.05497526113249037,0.0074
 2026-12-06,kelly,pregame,5370,Franz Wagner,ORL,CLE,reb,draftkings,11.5,over,1700.0,0.0556,0.052,0.1742,0.1186,0.1222,,5,0.7109,1.0,23.6953,pending,,,0.06675567423230974,0.0112
-2026-12-06,kelly,morning,5710,Christian Braun,DEN,SAC,reb,draftkings,9.5,over,2000.0,0.0476,0.0445,0.1432,0.09559999999999999,0.0987,,5,0.5945,1.0,23.6953,pending,,,,
+2026-12-06,kelly,morning,5710,Christian Braun,DEN,SAC,reb,draftkings,9.5,over,2000.0,0.0476,0.0445,0.1432,0.09559999999999999,0.0987,,5,0.5945,1.0,23.6953,pending,,,0.05497526113249037,0.0074
 2026-12-06,kelly,morning,5899,Keyonte George,UTA,MIL,pts,fanduel,34.5,over,1396.0,0.0668,0.0625,0.1937,0.1269,0.1312,,6,0.7109,1.0,23.6953,pending,,,0.07788161993769471,0.0111
 2026-12-06,kelly,morning,4383,Miles Bridges,PHX,HOU,pts,betmgm,24.5,over,1100.0,0.0833,0.0779,0.2346,0.1513,0.1567,,6,0.7109,1.0,23.6953,pending,,,0.08734387282732116,0.004
 2026-12-06,kelly,pregame,4387,Shai Gilgeous-Alexander,OKC,LAL,pts,draftkings,44.5,over,1120.0,0.082,0.0767,0.2306,0.1486,0.15389999999999998,,6,0.7109,1.0,23.6953,pending,,,0.08496176720475784,0.003
