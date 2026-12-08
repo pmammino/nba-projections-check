@@ -1,7 +1,7 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-08,kelly,pregame,4108,Jayson Tatum,BOS,ATL,pts,fanduel,44.5,over,2998.0,0.0323,0.0302,0.1282,0.09590000000000001,0.098,,4,0.5872,1.0,23.6953,pending,,,,
-2026-12-08,kelly,pregame,5385,Dyson Daniels,ATL,BOS,reb,hardrock,14.5,over,1750.0,0.0541,0.0506,0.1802,0.1261,0.1296,,4,0.7109,1.0,23.6953,pending,,,,
-2026-12-08,kelly,pregame,5329,Jalen Johnson,ATL,BOS,reb,fanduel,15.5,over,1499.0,0.0625,0.0585,0.1867,0.1242,0.1282,,5,0.7109,1.0,23.6953,pending,,,,
+2026-12-08,kelly,pregame,4108,Jayson Tatum,BOS,ATL,pts,fanduel,44.5,over,2998.0,0.0323,0.0302,0.1282,0.09590000000000001,0.098,,4,0.5872,1.0,23.6953,pending,,,0.03594536304816679,0.0036
+2026-12-08,kelly,pregame,5385,Dyson Daniels,ATL,BOS,reb,hardrock,14.5,over,1750.0,0.0541,0.0506,0.1802,0.1261,0.1296,,4,0.7109,1.0,23.6953,pending,,,0.05841121495327104,0.0043
+2026-12-08,kelly,pregame,5329,Jalen Johnson,ATL,BOS,reb,fanduel,15.5,over,1499.0,0.0625,0.0585,0.1867,0.1242,0.1282,,5,0.7109,1.0,23.6953,pending,,,0.07483108783677599,0.0123
 2026-12-08,kelly,morning,5137,Isaiah Stewart,MEM,SAS,pts,fanduel,19.5,over,1496.0,0.0627,0.0586,0.1592,0.0965,0.10060000000000001,,6,0.6101,1.0,23.6953,pending,,,,
 2026-12-08,kelly,morning,4782,Keldon Johnson,SAS,MEM,pts,betmgm,14.5,over,950.0,0.0952,0.0891,0.2221,0.12689999999999999,0.133,,6,0.7109,1.0,23.6953,pending,,,,
 2026-12-08,kelly,morning,5809,Victor Wembanyama,SAS,MEM,pts,betmgm,44.5,over,1250.0,0.0741,0.0693,0.1717,0.09759999999999999,0.10239999999999999,,6,0.6246,1.0,23.6953,pending,,,,
