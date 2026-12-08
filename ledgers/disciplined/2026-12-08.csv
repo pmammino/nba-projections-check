@@ -1,5 +1,5 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-08,disciplined,morning,6297,Cam Spencer,MEM,SAS,pra,draftkings,23.5,under,-110.0,0.5238,0.4908,0.8688,0.345,0.378,,6,1.0,1.0,100.0,pending,,,,
-2026-12-08,disciplined,morning,5412,Aaron Wiggins,ATL,BOS,pra,draftkings,20.5,under,-115.0,0.5349,0.5,0.8588,0.32389999999999997,0.3588,,7,1.0,1.0,100.0,pending,,,,
-2026-12-08,disciplined,morning,5329,Jalen Johnson,ATL,BOS,pra,draftkings,37.5,under,-124.0,0.5536,0.5183,0.8653,0.3117,0.347,,2,1.0,1.0,100.0,pending,,,,
-2026-12-08,disciplined,morning,6592,Cedric Coward,MEM,SAS,ra,draftkings,10.5,under,-113.0,0.5305,0.496,0.8293,0.29880000000000007,0.33330000000000004,,6,1.0,1.0,100.0,pending,,,,
+2026-12-08,disciplined,morning,6297,Cam Spencer,MEM,SAS,pra,draftkings,23.5,under,-110.0,0.5238,0.4908,0.8478,0.32399999999999995,0.357,,6,1.0,1.0,100.0,pending,,,,
+2026-12-08,disciplined,morning,6592,Cedric Coward,MEM,SAS,ra,draftkings,10.5,under,-113.0,0.5305,0.496,0.8513,0.3208,0.35529999999999995,,6,1.0,1.0,100.0,pending,,,,
+2026-12-08,disciplined,morning,5412,Aaron Wiggins,ATL,BOS,pra,draftkings,20.5,under,-115.0,0.5349,0.5,0.8513,0.3163999999999999,0.35129999999999995,,7,1.0,1.0,100.0,pending,,,,
+2026-12-08,disciplined,pregame,5329,Jalen Johnson,ATL,BOS,pr,draftkings,31.5,under,-118.0,0.5413,0.5061,0.8568,0.3155,0.3507,,2,1.0,1.0,100.0,pending,,,,
