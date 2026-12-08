@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-07,budget,morning,3884,Buddy Hield,CHI,BKN,ra,fanduel,6.5,under,110.0,0.4762,0.4452,0.9033,0.4271,0.4581,,7,2.2516,1.0,100.0,pending,,,,
-2026-12-07,budget,pregame,3014,Stephen Curry,GSW,NOP,pa,draftkings,26.5,under,-109.0,0.5215,0.4878,0.9068,0.3853000000000001,0.41900000000000004,,7,2.0312,1.0,100.0,pending,,,,
-2026-12-07,budget,morning,5169,Jalen Smith,CHI,BKN,pa,thescore,17.5,under,-105.0,0.5122,0.4797,0.8863,0.3741,0.40659999999999996,,5,1.9722,1.0,100.0,pending,,,,
-2026-12-07,budget,pregame,3870,Jakob Poeltl,TOR,CHA,pra,fanduel,18.5,under,-102.0,0.505,0.4761,0.8648,0.3598,0.3887,,6,1.8968,1.0,100.0,pending,,,,
-2026-12-07,budget,morning,3197,Klay Thompson,MIA,IND,pa,hardrock,17.5,under,-105.0,0.5122,0.4797,0.8628,0.3506,0.3831,,5,1.8483,1.0,100.0,pending,,,0.5020226049992393,-0.0102
+2026-12-07,budget,morning,3884,Buddy Hield,CHI,BKN,ra,fanduel,6.5,under,110.0,0.4762,0.4452,0.9038,0.42760000000000004,0.45860000000000006,,7,2.2348,1.0,100.0,pending,,,,
+2026-12-07,budget,pregame,3014,Stephen Curry,GSW,NOP,pa,draftkings,26.5,under,-109.0,0.5215,0.4878,0.9093,0.38780000000000003,0.4215,,7,2.0268,1.0,100.0,pending,,,,
+2026-12-07,budget,pregame,3870,Jakob Poeltl,TOR,CHA,pra,fanduel,18.5,under,-102.0,0.505,0.4761,0.8763,0.37129999999999996,0.40019999999999994,,6,1.9405,1.0,100.0,pending,,,,
+2026-12-07,budget,morning,5169,Jalen Smith,CHI,BKN,pa,thescore,17.5,under,-105.0,0.5122,0.4797,0.8788,0.36660000000000004,0.3991,,5,1.916,1.0,100.0,pending,,,,
+2026-12-07,budget,morning,3197,Klay Thompson,MIA,IND,pa,hardrock,17.5,under,-105.0,0.5122,0.4797,0.8723,0.3601,0.39259999999999995,,5,1.882,1.0,100.0,pending,,,0.5020226049992393,-0.0102
