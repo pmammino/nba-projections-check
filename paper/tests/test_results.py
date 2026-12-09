@@ -171,3 +171,13 @@ def test_id_map_round_trips_and_logs_never_double_count(tmp_path):
     lp = tmp_path / "logs.csv"
     assert R.append_logs(lp, [row]) == 1 and R.append_logs(lp, [row]) == 0
     assert len(R.read_logs(lp)) == 1
+
+
+def test_a_few_minutes_of_rounding_drift_is_a_note_not_a_blocker():
+    """Live: finished games summed to 235.2-242 team minutes and every date stayed 'pending' forever."""
+    g = R.parse_player_results(payload(full_box()))[0]
+    t = R.parse_optic_results(team_results(g["rows"]))[0]
+    rows = [dict(r) for r in g["rows"]]
+    rows[0]["minutes"] -= 4.8                                               # one team's total reads 235.2
+    blockers, notes = R.verify_box_detail(rows, t)
+    assert blockers == [] and any("minutes" in n for n in notes)

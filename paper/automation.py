@@ -208,7 +208,7 @@ def grade_date(root, date, client, log=print):
         return False                                   # something has not finished yet
     by_fx = {g["fixture_id"]: g for g in R.parse_player_results(
         client.get_player_results([g["fixture_id"] for g in live]))}
-    rows = []
+    rows, blocked = [], False
     for t in live:
         g = by_fx.get(t["fixture_id"])
         if g is None or not g["completed"]:
@@ -216,16 +216,20 @@ def grade_date(root, date, client, log=print):
         if g["errors"]:
             log(f"  grade {date}: {t['away']}@{t['home']} box disagrees with Optic's grading "
                 f"({'; '.join(g['errors'][:3])}); will retry")
-            return False
+            blocked = True                              # keep going: report EVERY blocked game, not just the first
+            continue
         bad, notes = R.verify_box_detail(g["rows"], t)
         if bad:
             log(f"  grade {date}: {t['away']}@{t['home']} box does not reconcile with team totals "
                 f"({'; '.join(bad[:3])}); will retry")
-            return False
+            blocked = True
+            continue
         if notes:
             log(f"  grade {date}: {t['away']}@{t['home']} small team-line differences, within tolerance "
                 f"({'; '.join(notes[:3])})")
         rows += g["rows"]
+    if blocked:
+        return False
     players = cap.load_slate_players(root, date) or []
     idmap_path = inputs_dir(root) / "optic_ids.csv"
     matched, un = R.attach_player_ids(rows, players, R.read_id_map(idmap_path))

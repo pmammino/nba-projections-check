@@ -144,7 +144,10 @@ _TEAM_CHECKS = {
     "three_point_field_goals_made": lambda r: r["pt3m"],
 }
 SOFT_TOLERANCE = 2          # a secondary stat may differ from the team line by this much (a live game was 1 assist off)
-MINUTES_TOLERANCE = 1.0     # team minutes must be 240 (+25 per overtime) within this
+MINUTES_TOLERANCE = 5.0     # team minutes must be 240 (+25 per overtime) within this. Reported minutes are rounded and
+                            # trimmed per player, so real finished games read 235-242; points exactly equal to Optic's
+                            # score plus the secondary-stat checks are the real completeness test. A missing rotation
+                            # player is 6+ minutes.
 
 
 def verify_box_detail(rows, game):
@@ -174,6 +177,8 @@ def verify_box_detail(rows, game):
         expected = 240 + 25 * extra
         if abs(total - expected) > MINUTES_TOLERANCE:
             bad.append(f"{team} minutes {total:.1f} (expected {expected})")
+        elif abs(total - expected) > 1.0:
+            notes.append(f"{team} minutes {total:.1f} (expected {expected})")
         for key, fn in _TEAM_CHECKS.items():
             want = game["stats"][side].get(key)
             if want is None:
