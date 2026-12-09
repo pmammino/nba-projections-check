@@ -1,5 +1,5 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-08,sharp,morning,5903,Taylor Hendricks,MEM,SAS,pts,betmgm,7.5,under,100.0,0.5,0.4653,0.6399,0.13990000000000002,0.17460000000000003,0.5061,8,1.0,1.0,100.0,pending,,,,
+2026-12-08,sharp,morning,5903,Taylor Hendricks,MEM,SAS,pts,betmgm,7.5,under,100.0,0.5,0.4653,0.6399,0.13990000000000002,0.17460000000000003,0.5061,8,1.0,1.0,100.0,pending,,,0.5041554124246832,0.0042
 2026-12-08,sharp,morning,4108,Jayson Tatum,BOS,ATL,ast,thescore,6.5,under,115.0,0.4651,0.4367,0.5915,0.1264,0.15480000000000005,0.4677,8,1.0,1.0,100.0,pending,,,0.4693877551020408,0.0043
 2026-12-08,sharp,morning,5385,Dyson Daniels,ATL,BOS,pts,draftkings,9.5,under,104.0,0.4902,0.4645,0.6029,0.11269999999999997,0.13839999999999997,0.5101,8,1.0,1.0,100.0,pending,,,0.5,0.0098
-2026-12-08,sharp,pregame,6263,Zach Edey,MEM,SAS,reb,caesars,7.5,under,-118.0,0.5413,0.5093,0.6244,0.08309999999999995,0.11509999999999998,0.5485,8,1.0,1.0,100.0,pending,,,,
+2026-12-08,sharp,pregame,6263,Zach Edey,MEM,SAS,reb,caesars,7.5,under,-118.0,0.5413,0.5093,0.6244,0.08309999999999995,0.11509999999999998,0.5485,8,1.0,1.0,100.0,pending,,,0.5203045685279188,-0.021
