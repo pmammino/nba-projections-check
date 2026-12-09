@@ -1,5 +1,5 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-05,sharp,pregame,4774,Ty Jerome,MEM,POR,pra,betmgm,28.5,under,-125.0,0.5556,0.5203,0.8438,0.2882,0.3235,0.5574,4,1.0,1.0,100.0,pending,,,0.5327102803738317,-0.0229
-2026-12-05,sharp,pregame,4108,Jayson Tatum,BOS,DET,ast,caesars,6.5,under,111.0,0.4739,0.4604,0.6789,0.20499999999999996,0.21849999999999997,0.4747,9,1.0,1.0,100.0,pending,,,0.46876669708289875,-0.0051
-2026-12-05,sharp,pregame,6336,Daniss Jenkins,DET,BOS,reb,draftkings,3.5,under,108.0,0.4808,0.4503,0.6219,0.1411,0.17160000000000003,0.4919,8,1.0,1.0,100.0,pending,,,0.4693877551020408,-0.0114
-2026-12-05,sharp,pregame,6263,Zach Edey,MEM,POR,pts,caesars,8.5,under,100.0,0.5,0.4764,0.5675,0.0675,0.09110000000000001,0.5102,8,1.0,1.0,100.0,pending,,,0.5,0.0
+2026-12-05,sharp,pregame,4774,Ty Jerome,MEM,POR,pra,betmgm,28.5,under,-125.0,0.5556,0.5203,0.8438,0.2882,0.3235,0.5574,4,1.0,1.0,100.0,won,21.0,0.8,0.5327102803738317,-0.0229
+2026-12-05,sharp,pregame,4108,Jayson Tatum,BOS,DET,ast,caesars,6.5,under,111.0,0.4739,0.4604,0.6789,0.20499999999999996,0.21849999999999997,0.4747,9,1.0,1.0,100.0,won,6.0,1.11,0.46876669708289875,-0.0051
+2026-12-05,sharp,pregame,6336,Daniss Jenkins,DET,BOS,reb,draftkings,3.5,under,108.0,0.4808,0.4503,0.6219,0.1411,0.17160000000000003,0.4919,8,1.0,1.0,100.0,won,2.0,1.08,0.4693877551020408,-0.0114
+2026-12-05,sharp,pregame,6263,Zach Edey,MEM,POR,pts,caesars,8.5,under,100.0,0.5,0.4764,0.5675,0.0675,0.09110000000000001,0.5102,8,1.0,1.0,100.0,lost,9.0,-1.0,0.5,0.0
