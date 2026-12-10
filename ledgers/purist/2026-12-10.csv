@@ -1,9 +1,9 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-10,purist,pregame,3572,Joel Embiid,PHI,DET,pra,caesars,37.5,under,-107.0,0.5169,0.482,0.9763,0.4593999999999999,0.49429999999999996,,4,3.195,1.0,106.5011,pending,,,,
+2026-12-10,purist,pregame,3572,Joel Embiid,PHI,DET,pra,caesars,37.5,under,-107.0,0.5169,0.482,0.9763,0.4593999999999999,0.49429999999999996,,4,3.195,1.0,106.5011,pending,,,0.4908312958435208,-0.0261
 2026-12-10,purist,morning,5397,Bones Hyland,MIN,SAC,pra,fanduel,22.5,under,-108.0,0.5192,0.4858,0.9288,0.40959999999999996,0.44299999999999995,,6,3.195,1.0,106.5011,pending,,,,
 2026-12-10,purist,pregame,5799,Sidy Cissoko,POR,DAL,pra,betmgm,13.5,under,-110.0,0.5238,0.4899,0.9203,0.39649999999999996,0.4304,,7,3.195,1.0,106.5011,pending,,,,
 2026-12-10,purist,morning,4761,Ja Morant,POR,DAL,pra,fanduel,28.5,under,-104.0,0.5098,0.4759,0.9058,0.396,0.42990000000000006,0.4601,8,3.195,1.0,106.5011,pending,,,,
 2026-12-10,purist,pregame,3870,Jakob Poeltl,TOR,MIL,pra,betmgm,21.5,under,-105.0,0.5122,0.4797,0.8938,0.38160000000000005,0.4141,,3,3.195,1.0,106.5011,pending,,,,
-2026-12-10,purist,pregame,5932,Ausar Thompson,DET,PHI,ra,hardrock,13.5,under,105.0,0.4878,0.4592,0.8723,0.38449999999999995,0.41309999999999997,,5,3.195,1.0,106.5011,pending,,,,
+2026-12-10,purist,pregame,5932,Ausar Thompson,DET,PHI,ra,hardrock,13.5,under,105.0,0.4878,0.4592,0.8723,0.38449999999999995,0.41309999999999997,,5,3.195,1.0,106.5011,pending,,,0.4665440422368756,-0.0213
 2026-12-10,purist,morning,3580,Jusuf Nurkic,UTA,LAL,pa,betmgm,12.5,under,100.0,0.5,0.4653,0.8728,0.3728,0.40750000000000003,,1,3.195,1.0,106.5011,pending,,,,
-2026-12-10,purist,morning,5370,Franz Wagner,ORL,CHI,pr,thescore,33.5,under,-105.0,0.5122,0.4797,0.8863,0.3741,0.40659999999999996,,6,3.195,1.0,106.5011,pending,,,,
+2026-12-10,purist,morning,5370,Franz Wagner,ORL,CHI,pr,thescore,33.5,under,-105.0,0.5122,0.4797,0.8863,0.3741,0.40659999999999996,,6,3.195,1.0,106.5011,pending,,,0.5101214574898785,-0.0021

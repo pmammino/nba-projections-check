@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-10,sharp,pregame,3297,Anthony Davis,WAS,IND,pra,betrivers,39.5,under,-110.0,0.5238,0.488,0.7199,0.19609999999999994,0.2319,0.5282,7,1.0,1.0,100.0,pending,,,,
+2026-12-10,sharp,pregame,3297,Anthony Davis,WAS,IND,pra,betrivers,39.5,under,-110.0,0.5238,0.488,0.7199,0.19609999999999994,0.2319,0.5282,7,1.0,1.0,100.0,pending,,,0.5213129701390472,-0.0025
 2026-12-10,sharp,morning,5987,Toumani Camara,POR,DAL,reb,thescore,4.5,under,120.0,0.4545,0.4248,0.6309,0.1764,0.2061,0.4621,8,1.0,1.0,100.0,pending,,,,
 2026-12-10,sharp,pregame,4153,Bam Adebayo,MIA,CLE,threes,fanduel,1.5,under,-172.0,0.6324,0.5967,0.7739,0.14150000000000007,0.17720000000000002,0.639,8,1.0,1.0,100.0,pending,,,,
-2026-12-10,sharp,pregame,6550,VJ Edgecombe,PHI,DET,reb,betrivers,5.5,under,108.0,0.4808,0.4462,0.6179,0.1371,0.17170000000000002,0.5081,8,1.0,1.0,100.0,pending,,,,
+2026-12-10,sharp,pregame,6550,VJ Edgecombe,PHI,DET,reb,betrivers,5.5,under,108.0,0.4808,0.4462,0.6179,0.1371,0.17170000000000002,0.5081,8,1.0,1.0,100.0,pending,,,0.47764591123394573,-0.0032
 2026-12-10,sharp,pregame,4761,Ja Morant,POR,DAL,threes,betrivers,1.5,under,108.0,0.4808,0.4462,0.6129,0.1321,0.16670000000000001,0.4919,8,1.0,1.0,100.0,pending,,,,
