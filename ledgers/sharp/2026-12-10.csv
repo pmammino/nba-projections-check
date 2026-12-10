@@ -1,0 +1,6 @@
+date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-12-10,sharp,morning,5987,Toumani Camara,POR,DAL,reb,thescore,4.5,under,120.0,0.4545,0.4248,0.6309,0.1764,0.2061,0.4621,8,1.0,1.0,100.0,pending,,,,
+2026-12-10,sharp,morning,4777,Zion Williamson,NOP,BKN,ast,fanduel,3.5,under,102.0,0.495,0.4653,0.6254,0.13039999999999996,0.16009999999999996,0.5101,8,1.0,1.0,100.0,pending,,,,
+2026-12-10,sharp,morning,4153,Bam Adebayo,MIA,CLE,reb,betmgm,9.5,under,100.0,0.5,0.4653,0.6269,0.1269,0.16160000000000002,0.5241,8,1.0,1.0,100.0,pending,,,,
+2026-12-10,sharp,morning,3572,Joel Embiid,PHI,DET,reb,betrivers,9.5,under,100.0,0.5,0.4646,0.6209,0.12090000000000001,0.1563,0.502,8,1.0,1.0,100.0,pending,,,,
+2026-12-10,sharp,morning,6550,VJ Edgecombe,PHI,DET,reb,caesars,5.5,under,101.0,0.4975,0.4649,0.6179,0.12040000000000001,0.15300000000000002,0.5081,8,1.0,1.0,100.0,pending,,,,
