@@ -1,7 +1,5 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-10,kelly,morning,3456,Giannis Antetokounmpo,MIA,CLE,pts,draftkings,44.5,over,1700.0,0.0556,0.052,0.1742,0.1186,0.1222,,6,0.2737,1.0,9.1238,pending,,,,
 2026-12-10,kelly,morning,4083,Derrick Jones Jr.,LAC,HOU,pts,draftkings,19.5,over,1820.0,0.0521,0.0487,0.1557,0.1036,0.10700000000000001,,6,0.2493,1.0,9.1238,pending,,,,
-2026-12-10,kelly,morning,5355,Evan Mobley,CLE,MIA,reb,hardrock,12.5,over,2000.0,0.0476,0.0445,0.1417,0.09409999999999999,0.0972,,4,0.2253,1.0,9.1238,pending,,,,
 2026-12-10,kelly,morning,5404,Alperen Sengun,HOU,LAC,pts,fanduel,34.5,over,1496.0,0.0627,0.0586,0.1837,0.121,0.1251,,6,0.2737,1.0,9.1238,pending,,,,
 2026-12-10,kelly,morning,6249,Zaccharie Risacher,DAL,POR,reb,draftkings,9.5,over,1840.0,0.0515,0.0482,0.1497,0.09820000000000001,0.1015,,5,0.2361,1.0,9.1238,pending,,,,
 2026-12-10,kelly,morning,5221,Jaden McDaniels,MIN,SAC,reb,hardrock,12.5,over,2500.0,0.0385,0.036,0.1107,0.07220000000000001,0.07470000000000002,,3,0.1714,1.0,9.1238,pending,,,,
@@ -11,3 +9,5 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-10,kelly,morning,5889,Brandin Podziemski,GSW,DEN,pts,draftkings,29.5,over,1920.0,0.0495,0.0463,0.1372,0.08769999999999999,0.09089999999999998,,6,0.2104,1.0,9.1238,pending,,,,
 2026-12-10,kelly,morning,6967,Brayden Burries,MIL,TOR,reb,hardrock,9.5,over,1750.0,0.0541,0.0506,0.1487,0.09459999999999999,0.09809999999999999,,6,0.2282,1.0,9.1238,pending,,,,
 2026-12-10,kelly,morning,6289,Ajay Mitchell,OKC,PHX,pts,fanduel,29.5,over,1397.0,0.0668,0.0625,0.1837,0.1169,0.1212,,6,0.2737,1.0,9.1238,pending,,,,
+2026-12-10,kelly,morning,3612,Nikola Jokic,DEN,GSW,pts,betmgm,39.5,over,1500.0,0.0625,0.0585,0.1682,0.10569999999999999,0.10969999999999999,,6,0.2572,1.0,9.1238,pending,,,,
+2026-12-10,kelly,morning,5644,Walker Kessler,LAL,UTA,pts,draftkings,24.5,over,1500.0,0.0625,0.0585,0.1682,0.10569999999999999,0.10969999999999999,,6,0.2572,1.0,9.1238,pending,,,,
