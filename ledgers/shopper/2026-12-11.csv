@@ -1,0 +1,3 @@
+date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-12-11,shopper,morning,6549,Dylan Harper,SAS,BOS,pra,caesars,27.5,under,-107.0,0.5169,0.482,0.9278,0.41089999999999993,0.4458,,5,1.0,1.0,100.0,pending,,,,
+2026-12-11,shopper,morning,5809,Victor Wembanyama,SAS,BOS,pra,draftkings,46.5,under,-121.0,0.5475,0.5122,0.8138,0.2663,0.3016,,3,1.0,1.0,100.0,pending,,,,
