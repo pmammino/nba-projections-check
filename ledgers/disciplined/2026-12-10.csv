@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
 2026-12-10,disciplined,pregame,3572,Joel Embiid,PHI,DET,pra,draftkings,37.5,under,-106.0,0.5146,0.4826,0.9763,0.4617,0.49369999999999997,,4,1.0,1.0,100.0,pending,,,0.48198198198198194,-0.0326
 2026-12-10,disciplined,morning,5397,Bones Hyland,MIN,SAC,pra,draftkings,22.5,under,-113.0,0.5305,0.4969,0.9288,0.3983,0.43189999999999995,,6,1.0,1.0,100.0,pending,,,,
-2026-12-10,disciplined,pregame,4761,Ja Morant,POR,DAL,pa,draftkings,25.5,under,-106.0,0.5146,0.4826,0.9028,0.3882000000000001,0.4202000000000001,,7,1.0,1.0,100.0,pending,,,,
+2026-12-10,disciplined,pregame,4761,Ja Morant,POR,DAL,pa,draftkings,25.5,under,-106.0,0.5146,0.4826,0.9028,0.3882000000000001,0.4202000000000001,,7,1.0,1.0,100.0,pending,,,0.5,-0.0146
 2026-12-10,disciplined,pregame,5932,Ausar Thompson,DET,PHI,ra,draftkings,13.5,under,100.0,0.5,0.4677,0.8723,0.37229999999999996,0.40459999999999996,,5,1.0,1.0,100.0,pending,,,0.4653465346534653,-0.0347
-2026-12-10,disciplined,morning,5152,Deni Avdija,POR,DAL,pa,draftkings,31.5,under,-107.0,0.5169,0.4838,0.8878,0.3709,0.404,,5,1.0,1.0,100.0,pending,,,,
+2026-12-10,disciplined,morning,5152,Deni Avdija,POR,DAL,pa,draftkings,31.5,under,-107.0,0.5169,0.4838,0.8878,0.3709,0.404,,5,1.0,1.0,100.0,pending,,,0.5065678108691365,-0.0103
