@@ -5,7 +5,7 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-10,kelly,morning,6924,Darryn Peterson,UTA,LAL,pts,draftkings,29.5,over,1600.0,0.0588,0.055,0.1647,0.10590000000000002,0.10970000000000002,,6,0.2566,1.0,9.1238,pending,,,,
 2026-12-10,kelly,morning,5699,Keegan Murray,SAC,MIN,pts,draftkings,24.5,over,2000.0,0.0476,0.0445,0.1322,0.08460000000000001,0.08770000000000001,,6,0.2026,1.0,9.1238,pending,,,,
 2026-12-10,kelly,morning,5889,Brandin Podziemski,GSW,DEN,pts,draftkings,29.5,over,1920.0,0.0495,0.0463,0.1372,0.08769999999999999,0.09089999999999998,,6,0.2104,1.0,9.1238,pending,,,,
-2026-12-10,kelly,pregame,6289,Ajay Mitchell,OKC,PHX,pts,fanduel,29.5,over,1397.0,0.0668,0.0625,0.1842,0.1174,0.1217,,6,0.2737,1.0,9.1238,pending,,,,
+2026-12-10,kelly,pregame,6289,Ajay Mitchell,OKC,PHX,pts,fanduel,29.5,over,1397.0,0.0668,0.0625,0.1842,0.1174,0.1217,,6,0.2737,1.0,9.1238,pending,,,0.07189072609633354,0.0051
 2026-12-10,kelly,morning,6967,Brayden Burries,MIL,TOR,reb,hardrock,9.5,over,1750.0,0.0541,0.0506,0.1487,0.09459999999999999,0.09809999999999999,,6,0.2282,1.0,9.1238,pending,,,0.06642732599587559,0.0123
 2026-12-10,kelly,pregame,6551,Ace Bailey,UTA,LAL,reb,draftkings,9.5,over,1300.0,0.0714,0.0668,0.1962,0.12480000000000001,0.12940000000000002,,6,0.2737,1.0,9.1238,pending,,,,
 2026-12-10,kelly,morning,3612,Nikola Jokic,DEN,GSW,pts,betmgm,39.5,over,1500.0,0.0625,0.0585,0.1682,0.10569999999999999,0.10969999999999999,,6,0.2572,1.0,9.1238,pending,,,,
