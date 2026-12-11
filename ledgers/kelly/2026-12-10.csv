@@ -1,5 +1,5 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-10,kelly,pregame,5404,Alperen Sengun,HOU,LAC,pts,betmgm,34.5,over,1550.0,0.0606,0.0567,0.1847,0.1241,0.128,,6,0.2737,1.0,9.1238,pending,,,,
+2026-12-10,kelly,pregame,5404,Alperen Sengun,HOU,LAC,pts,betmgm,34.5,over,1550.0,0.0606,0.0567,0.1847,0.1241,0.128,,6,0.2737,1.0,9.1238,pending,,,0.06230529595015574,0.0017
 2026-12-10,kelly,morning,6249,Zaccharie Risacher,DAL,POR,reb,draftkings,9.5,over,1840.0,0.0515,0.0482,0.1497,0.09820000000000001,0.1015,,5,0.2361,1.0,9.1238,pending,,,0.044503782821539835,-0.007
 2026-12-10,kelly,morning,6548,Cooper Flagg,DAL,POR,pts,draftkings,39.5,over,1460.0,0.0641,0.06,0.1832,0.1191,0.1232,,6,0.2737,1.0,9.1238,pending,,,0.07189072609633354,0.0078
 2026-12-10,kelly,morning,6924,Darryn Peterson,UTA,LAL,pts,draftkings,29.5,over,1600.0,0.0588,0.055,0.1647,0.10590000000000002,0.10970000000000002,,6,0.2566,1.0,9.1238,pending,,,0.05192107995846313,-0.0069
