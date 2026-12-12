@@ -1,3 +1,3 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-11,disciplined,morning,6549,Dylan Harper,SAS,BOS,pra,draftkings,27.5,under,-115.0,0.5349,0.501,0.9363,0.4014,0.4353,,5,1.0,1.0,100.0,pending,,,,
-2026-12-11,disciplined,morning,5809,Victor Wembanyama,SAS,BOS,pr,draftkings,43.5,under,-123.0,0.5516,0.5162,0.8318,0.2802,0.3156,,2,1.0,1.0,100.0,pending,,,,
+2026-12-11,disciplined,morning,6549,Dylan Harper,SAS,BOS,pra,draftkings,27.5,under,-115.0,0.5349,0.501,0.9363,0.4014,0.4353,,5,1.0,1.0,100.0,won,22.0,0.8696,,
+2026-12-11,disciplined,morning,5809,Victor Wembanyama,SAS,BOS,pr,draftkings,43.5,under,-123.0,0.5516,0.5162,0.8318,0.2802,0.3156,,2,1.0,1.0,100.0,lost,44.0,-1.0,,
