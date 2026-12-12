@@ -1,0 +1,6 @@
+date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-12-12,disciplined,morning,3572,Joel Embiid,PHI,ORL,pr,draftkings,30.5,under,-107.0,0.5169,0.4838,0.9623,0.4454,0.47850000000000004,,6,1.0,1.0,100.0,pending,,,,
+2026-12-12,disciplined,morning,5397,Bones Hyland,MIN,PHX,pra,draftkings,20.5,under,-108.0,0.5192,0.4858,0.9133,0.3941,0.4275,,5,1.0,1.0,100.0,pending,,,,
+2026-12-12,disciplined,morning,5152,Deni Avdija,POR,ATL,pa,draftkings,32.5,under,-117.0,0.5392,0.5072,0.9168,0.37759999999999994,0.40959999999999996,,6,1.0,1.0,100.0,pending,,,,
+2026-12-12,disciplined,morning,4761,Ja Morant,POR,ATL,pra,draftkings,28.5,under,-114.0,0.5327,0.499,0.9093,0.37660000000000005,0.4103,0.4808,8,1.0,1.0,100.0,pending,,,,
+2026-12-12,disciplined,morning,3580,Jusuf Nurkic,UTA,DEN,ra,draftkings,14.5,under,-123.0,0.5516,0.5162,0.9238,0.3722,0.40759999999999996,,7,1.0,1.0,100.0,pending,,,,

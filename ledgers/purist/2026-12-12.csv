@@ -1,0 +1,9 @@
+date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-12-12,purist,morning,3572,Joel Embiid,PHI,ORL,pra,fanduel,35.5,under,-106.0,0.5146,0.4808,0.9668,0.45220000000000005,0.486,0.4939,8,3.3805,1.0,112.6821,pending,,,,
+2026-12-12,purist,morning,5397,Bones Hyland,MIN,PHX,pra,caesars,20.5,under,-106.0,0.5146,0.4791,0.9133,0.39870000000000005,0.4342,,5,3.3805,1.0,112.6821,pending,,,,
+2026-12-12,purist,morning,4761,Ja Morant,POR,ATL,pra,fanduel,28.5,under,-106.0,0.5146,0.4808,0.9093,0.39470000000000005,0.4285,0.4808,8,3.3805,1.0,112.6821,pending,,,,
+2026-12-12,purist,morning,3580,Jusuf Nurkic,UTA,DEN,pa,betmgm,13.5,under,100.0,0.5,0.4653,0.8823,0.3823,0.417,,6,3.3805,1.0,112.6821,pending,,,,
+2026-12-12,purist,morning,5152,Deni Avdija,POR,ATL,pa,fanduel,32.5,under,-114.0,0.5327,0.5,0.9168,0.3841,0.41679999999999995,,6,3.3805,1.0,112.6821,pending,,,,
+2026-12-12,purist,morning,2344,LeBron James,PHI,ORL,ra,betmgm,12.5,under,120.0,0.4545,0.4417,0.8503,0.39579999999999993,0.40859999999999996,,1,3.3805,1.0,112.6821,pending,,,,
+2026-12-12,purist,morning,6965,Nate Ament,MIL,MEM,pr,caesars,11.5,under,-102.0,0.505,0.4702,0.8618,0.3568,0.3916,,4,3.3805,1.0,112.6821,pending,,,,
+2026-12-12,purist,morning,3197,Klay Thompson,MIA,NYK,pa,hardrock,15.5,under,100.0,0.5,0.4694,0.8418,0.3418,0.3724,,4,3.3805,1.0,112.6821,pending,,,,

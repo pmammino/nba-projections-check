@@ -1,0 +1,6 @@
+date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-12-12,sharp,morning,5329,Jalen Johnson,ATL,POR,pra,betmgm,36.5,under,115.0,0.4651,0.4335,0.8318,0.36669999999999997,0.3983,0.4808,3,1.0,1.0,100.0,pending,,,,
+2026-12-12,sharp,morning,4119,Lauri Markkanen,UTA,DEN,pts,draftkings,19.5,under,-110.0,0.5238,0.4948,0.7829,0.2591,0.2881,0.5379,8,1.0,1.0,100.0,pending,,,,
+2026-12-12,sharp,morning,5896,Brandon Miller,CHA,WAS,pra,betmgm,27.5,under,-105.0,0.5122,0.4797,0.7639,0.25170000000000003,0.2842,0.5192,7,1.0,1.0,100.0,pending,,,,
+2026-12-12,sharp,morning,5943,Kris Murray,MEM,MIL,pts,betrivers,6.5,under,-114.0,0.5327,0.496,0.7129,0.18020000000000003,0.21689999999999998,0.5379,7,1.0,1.0,100.0,pending,,,,
+2026-12-12,sharp,morning,5377,Scoot Henderson,POR,ATL,pts,draftkings,14.5,under,-102.0,0.505,0.4789,0.6449,0.13990000000000002,0.16600000000000004,0.509,7,1.0,1.0,100.0,pending,,,,
