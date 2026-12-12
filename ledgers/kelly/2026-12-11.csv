@@ -1,4 +1,4 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-11,kelly,pregame,3114,Paul George,BOS,SAS,ast,draftkings,7.5,over,1580.0,0.0595,0.0557,0.1662,0.10669999999999999,0.11049999999999999,,5,0.2587,1.0,9.1238,pending,,,,
-2026-12-11,kelly,morning,4116,De'Aaron Fox,SAS,BOS,reb,draftkings,7.5,over,1440.0,0.0649,0.0607,0.1657,0.10079999999999999,0.10499999999999998,,5,0.2458,1.0,9.1238,pending,,,,
-2026-12-11,kelly,pregame,5809,Victor Wembanyama,SAS,BOS,reb,fanduel,17.5,over,849.0,0.1054,0.0985,0.2451,0.13970000000000002,0.1466,,4,0.2737,1.0,9.1238,pending,,,,
+2026-12-11,kelly,pregame,3114,Paul George,BOS,SAS,ast,draftkings,7.5,over,1580.0,0.0595,0.0557,0.1662,0.10669999999999999,0.11049999999999999,,5,0.2587,1.0,9.1238,pending,,,0.06230529595015574,0.0028
+2026-12-11,kelly,morning,4116,De'Aaron Fox,SAS,BOS,reb,draftkings,7.5,over,1440.0,0.0649,0.0607,0.1657,0.10079999999999999,0.10499999999999998,,5,0.2458,1.0,9.1238,pending,,,0.07788161993769471,0.013
+2026-12-11,kelly,pregame,5809,Victor Wembanyama,SAS,BOS,reb,fanduel,17.5,over,849.0,0.1054,0.0985,0.2451,0.13970000000000002,0.1466,,4,0.2737,1.0,9.1238,pending,,,0.10956237478777925,0.0042

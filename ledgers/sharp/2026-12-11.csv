@@ -1,3 +1,3 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-11,sharp,pregame,4108,Jayson Tatum,BOS,SAS,pra,betrivers,39.5,under,110.0,0.4762,0.4425,0.7579,0.2817,0.3154,0.5,8,1.0,1.0,100.0,pending,,,,
-2026-12-11,sharp,pregame,5809,Victor Wembanyama,SAS,BOS,pts,betrivers,30.5,under,110.0,0.4762,0.4425,0.5655,0.08929999999999999,0.123,0.5314,8,1.0,1.0,100.0,pending,,,,
+2026-12-11,sharp,pregame,4108,Jayson Tatum,BOS,SAS,pra,betrivers,39.5,under,110.0,0.4762,0.4425,0.7694,0.29319999999999996,0.32689999999999997,0.5,8,1.0,1.0,100.0,pending,,,0.4944683495761856,0.0183
+2026-12-11,sharp,pregame,5809,Victor Wembanyama,SAS,BOS,pts,betrivers,30.5,under,110.0,0.4762,0.4425,0.5655,0.08929999999999999,0.123,0.5314,8,1.0,1.0,100.0,pending,,,0.5041554124246832,0.028
