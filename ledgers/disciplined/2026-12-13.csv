@@ -1,0 +1,6 @@
+date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-12-13,disciplined,morning,4151,Luke Kornet,SAS,LAC,pra,draftkings,16.5,under,-107.0,0.5169,0.4866,0.9163,0.3994,0.4297,,5,1.0,1.0,100.0,pending,,,,
+2026-12-13,disciplined,morning,3884,Buddy Hield,CHI,HOU,pra,draftkings,17.5,under,-113.0,0.5305,0.496,0.9063,0.3758,0.4103,,7,1.0,1.0,100.0,pending,,,,
+2026-12-13,disciplined,morning,3870,Jakob Poeltl,TOR,OKC,pr,draftkings,19.5,under,-120.0,0.5455,0.5112,0.9018,0.35630000000000006,0.39060000000000006,,7,1.0,1.0,100.0,pending,,,,
+2026-12-13,disciplined,morning,3861,Brandon Ingram,LAC,SAS,pra,draftkings,30.5,under,-106.0,0.5146,0.4817,0.8613,0.3467,0.37959999999999994,,1,1.0,1.0,100.0,pending,,,,
+2026-12-13,disciplined,morning,5264,Isaac Okoro,CHI,HOU,pr,draftkings,11.5,under,-113.0,0.5305,0.4969,0.8678,0.33730000000000004,0.3709,,4,1.0,1.0,100.0,pending,,,,
