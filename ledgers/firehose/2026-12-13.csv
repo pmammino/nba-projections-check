@@ -17,14 +17,14 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,morning,3884,Buddy Hield,CHI,HOU,ra,thescore,5.5,under,-120.0,0.5455,0.5101,0.8808,0.33530000000000004,0.37070000000000003,,5,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,4151,Luke Kornet,SAS,LAC,pts,draftkings,7.5,under,-103.0,0.5074,0.4782,0.8418,0.33440000000000003,0.3636,0.4919,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,4151,Luke Kornet,SAS,LAC,reb,caesars,6.5,under,106.0,0.4854,0.4535,0.8168,0.3314,0.36329999999999996,0.4829,6,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,3870,Jakob Poeltl,TOR,OKC,ra,thescore,10.5,under,-120.0,0.5455,0.5101,0.8693,0.3238,0.35919999999999996,,5,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,3870,Jakob Poeltl,TOR,OKC,ra,thescore,10.5,under,-120.0,0.5455,0.5101,0.8693,0.3238,0.35919999999999996,,5,1.0,1.0,100.0,pending,,,0.5001086720278201,-0.0454
 2026-12-13,firehose,morning,3861,Brandon Ingram,LAC,SAS,pa,caesars,24.5,under,-105.0,0.5122,0.4779,0.8353,0.32310000000000005,0.35740000000000005,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5403,Isaiah Jackson,LAC,SAS,pts,fanduel,7.5,under,-112.0,0.5283,0.4939,0.8503,0.32199999999999995,0.35639999999999994,0.496,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5291,Isaiah Joe,DET,IND,pra,draftkings,24.5,under,-117.0,0.5392,0.5051,0.8573,0.31809999999999994,0.35219999999999996,,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5113,Devin Vassell,SAS,LAC,pa,fanduel,19.5,under,-112.0,0.5283,0.4939,0.8453,0.31700000000000006,0.35140000000000005,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5113,Devin Vassell,SAS,LAC,pra,fanduel,23.5,under,-112.0,0.5283,0.4939,0.8438,0.3155,0.3499,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5366,Josh Giddey,CHI,HOU,pra,betmgm,27.5,under,-105.0,0.5122,0.4797,0.8263,0.31410000000000005,0.3466,,4,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,3870,Jakob Poeltl,TOR,OKC,pa,fanduel,12.5,under,-114.0,0.5327,0.5,0.8453,0.3126000000000001,0.34530000000000005,,6,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,3870,Jakob Poeltl,TOR,OKC,pa,fanduel,12.5,under,-114.0,0.5327,0.5,0.8453,0.3126000000000001,0.34530000000000005,,6,1.0,1.0,100.0,pending,,,0.4784123557564396,-0.0543
 2026-12-13,firehose,morning,6250,Stephon Castle,SAS,LAC,pa,fanduel,31.5,under,-118.0,0.5413,0.5061,0.8508,0.3095,0.3447,,1,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5366,Josh Giddey,CHI,HOU,pa,fanduel,21.5,under,-112.0,0.5283,0.4939,0.8353,0.30700000000000005,0.34140000000000004,,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6932,Aday Mara,OKC,TOR,pr,draftkings,17.5,under,-104.0,0.5098,0.4776,0.8153,0.3055,0.3377,,5,1.0,1.0,100.0,pending,,,,
@@ -33,7 +33,7 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,morning,5932,Ausar Thompson,DET,IND,pa,thescore,17.5,under,-110.0,0.5238,0.4899,0.8268,0.30299999999999994,0.3369,,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,4159,John Collins,DET,IND,pr,fanduel,19.5,under,-118.0,0.5413,0.5104,0.8438,0.3025,0.33340000000000003,,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5366,Josh Giddey,CHI,HOU,pr,fanduel,19.5,under,-112.0,0.5283,0.4969,0.8293,0.30100000000000005,0.33240000000000003,,7,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,6932,Aday Mara,OKC,TOR,pra,fanduel,19.5,under,-102.0,0.505,0.4761,0.8038,0.29879999999999995,0.32769999999999994,,6,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,6932,Aday Mara,OKC,TOR,pra,fanduel,19.5,under,-102.0,0.505,0.4761,0.8038,0.29879999999999995,0.32769999999999994,,6,1.0,1.0,100.0,pending,,,0.2853216052776252,-0.2197
 2026-12-13,firehose,morning,3861,Brandon Ingram,LAC,SAS,ra,thescore,10.5,under,-130.0,0.5652,0.5306,0.8638,0.2986,0.33320000000000005,,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5114,Tyrese Haliburton,IND,DET,pra,fanduel,25.5,under,-102.0,0.505,0.4718,0.8008,0.29579999999999995,0.32899999999999996,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5113,Devin Vassell,SAS,LAC,pr,fanduel,19.5,under,-108.0,0.5192,0.4877,0.8143,0.29510000000000003,0.3266,,6,1.0,1.0,100.0,pending,,,,
@@ -51,7 +51,7 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,pregame,4470,Duncan Robinson,DET,IND,pra,draftkings,18.5,under,-104.0,0.5098,0.4776,0.7929,0.2831,0.3153,,1,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5169,Jalen Smith,CHI,HOU,pra,betmgm,21.5,under,-115.0,0.5349,0.5,0.8153,0.2804,0.3153,,4,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,5679,Andrew Nembhard,IND,DET,pra,betmgm,20.5,under,105.0,0.4878,0.4554,0.7664,0.27859999999999996,0.31099999999999994,,1,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,3952,Alex Caruso,OKC,TOR,pra,betmgm,14.5,under,100.0,0.5,0.4653,0.7784,0.2784,0.3131,,7,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,3952,Alex Caruso,OKC,TOR,pra,betmgm,14.5,under,100.0,0.5,0.4653,0.7784,0.2784,0.3131,,7,1.0,1.0,100.0,pending,,,0.4954761073774826,-0.0045
 2026-12-13,firehose,pregame,5333,Neemias Queta,BOS,BKN,pra,thescore,21.5,under,-115.0,0.5349,0.5,0.8133,0.2784,0.3133,,2,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,3922,Pascal Siakam,IND,DET,ra,draftkings,8.5,under,101.0,0.4975,0.4657,0.7754,0.2779,0.3097,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5169,Jalen Smith,CHI,HOU,pr,betmgm,19.5,under,-115.0,0.5349,0.5,0.8113,0.2764,0.3113,,7,1.0,1.0,100.0,pending,,,,
@@ -69,7 +69,7 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,pregame,5333,Neemias Queta,BOS,BKN,pa,thescore,13.5,under,-105.0,0.5122,0.4797,0.7724,0.2602,0.29269999999999996,,2,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,4470,Duncan Robinson,DET,IND,pa,fanduel,16.5,under,-114.0,0.5327,0.5,0.7924,0.25970000000000004,0.2924,,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5704,Tari Eason,HOU,CHI,ra,hardrock,6.5,under,110.0,0.4762,0.4532,0.7354,0.25920000000000004,0.28220000000000006,,5,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,3952,Alex Caruso,OKC,TOR,pr,fanduel,11.5,under,102.0,0.495,0.4669,0.7534,0.25839999999999996,0.2865,,5,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,3952,Alex Caruso,OKC,TOR,pr,fanduel,11.5,under,102.0,0.495,0.4669,0.7534,0.25839999999999996,0.2865,,5,1.0,1.0,100.0,pending,,,0.47969543147208116,-0.0153
 2026-12-13,firehose,morning,4375,Michael Porter Jr.,NOP,SAC,pra,draftkings,28.5,under,-115.0,0.5349,0.501,0.7919,0.257,0.29090000000000005,,5,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,4449,Kevin Huerter,DET,IND,ra,thescore,7.5,under,-140.0,0.5833,0.5446,0.8398,0.25649999999999995,0.2952,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5111,Tre Jones,CHI,HOU,pa,fanduel,16.5,under,-102.0,0.505,0.4718,0.7614,0.25639999999999996,0.28959999999999997,,5,1.0,1.0,100.0,pending,,,,
@@ -87,12 +87,12 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,pregame,5401,Trey Murphy III,BKN,BOS,pr,fanduel,20.5,under,-106.0,0.5146,0.4854,0.7634,0.24880000000000002,0.27799999999999997,,7,1.0,1.0,100.0,pending,,,0.5015067639244065,-0.0131
 2026-12-13,firehose,pregame,6929,Mikel Brown Jr.,BKN,BOS,pr,betmgm,16.5,under,-115.0,0.5349,0.5,0.7814,0.24649999999999994,0.2814,,2,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6250,Stephon Castle,SAS,LAC,ra,thescore,14.5,under,-125.0,0.5556,0.5203,0.8008,0.24519999999999997,0.28049999999999997,,6,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,6266,Jared McCain,OKC,TOR,pr,betmgm,17.5,under,-115.0,0.5349,0.5,0.7799,0.245,0.27990000000000004,,2,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,6266,Jared McCain,OKC,TOR,pr,betmgm,17.5,under,-115.0,0.5349,0.5,0.7799,0.245,0.27990000000000004,,2,1.0,1.0,100.0,pending,,,0.5281793604870793,-0.0067
 2026-12-13,firehose,morning,5938,Matas Buzelis,CHI,HOU,pr,fanduel,21.5,under,-106.0,0.5146,0.4808,0.7594,0.24480000000000002,0.27859999999999996,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6929,Mikel Brown Jr.,BKN,BOS,pra,betmgm,19.5,under,-105.0,0.5122,0.4797,0.7569,0.24470000000000003,0.2772,,6,1.0,1.0,100.0,pending,,,0.49742005844858417,-0.0148
 2026-12-13,firehose,morning,5111,Tre Jones,CHI,HOU,pr,fanduel,14.5,under,-106.0,0.5146,0.4836,0.7589,0.24430000000000007,0.27530000000000004,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6560,Danny Wolf,BKN,BOS,ra,betmgm,7.5,under,110.0,0.4762,0.4425,0.7204,0.24420000000000003,0.27790000000000004,,6,1.0,1.0,100.0,pending,,,0.4693877551020408,-0.0068
-2026-12-13,firehose,morning,3952,Alex Caruso,OKC,TOR,ra,thescore,6.5,under,-120.0,0.5455,0.5101,0.7879,0.24240000000000006,0.27780000000000005,,7,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,3952,Alex Caruso,OKC,TOR,ra,thescore,6.5,under,-120.0,0.5455,0.5101,0.7879,0.24240000000000006,0.27780000000000005,,7,1.0,1.0,100.0,pending,,,0.5208087905301102,-0.0247
 2026-12-13,firehose,pregame,6336,Daniss Jenkins,DET,IND,pa,draftkings,20.5,under,-120.0,0.5455,0.5123,0.7879,0.24240000000000006,0.27560000000000007,,5,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5931,Amen Thompson,HOU,CHI,stl,draftkings,0.5,under,175.0,0.3636,0.3408,0.6059,0.24230000000000002,0.2651,,4,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,6336,Daniss Jenkins,DET,IND,pr,fanduel,18.5,under,-111.0,0.5261,0.4958,0.7684,0.24229999999999996,0.27259999999999995,,6,1.0,1.0,100.0,pending,,,,
@@ -105,7 +105,7 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,pregame,4108,Jayson Tatum,BOS,BKN,pa,draftkings,33.5,under,-113.0,0.5305,0.496,0.7694,0.2389,0.2734,,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,3114,Paul George,BOS,BKN,pra,thescore,28.5,under,-115.0,0.5349,0.5,0.7719,0.237,0.27190000000000003,,2,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,4375,Michael Porter Jr.,NOP,SAC,pa,draftkings,21.5,under,-104.0,0.5098,0.4776,0.7464,0.23659999999999992,0.26879999999999993,,5,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,4387,Shai Gilgeous-Alexander,OKC,TOR,pr,betmgm,35.5,under,-105.0,0.5122,0.4797,0.7474,0.23519999999999996,0.26769999999999994,,6,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,4387,Shai Gilgeous-Alexander,OKC,TOR,pr,betmgm,35.5,under,-105.0,0.5122,0.4797,0.7474,0.23519999999999996,0.26769999999999994,,6,1.0,1.0,100.0,pending,,,0.5060589337008413,-0.0061
 2026-12-13,firehose,morning,3888,Ivica Zubac,IND,DET,pr,betmgm,22.5,under,-110.0,0.5238,0.4899,0.7589,0.23509999999999998,0.269,,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5111,Tre Jones,CHI,HOU,pra,betrivers,19.5,under,-114.0,0.5327,0.496,0.7669,0.23420000000000007,0.27090000000000003,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5704,Tari Eason,HOU,CHI,pra,caesars,15.5,under,-104.0,0.5098,0.4751,0.7434,0.23359999999999992,0.2682999999999999,,4,1.0,1.0,100.0,pending,,,,
@@ -118,9 +118,9 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,pregame,3888,Ivica Zubac,IND,DET,pra,draftkings,24.5,under,-108.0,0.5192,0.4858,0.7504,0.23119999999999996,0.26459999999999995,,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5704,Tari Eason,HOU,CHI,pr,betmgm,14.5,under,-110.0,0.5238,0.4899,0.7544,0.23059999999999992,0.26449999999999996,,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5938,Matas Buzelis,CHI,HOU,pa,caesars,18.5,under,-113.0,0.5305,0.495,0.7604,0.2299,0.26539999999999997,,7,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,3952,Alex Caruso,OKC,TOR,pa,betmgm,10.5,under,100.0,0.5,0.4653,0.7279,0.2279,0.2626,,6,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,6289,Ajay Mitchell,OKC,TOR,pr,betmgm,21.5,under,-115.0,0.5349,0.5,0.7619,0.22699999999999998,0.2619,,5,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,6289,Ajay Mitchell,OKC,TOR,pra,betmgm,25.5,under,-110.0,0.5238,0.4899,0.7484,0.2245999999999999,0.25849999999999995,,5,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,3952,Alex Caruso,OKC,TOR,pa,betmgm,10.5,under,100.0,0.5,0.4653,0.7279,0.2279,0.2626,,6,1.0,1.0,100.0,pending,,,0.47969543147208116,-0.0203
+2026-12-13,firehose,morning,6289,Ajay Mitchell,OKC,TOR,pr,betmgm,21.5,under,-115.0,0.5349,0.5,0.7619,0.22699999999999998,0.2619,,5,1.0,1.0,100.0,pending,,,0.5237316226384214,-0.0112
+2026-12-13,firehose,morning,6289,Ajay Mitchell,OKC,TOR,pra,betmgm,25.5,under,-110.0,0.5238,0.4899,0.7484,0.2245999999999999,0.25849999999999995,,5,1.0,1.0,100.0,pending,,,0.5208308741077677,-0.003
 2026-12-13,firehose,pregame,4108,Jayson Tatum,BOS,BKN,ra,fanduel,14.5,under,-111.0,0.5261,0.4958,0.7499,0.2238,0.2541,,7,1.0,1.0,100.0,pending,,,0.5020226049992393,-0.0241
 2026-12-13,firehose,morning,5120,Aaron Nesmith,IND,DET,ra,caesars,6.5,under,-129.0,0.5633,0.5249,0.7864,0.22309999999999997,0.26149999999999995,,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,4108,Jayson Tatum,BOS,BKN,pr,draftkings,35.5,under,-121.0,0.5475,0.5144,0.7694,0.2219,0.255,,2,1.0,1.0,100.0,pending,,,0.4846474052926981,-0.0629
@@ -134,9 +134,9 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,morning,5403,Isaiah Jackson,LAC,SAS,pr,caesars,12.5,under,-110.0,0.5238,0.4889,0.7414,0.2175999999999999,0.25249999999999995,,5,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,4147,Isaiah Hartenstein,OKC,TOR,pr,caesars,18.5,under,102.0,0.495,0.4629,0.7124,0.21740000000000004,0.24950000000000006,,5,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,4749,Darius Garland,LAC,SAS,reb,betrivers,2.5,under,-129.0,0.5633,0.5238,0.7799,0.21660000000000001,0.2561,0.5282,8,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,4387,Shai Gilgeous-Alexander,OKC,TOR,pra,betmgm,41.5,under,-115.0,0.5349,0.5,0.7494,0.2144999999999999,0.24939999999999996,,4,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,4387,Shai Gilgeous-Alexander,OKC,TOR,pra,betmgm,41.5,under,-115.0,0.5349,0.5,0.7494,0.2144999999999999,0.24939999999999996,,4,1.0,1.0,100.0,pending,,,0.5168986083499006,-0.018
 2026-12-13,firehose,morning,5264,Isaac Okoro,CHI,HOU,pts,betmgm,7.5,under,105.0,0.4878,0.4518,0.7009,0.21309999999999996,0.2491,0.4523,7,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,6289,Ajay Mitchell,OKC,TOR,pa,betmgm,21.5,under,-110.0,0.5238,0.4899,0.7369,0.21309999999999996,0.247,,6,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,6289,Ajay Mitchell,OKC,TOR,pa,betmgm,21.5,under,-110.0,0.5238,0.4899,0.7369,0.21309999999999996,0.247,,6,1.0,1.0,100.0,pending,,,0.5203045685279188,-0.0035
 2026-12-13,firehose,pregame,4147,Isaiah Hartenstein,OKC,TOR,ra,draftkings,13.5,under,-102.0,0.505,0.4727,0.7174,0.21240000000000003,0.24470000000000003,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5169,Jalen Smith,CHI,HOU,ra,thescore,8.5,under,-105.0,0.5122,0.4797,0.7244,0.21220000000000006,0.24470000000000003,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,3861,Brandon Ingram,LAC,SAS,pts,betmgm,20.5,under,-105.0,0.5122,0.4797,0.7239,0.2117,0.24419999999999997,0.4878,8,1.0,1.0,100.0,pending,,,,
@@ -146,9 +146,9 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,morning,2811,Kevin Durant,HOU,CHI,pr,draftkings,25.5,under,-111.0,0.5261,0.4938,0.7354,0.20930000000000004,0.24160000000000004,,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,4195,Derrick White,BOS,BKN,pa,fanduel,21.5,under,-114.0,0.5327,0.5,0.7414,0.2087,0.24139999999999995,,2,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,4151,Luke Kornet,SAS,LAC,blk,hardrock,0.5,under,150.0,0.4,0.3678,0.6084,0.20840000000000003,0.24060000000000004,,5,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,6975,Allen Graves,TOR,OKC,pa,thescore,8.5,under,100.0,0.5,0.4694,0.7084,0.20840000000000003,0.23900000000000005,,1,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,6975,Allen Graves,TOR,OKC,pa,thescore,8.5,under,100.0,0.5,0.4694,0.7084,0.20840000000000003,0.23900000000000005,,1,1.0,1.0,100.0,pending,,,0.4826435246995995,-0.0174
 2026-12-13,firehose,morning,5404,Alperen Sengun,HOU,CHI,pra,betmgm,39.5,under,-115.0,0.5349,0.5,0.7424,0.2074999999999999,0.24239999999999995,,5,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,6266,Jared McCain,OKC,TOR,pra,thescore,18.5,under,-115.0,0.5349,0.5,0.7424,0.2074999999999999,0.24239999999999995,,6,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,6266,Jared McCain,OKC,TOR,pra,thescore,18.5,under,-115.0,0.5349,0.5,0.7424,0.2074999999999999,0.24239999999999995,,6,1.0,1.0,100.0,pending,,,0.4949766918501849,-0.0399
 2026-12-13,firehose,pregame,3922,Pascal Siakam,IND,DET,pa,fanduel,23.5,under,-114.0,0.5327,0.5,0.7394,0.2067,0.23939999999999995,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6560,Danny Wolf,BKN,BOS,pr,betmgm,14.5,under,100.0,0.5,0.4653,0.7064,0.20640000000000003,0.24110000000000004,,6,1.0,1.0,100.0,pending,,,0.48592938416806786,-0.0141
 2026-12-13,firehose,pregame,3574,Julius Randle,BKN,BOS,pra,betmgm,31.5,under,-120.0,0.5455,0.5101,0.7504,0.20489999999999997,0.24029999999999996,,2,1.0,1.0,100.0,pending,,,,
@@ -166,12 +166,12 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,pregame,5418,Day'Ron Sharpe,BKN,BOS,pa,betmgm,12.5,under,-111.0,0.5261,0.491,0.7234,0.19730000000000003,0.23240000000000005,,7,1.0,1.0,100.0,pending,,,0.5182600227235838,-0.0078
 2026-12-13,firehose,morning,6268,Yves Missi,NOP,SAC,reb,betmgm,9.5,over,750.0,0.1176,0.11,0.3121,0.1945,0.2021,,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6975,Allen Graves,TOR,OKC,pra,thescore,13.5,under,-120.0,0.5455,0.5101,0.7379,0.19240000000000002,0.2278,,5,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,5201,Immanuel Quickley,TOR,OKC,pra,fanduel,26.5,under,-104.0,0.5098,0.4759,0.7014,0.1916,0.22550000000000003,0.4899,8,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,4462,Kenrich Williams,OKC,TOR,pa,hardrock,9.5,under,-120.0,0.5455,0.5101,0.7364,0.19090000000000007,0.22630000000000006,,5,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,5201,Immanuel Quickley,TOR,OKC,pra,fanduel,26.5,under,-104.0,0.5098,0.4759,0.7014,0.1916,0.22550000000000003,0.4899,8,1.0,1.0,100.0,pending,,,0.5,-0.0098
+2026-12-13,firehose,morning,4462,Kenrich Williams,OKC,TOR,pa,hardrock,9.5,under,-120.0,0.5455,0.5101,0.7364,0.19090000000000007,0.22630000000000006,,5,1.0,1.0,100.0,pending,,,0.4941267255423134,-0.0514
 2026-12-13,firehose,pregame,4195,Derrick White,BOS,BKN,pra,fanduel,25.5,under,-122.0,0.5495,0.5188,0.7399,0.1904,0.22109999999999996,,1,1.0,1.0,100.0,pending,,,0.48592938416806786,-0.0636
 2026-12-13,firehose,pregame,4462,Kenrich Williams,OKC,TOR,pr,fanduel,11.5,under,102.0,0.495,0.4669,0.6854,0.1904,0.21850000000000003,,4,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,6559,Egor Demin,BKN,BOS,pra,fanduel,13.5,under,100.0,0.5,0.4711,0.6894,0.1894,0.2183,,2,1.0,1.0,100.0,pending,,,0.5101214574898785,0.0101
-2026-12-13,firehose,pregame,5390,Scottie Barnes,TOR,OKC,ra,draftkings,12.5,under,-105.0,0.5122,0.4797,0.7009,0.18869999999999998,0.22119999999999995,,7,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,5390,Scottie Barnes,TOR,OKC,ra,draftkings,12.5,under,-105.0,0.5122,0.4797,0.7009,0.18869999999999998,0.22119999999999995,,7,1.0,1.0,100.0,pending,,,0.46429445792562163,-0.0479
 2026-12-13,firehose,morning,3861,Brandon Ingram,LAC,SAS,reb,betmgm,5.5,under,110.0,0.4762,0.4425,0.6644,0.18819999999999998,0.2219,0.4808,8,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,3574,Julius Randle,BKN,BOS,pa,betmgm,24.5,under,-110.0,0.5238,0.4899,0.7119,0.18809999999999993,0.22199999999999998,,7,1.0,1.0,100.0,pending,,,0.5039938650312761,-0.0198
 2026-12-13,firehose,morning,3888,Ivica Zubac,IND,DET,pa,betmgm,13.5,under,-105.0,0.5122,0.4797,0.6974,0.18520000000000003,0.2177,,7,1.0,1.0,100.0,pending,,,,
@@ -185,19 +185,19 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,morning,3888,Ivica Zubac,IND,DET,reb,betmgm,14.5,over,425.0,0.1905,0.1781,0.3696,0.17909999999999998,0.19149999999999998,,5,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,2811,Kevin Durant,HOU,CHI,threes,fanduel,1.5,under,100.0,0.5,0.4694,0.6789,0.17889999999999995,0.20949999999999996,0.4677,8,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,4947,Max Strus,LAC,SAS,reb,fanduel,3.5,under,126.0,0.4425,0.416,0.6214,0.17889999999999995,0.20539999999999997,,6,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,5201,Immanuel Quickley,TOR,OKC,pa,fanduel,22.5,under,-106.0,0.5146,0.4808,0.6934,0.17880000000000007,0.2126,,7,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,5201,Immanuel Quickley,TOR,OKC,pa,fanduel,22.5,under,-106.0,0.5146,0.4808,0.6934,0.17880000000000007,0.2126,,7,1.0,1.0,100.0,pending,,,0.5020951620566658,-0.0125
 2026-12-13,firehose,morning,6928,Keaton Wagler,LAC,SAS,pts,draftkings,14.5,over,507.0,0.1647,0.1541,0.3431,0.1784,0.18900000000000003,,5,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6931,Darius Acuff Jr.,SAC,NOP,pra,draftkings,36.5,under,-111.0,0.5261,0.4919,0.7039,0.17779999999999996,0.21199999999999997,0.5142,6,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,4462,Kenrich Williams,OKC,TOR,reb,hardrock,3.5,under,125.0,0.4444,0.4194,0.6219,0.1775,0.2025,,6,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,4462,Kenrich Williams,OKC,TOR,reb,hardrock,3.5,under,125.0,0.4444,0.4194,0.6219,0.1775,0.2025,,6,1.0,1.0,100.0,pending,,,0.3324432576769025,-0.112
 2026-12-13,firehose,morning,2811,Kevin Durant,HOU,CHI,pa,caesars,24.5,under,-122.0,0.5495,0.5131,0.7269,0.1774,0.2138,,7,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,6932,Aday Mara,OKC,TOR,reb,draftkings,7.5,under,-105.0,0.5122,0.4797,0.6894,0.17720000000000002,0.2097,0.5187,8,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,6932,Aday Mara,OKC,TOR,reb,draftkings,7.5,under,-105.0,0.5122,0.4797,0.6894,0.17720000000000002,0.2097,0.5187,8,1.0,1.0,100.0,pending,,,0.31015623809469506,-0.202
 2026-12-13,firehose,morning,3211,Tobias Harris,SAS,LAC,threes,hardrock,0.5,under,130.0,0.4348,0.4085,0.6114,0.17660000000000003,0.20290000000000008,,5,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5404,Alperen Sengun,HOU,CHI,ra,thescore,16.5,under,-115.0,0.5349,0.5,0.7094,0.1745,0.20940000000000003,,7,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,6932,Aday Mara,OKC,TOR,ra,hardrock,9.5,under,-115.0,0.5349,0.5,0.7079,0.17299999999999993,0.20789999999999997,,6,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,6266,Jared McCain,OKC,TOR,pa,hardrock,15.5,under,-120.0,0.5455,0.5101,0.7179,0.1724,0.20779999999999998,,5,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,4767,RJ Barrett,TOR,OKC,pra,fanduel,24.5,under,-102.0,0.505,0.4761,0.6754,0.1704,0.19929999999999998,,5,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,6932,Aday Mara,OKC,TOR,ra,hardrock,9.5,under,-115.0,0.5349,0.5,0.7079,0.17299999999999993,0.20789999999999997,,6,1.0,1.0,100.0,pending,,,0.3363131518352974,-0.1986
+2026-12-13,firehose,pregame,6266,Jared McCain,OKC,TOR,pa,hardrock,15.5,under,-120.0,0.5455,0.5101,0.7179,0.1724,0.20779999999999998,,5,1.0,1.0,100.0,pending,,,0.5,-0.0455
+2026-12-13,firehose,pregame,4767,RJ Barrett,TOR,OKC,pra,fanduel,24.5,under,-102.0,0.505,0.4761,0.6754,0.1704,0.19929999999999998,,5,1.0,1.0,100.0,pending,,,0.4717594473791141,-0.0332
 2026-12-13,firehose,morning,6585,Collin Murray-Boyles,TOR,OKC,pr,fanduel,13.5,under,100.0,0.5,0.4677,0.6699,0.16990000000000005,0.20220000000000005,,2,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,3870,Jakob Poeltl,TOR,OKC,stlblk,hardrock,1.5,under,110.0,0.4762,0.4393,0.6459,0.16970000000000002,0.2066,,4,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,3870,Jakob Poeltl,TOR,OKC,stlblk,hardrock,1.5,under,110.0,0.4762,0.4393,0.6459,0.16970000000000002,0.2066,,4,1.0,1.0,100.0,pending,,,0.42487419122933145,-0.0513
 2026-12-13,firehose,morning,6585,Collin Murray-Boyles,TOR,OKC,pra,thescore,15.5,under,-110.0,0.5238,0.4899,0.6934,0.16959999999999997,0.20350000000000001,,5,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,5114,Tyrese Haliburton,IND,DET,ast,hardrock,9.5,over,425.0,0.1905,0.1781,0.3596,0.16909999999999997,0.18149999999999997,,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,6585,Collin Murray-Boyles,TOR,OKC,pa,thescore,10.5,under,-110.0,0.5238,0.4899,0.6929,0.16909999999999992,0.20299999999999996,,4,1.0,1.0,100.0,pending,,,,
@@ -207,7 +207,7 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,pregame,3721,Kelly Oubre Jr.,IND,DET,ra,thescore,5.5,under,-125.0,0.5556,0.5203,0.7234,0.16780000000000006,0.20310000000000006,,4,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6931,Darius Acuff Jr.,SAC,NOP,pa,draftkings,33.5,under,-121.0,0.5475,0.5122,0.7139,0.1664,0.2017,,1,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,6559,Egor Demin,BKN,BOS,pa,fanduel,11.5,under,-114.0,0.5327,0.5,0.6989,0.16620000000000001,0.19889999999999997,,2,1.0,1.0,100.0,pending,,,0.52354773685175,-0.0092
-2026-12-13,firehose,morning,6932,Aday Mara,OKC,TOR,pts,draftkings,9.5,under,106.0,0.4854,0.4572,0.6509,0.16550000000000004,0.19370000000000004,,6,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,6932,Aday Mara,OKC,TOR,pts,draftkings,9.5,under,106.0,0.4854,0.4572,0.6509,0.16550000000000004,0.19370000000000004,,6,1.0,1.0,100.0,pending,,,0.3468191825074708,-0.1386
 2026-12-13,firehose,morning,4776,De'Andre Hunter,SAC,NOP,pr,fanduel,19.5,under,-102.0,0.505,0.4761,0.6694,0.1644,0.19329999999999997,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5230,Jalen Green,NOP,SAC,ra,thescore,6.5,under,-120.0,0.5455,0.5101,0.7094,0.16390000000000005,0.19930000000000003,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,4108,Jayson Tatum,BOS,BKN,reb,fanduel,7.5,under,114.0,0.4673,0.4405,0.6299,0.16260000000000002,0.1894,,6,1.0,1.0,100.0,pending,,,0.46897377506607485,0.0017
@@ -215,25 +215,25 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,pregame,6560,Danny Wolf,BKN,BOS,ast,betmgm,1.5,under,145.0,0.4082,0.3797,0.5705,0.1623,0.19080000000000003,,6,1.0,1.0,100.0,pending,,,0.3769470404984424,-0.0313
 2026-12-13,firehose,pregame,3721,Kelly Oubre Jr.,IND,DET,pra,caesars,17.5,under,-125.0,0.5556,0.5192,0.7174,0.16180000000000005,0.19820000000000004,,4,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5414,Herbert Jones,NOP,SAC,pra,draftkings,10.5,under,-107.0,0.5169,0.4856,0.6784,0.16149999999999998,0.19280000000000003,,6,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,5390,Scottie Barnes,TOR,OKC,pra,fanduel,38.5,under,-122.0,0.5495,0.5188,0.7094,0.15990000000000004,0.1906,,1,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,5390,Scottie Barnes,TOR,OKC,pra,fanduel,38.5,under,-122.0,0.5495,0.5188,0.7094,0.15990000000000004,0.1906,,1,1.0,1.0,100.0,pending,,,0.5171246675799823,-0.0324
 2026-12-13,firehose,morning,4470,Duncan Robinson,DET,IND,pts,caesars,20.5,over,400.0,0.2,0.187,0.3596,0.15959999999999996,0.17259999999999998,,1,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6541,Derik Queen,NOP,SAC,pr,hardrock,16.5,under,-115.0,0.5349,0.5,0.6934,0.15849999999999997,0.19340000000000002,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,4947,Max Strus,LAC,SAS,pts,fanduel,6.5,under,-110.0,0.5238,0.4918,0.6814,0.15759999999999996,0.1896,0.493,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,4147,Isaiah Hartenstein,OKC,TOR,pts,draftkings,7.5,under,113.0,0.4695,0.4431,0.6269,0.15740000000000004,0.18380000000000002,,4,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5182,Saddiq Bey,NOP,SAC,reb,fanduel,3.5,under,116.0,0.463,0.4355,0.6199,0.15689999999999998,0.1844,0.433,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,6559,Egor Demin,BKN,BOS,pr,fanduel,10.5,under,-102.0,0.505,0.4761,0.6614,0.15639999999999998,0.18529999999999996,,2,1.0,1.0,100.0,pending,,,0.48498667848292787,-0.02
-2026-12-13,firehose,morning,4767,RJ Barrett,TOR,OKC,pa,fanduel,20.5,under,-118.0,0.5413,0.5061,0.6974,0.15610000000000002,0.19130000000000003,,5,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,4767,RJ Barrett,TOR,OKC,pa,fanduel,20.5,under,-118.0,0.5413,0.5061,0.6974,0.15610000000000002,0.19130000000000003,,5,1.0,1.0,100.0,pending,,,0.5101214574898785,-0.0312
 2026-12-13,firehose,morning,6354,Tolu Smith,DET,IND,reb,draftkings,6.5,under,-139.0,0.5816,0.5438,0.7374,0.15580000000000005,0.1936000000000001,,5,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,5201,Immanuel Quickley,TOR,OKC,pr,fanduel,19.5,under,-104.0,0.5098,0.4812,0.6654,0.15559999999999996,0.18419999999999997,,7,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,5201,Immanuel Quickley,TOR,OKC,pr,fanduel,19.5,under,-104.0,0.5098,0.4812,0.6654,0.15559999999999996,0.18419999999999997,,7,1.0,1.0,100.0,pending,,,0.4949766918501849,-0.0148
 2026-12-13,firehose,morning,4776,De'Andre Hunter,SAC,NOP,pra,thescore,22.5,under,-120.0,0.5455,0.5101,0.7009,0.15539999999999998,0.19079999999999997,,3,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,4195,Derrick White,BOS,BKN,pr,fanduel,18.5,under,100.0,0.5,0.4677,0.6539,0.15390000000000004,0.18620000000000003,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5699,Keegan Murray,SAC,NOP,pa,thescore,14.5,under,-105.0,0.5122,0.4797,0.6659,0.15370000000000006,0.18620000000000003,,3,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5938,Matas Buzelis,CHI,HOU,ra,draftkings,6.5,under,111.0,0.4739,0.4447,0.6274,0.15349999999999997,0.18269999999999997,,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6546,Jeremiah Fears,NOP,SAC,ra,betmgm,9.5,under,-125.0,0.5556,0.5203,0.7084,0.15280000000000005,0.18810000000000004,,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6541,Derik Queen,NOP,SAC,pra,betrivers,19.5,under,-121.0,0.5475,0.5089,0.6999,0.15239999999999998,0.19099999999999995,,1,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,4767,RJ Barrett,TOR,OKC,pr,fanduel,21.5,under,-112.0,0.5283,0.4939,0.6804,0.1521,0.1865,,7,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,4767,RJ Barrett,TOR,OKC,pr,fanduel,21.5,under,-112.0,0.5283,0.4939,0.6804,0.1521,0.1865,,7,1.0,1.0,100.0,pending,,,0.4898785425101214,-0.0384
 2026-12-13,firehose,morning,5111,Tre Jones,CHI,HOU,pts,caesars,20.5,over,675.0,0.129,0.1207,0.2811,0.1521,0.16040000000000001,,1,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,5390,Scottie Barnes,TOR,OKC,pa,thescore,30.5,under,-105.0,0.5122,0.4797,0.6629,0.15070000000000006,0.18320000000000003,,7,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,5390,Scottie Barnes,TOR,OKC,pa,thescore,30.5,under,-105.0,0.5122,0.4797,0.6629,0.15070000000000006,0.18320000000000003,,7,1.0,1.0,100.0,pending,,,0.47397256380263264,-0.0382
 2026-12-13,firehose,morning,4827,Nic Claxton,CHI,HOU,pr,draftkings,11.5,under,-114.0,0.5327,0.498,0.6829,0.1502,0.18489999999999995,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6560,Danny Wolf,BKN,BOS,reb,betmgm,5.5,under,100.0,0.5,0.4653,0.6499,0.14990000000000003,0.18460000000000004,,6,1.0,1.0,100.0,pending,,,0.48581617766250607,-0.0142
 2026-12-13,firehose,morning,5809,Victor Wembanyama,SAS,LAC,blk,thescore,2.5,over,-120.0,0.5455,0.5047,0.6949,0.14939999999999998,0.19019999999999992,,2,1.0,1.0,100.0,pending,,,,
@@ -244,12 +244,12 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,morning,5704,Tari Eason,HOU,CHI,reb,draftkings,5.5,under,-116.0,0.537,0.502,0.6839,0.14689999999999992,0.18189999999999995,0.507,8,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5182,Saddiq Bey,NOP,SAC,pts,draftkings,12.5,under,-118.0,0.5413,0.5115,0.6879,0.14659999999999995,0.1764,0.5323,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5122,Patrick Williams,CHI,HOU,pr,thescore,8.5,under,-120.0,0.5455,0.5101,0.6914,0.14590000000000003,0.18130000000000002,,2,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,5201,Immanuel Quickley,TOR,OKC,ra,hardrock,10.5,under,-105.0,0.5122,0.4797,0.6574,0.1452,0.17769999999999997,,6,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,5201,Immanuel Quickley,TOR,OKC,ra,hardrock,10.5,under,-105.0,0.5122,0.4797,0.6574,0.1452,0.17769999999999997,,6,1.0,1.0,100.0,pending,,,0.4958445875753168,-0.0164
 2026-12-13,firehose,morning,2811,Kevin Durant,HOU,CHI,pts,draftkings,34.5,over,1760.0,0.0538,0.0503,0.1987,0.14489999999999997,0.14839999999999998,,6,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,3870,Jakob Poeltl,TOR,OKC,pts,fanduel,10.5,under,-113.0,0.5305,0.5,0.6744,0.14390000000000003,0.1744,0.5212,8,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,3870,Jakob Poeltl,TOR,OKC,pts,fanduel,10.5,under,-113.0,0.5305,0.5,0.6744,0.14390000000000003,0.1744,0.5212,8,1.0,1.0,100.0,pending,,,0.48240894039735105,-0.0481
 2026-12-13,firehose,morning,4827,Nic Claxton,CHI,HOU,pra,hardrock,12.5,under,100.0,0.5,0.4694,0.6439,0.14390000000000003,0.17450000000000004,,2,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,4827,Nic Claxton,CHI,HOU,reb,betrivers,4.5,under,-113.0,0.5305,0.4931,0.6744,0.14390000000000003,0.18130000000000002,0.5192,7,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,3870,Jakob Poeltl,TOR,OKC,reb,draftkings,8.5,under,-115.0,0.5349,0.5,0.6779,0.1429999999999999,0.17789999999999995,0.5302,8,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,3870,Jakob Poeltl,TOR,OKC,reb,draftkings,8.5,under,-115.0,0.5349,0.5,0.6779,0.1429999999999999,0.17789999999999995,0.5302,8,1.0,1.0,100.0,pending,,,0.5,-0.0349
 2026-12-13,firehose,morning,6354,Tolu Smith,DET,IND,pts,draftkings,7.5,under,106.0,0.4854,0.458,0.6274,0.14199999999999996,0.16939999999999994,,5,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,3865,Domantas Sabonis,SAC,NOP,reb,betmgm,16.5,over,550.0,0.1538,0.1439,0.2956,0.14179999999999998,0.15169999999999997,,5,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5111,Tre Jones,CHI,HOU,ra,hardrock,6.5,under,110.0,0.4762,0.4494,0.6179,0.1417,0.16849999999999998,,4,1.0,1.0,100.0,pending,,,,
@@ -267,7 +267,7 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,morning,5414,Herbert Jones,NOP,SAC,stl,fanduel,1.5,under,-188.0,0.6528,0.6104,0.7889,0.1361,0.1785,,5,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5264,Isaac Okoro,CHI,HOU,ast,fanduel,1.5,over,-120.0,0.5455,0.5101,0.6814,0.13590000000000002,0.1713,,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5704,Tari Eason,HOU,CHI,pts,caesars,8.5,under,-106.0,0.5146,0.4791,0.6499,0.1353000000000001,0.1708,0.4808,7,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,6261,Ja'Kobe Walter,TOR,OKC,pra,thescore,15.5,under,-125.0,0.5556,0.5203,0.6909,0.13529999999999998,0.17059999999999997,,3,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,6261,Ja'Kobe Walter,TOR,OKC,pra,thescore,15.5,under,-125.0,0.5556,0.5203,0.6909,0.13529999999999998,0.17059999999999997,,3,1.0,1.0,100.0,pending,,,0.45999816960162176,-0.0956
 2026-12-13,firehose,morning,3597,Zach LaVine,SAC,NOP,pts,betmgm,24.5,over,875.0,0.1026,0.0959,0.2371,0.1345,0.1412,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5699,Keegan Murray,SAC,NOP,ra,hardrock,6.5,under,115.0,0.4651,0.4401,0.5995,0.13440000000000002,0.15940000000000004,,2,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,4462,Kenrich Williams,OKC,TOR,ra,caesars,5.5,under,-118.0,0.5413,0.505,0.6739,0.13260000000000005,0.16890000000000005,,3,1.0,1.0,100.0,pending,,,,
@@ -275,19 +275,19 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,pregame,5932,Ausar Thompson,DET,IND,stlblk,hardrock,2.5,under,115.0,0.4651,0.4305,0.597,0.13189999999999996,0.16649999999999998,,4,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6250,Stephon Castle,SAS,LAC,pts,fanduel,22.5,under,-114.0,0.5327,0.5,0.6644,0.13170000000000004,0.1644,0.5101,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5643,Jabari Smith Jr.,HOU,CHI,reb,fanduel,5.5,under,116.0,0.463,0.4355,0.5945,0.1315,0.15900000000000003,0.433,8,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,5390,Scottie Barnes,TOR,OKC,reb,fanduel,6.5,under,106.0,0.4854,0.4572,0.6164,0.13099999999999995,0.15919999999999995,0.5081,9,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,5390,Scottie Barnes,TOR,OKC,reb,fanduel,6.5,under,106.0,0.4854,0.4572,0.6164,0.13099999999999995,0.15919999999999995,0.5081,9,1.0,1.0,100.0,pending,,,0.4693877551020408,-0.016
 2026-12-13,firehose,morning,4083,Derrick Jones Jr.,LAC,SAS,reb,thescore,4.5,under,-130.0,0.5652,0.5306,0.6959,0.13069999999999993,0.1653,0.5411,8,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,6266,Jared McCain,OKC,TOR,ra,caesars,4.5,under,-110.0,0.5238,0.4889,0.6544,0.13059999999999994,0.16549999999999998,,5,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,6289,Ajay Mitchell,OKC,TOR,reb,betmgm,3.5,under,105.0,0.4878,0.4554,0.6184,0.13059999999999994,0.16299999999999992,0.4677,8,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,6266,Jared McCain,OKC,TOR,ra,caesars,4.5,under,-110.0,0.5238,0.4889,0.6544,0.13059999999999994,0.16549999999999998,,5,1.0,1.0,100.0,pending,,,0.5,-0.0238
+2026-12-13,firehose,morning,6289,Ajay Mitchell,OKC,TOR,reb,betmgm,3.5,under,105.0,0.4878,0.4554,0.6184,0.13059999999999994,0.16299999999999992,0.4677,8,1.0,1.0,100.0,pending,,,0.48399487836107546,-0.0038
 2026-12-13,firehose,morning,4195,Derrick White,BOS,BKN,pts,caesars,15.5,under,-113.0,0.5305,0.495,0.6604,0.12990000000000002,0.1654,,6,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,5390,Scottie Barnes,TOR,OKC,threes,draftkings,1.5,under,-183.0,0.6466,0.6061,0.7759,0.12930000000000008,0.16980000000000006,0.6141,8,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,5390,Scottie Barnes,TOR,OKC,threes,draftkings,1.5,under,-183.0,0.6466,0.6061,0.7759,0.12930000000000008,0.16980000000000006,0.6141,8,1.0,1.0,100.0,pending,,,0.6182835671118292,-0.0283
 2026-12-13,firehose,pregame,4147,Isaiah Hartenstein,OKC,TOR,reb,draftkings,10.5,under,-108.0,0.5192,0.4858,0.6484,0.12919999999999998,0.16259999999999997,0.5142,8,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6928,Keaton Wagler,LAC,SAS,reb,draftkings,6.5,over,1100.0,0.0833,0.0779,0.2121,0.12880000000000003,0.1342,,3,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,5333,Neemias Queta,BOS,BKN,ast,thescore,1.5,under,130.0,0.4348,0.4085,0.5635,0.12869999999999998,0.15500000000000003,,2,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5414,Herbert Jones,NOP,SAC,pr,draftkings,8.5,under,-111.0,0.5261,0.4929,0.6544,0.12829999999999997,0.16149999999999998,,5,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,3952,Alex Caruso,OKC,TOR,pts,draftkings,7.5,under,104.0,0.4902,0.4653,0.6174,0.12719999999999992,0.15209999999999996,0.4535,5,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,3952,Alex Caruso,OKC,TOR,pts,draftkings,7.5,under,104.0,0.4902,0.4653,0.6174,0.12719999999999992,0.15209999999999996,0.4535,5,1.0,1.0,100.0,pending,,,0.44486013208339925,-0.0453
 2026-12-13,firehose,morning,3574,Julius Randle,BKN,BOS,threes,draftkings,1.5,under,106.0,0.4854,0.4549,0.6119,0.1265,0.15699999999999997,,6,1.0,1.0,100.0,pending,,,0.47969543147208116,-0.0057
-2026-12-13,firehose,pregame,3952,Alex Caruso,OKC,TOR,reb,betmgm,3.5,under,105.0,0.4878,0.4554,0.6139,0.1261,0.15849999999999997,,7,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,3952,Alex Caruso,OKC,TOR,reb,betmgm,3.5,under,105.0,0.4878,0.4554,0.6139,0.1261,0.15849999999999997,,7,1.0,1.0,100.0,pending,,,0.4898785425101214,0.0021
 2026-12-13,firehose,morning,4827,Nic Claxton,CHI,HOU,pa,draftkings,8.5,under,-119.0,0.5434,0.5092,0.6694,0.126,0.1602,,5,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5404,Alperen Sengun,HOU,CHI,reb,betmgm,9.5,under,-105.0,0.5122,0.4754,0.6374,0.12519999999999998,0.16199999999999998,0.5142,8,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,3574,Julius Randle,BKN,BOS,ra,betmgm,10.5,under,-110.0,0.5238,0.4899,0.6489,0.1251,0.15900000000000003,,7,1.0,1.0,100.0,pending,,,0.5101214574898785,-0.0137
@@ -302,9 +302,9 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,morning,5182,Saddiq Bey,NOP,SAC,ast,betrivers,2.5,under,-157.0,0.6109,0.5677,0.7319,0.121,0.1642,,1,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5414,Herbert Jones,NOP,SAC,ra,caesars,4.5,under,-113.0,0.5305,0.495,0.6514,0.12090000000000001,0.15639999999999998,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,2811,Kevin Durant,HOU,CHI,ast,hardrock,3.5,under,110.0,0.4762,0.4494,0.597,0.12079999999999996,0.14759999999999995,0.4496,8,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,4767,RJ Barrett,TOR,OKC,ra,caesars,7.5,under,111.0,0.4739,0.4426,0.5945,0.12060000000000004,0.15190000000000003,,6,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,4767,RJ Barrett,TOR,OKC,ra,caesars,7.5,under,111.0,0.4739,0.4426,0.5945,0.12060000000000004,0.15190000000000003,,6,1.0,1.0,100.0,pending,,,0.43925233644859807,-0.0346
 2026-12-13,firehose,morning,5931,Amen Thompson,HOU,CHI,pr,betmgm,23.5,under,-105.0,0.5122,0.4797,0.6314,0.11919999999999997,0.15169999999999995,,7,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,6289,Ajay Mitchell,OKC,TOR,ra,caesars,7.5,under,-104.0,0.5098,0.4751,0.6289,0.11909999999999998,0.1538,,6,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,6289,Ajay Mitchell,OKC,TOR,ra,caesars,7.5,under,-104.0,0.5098,0.4751,0.6289,0.11909999999999998,0.1538,,6,1.0,1.0,100.0,pending,,,0.5,-0.0098
 2026-12-13,firehose,morning,5938,Matas Buzelis,CHI,HOU,reb,caesars,4.5,under,118.0,0.4587,0.4289,0.577,0.11829999999999996,0.14809999999999995,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6931,Darius Acuff Jr.,SAC,NOP,pts,fanduel,39.5,over,1399.0,0.0667,0.0624,0.1847,0.11800000000000001,0.1223,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,4375,Michael Porter Jr.,NOP,SAC,pts,draftkings,34.5,over,1700.0,0.0556,0.052,0.1732,0.1176,0.1212,,6,1.0,1.0,100.0,pending,,,,
@@ -315,11 +315,11 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,morning,3861,Brandon Ingram,LAC,SAS,threes,betmgm,1.5,under,105.0,0.4878,0.4554,0.6024,0.11460000000000004,0.14700000000000002,0.4621,8,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,3574,Julius Randle,BKN,BOS,pts,caesars,32.5,over,1100.0,0.0833,0.0779,0.1977,0.11439999999999999,0.11979999999999999,,1,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,5401,Trey Murphy III,BKN,BOS,pts,fanduel,15.5,under,100.0,0.5,0.4711,0.6144,0.11439999999999995,0.14329999999999993,,5,1.0,1.0,100.0,pending,,,0.4850989430183581,-0.0149
-2026-12-13,firehose,morning,4387,Shai Gilgeous-Alexander,OKC,TOR,pts,draftkings,44.5,over,1060.0,0.0862,0.0806,0.1992,0.11299999999999999,0.11859999999999998,,6,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,5390,Scottie Barnes,TOR,OKC,ast,fanduel,5.5,under,122.0,0.4505,0.425,0.5625,0.11199999999999999,0.1375,0.4298,9,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,4387,Shai Gilgeous-Alexander,OKC,TOR,pts,draftkings,44.5,over,1060.0,0.0862,0.0806,0.1992,0.11299999999999999,0.11859999999999998,,6,1.0,1.0,100.0,pending,,,0.08900756564307964,0.0028
+2026-12-13,firehose,pregame,5390,Scottie Barnes,TOR,OKC,ast,fanduel,5.5,under,122.0,0.4505,0.425,0.5625,0.11199999999999999,0.1375,0.4298,9,1.0,1.0,100.0,pending,,,0.4366812227074235,-0.0138
 2026-12-13,firehose,morning,6261,Ja'Kobe Walter,TOR,OKC,pr,draftkings,13.5,under,-122.0,0.5495,0.5153,0.6614,0.1119,0.1461,,5,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,3922,Pascal Siakam,IND,DET,reb,betmgm,9.5,over,900.0,0.1,0.0935,0.2116,0.1116,0.11810000000000001,,7,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,6261,Ja'Kobe Walter,TOR,OKC,reb,fanduel,5.5,over,599.0,0.1431,0.1338,0.2546,0.11149999999999999,0.12079999999999999,,6,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,6261,Ja'Kobe Walter,TOR,OKC,reb,fanduel,5.5,over,599.0,0.1431,0.1338,0.2546,0.11149999999999999,0.12079999999999999,,6,1.0,1.0,100.0,pending,,,0.1780151312861593,0.0349
 2026-12-13,firehose,morning,6261,Ja'Kobe Walter,TOR,OKC,pa,caesars,11.5,under,-109.0,0.5215,0.4869,0.6319,0.11040000000000005,0.14500000000000002,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6268,Yves Missi,NOP,SAC,pra,hardrock,12.5,under,-110.0,0.5238,0.4899,0.6339,0.11009999999999998,0.14400000000000002,,4,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6336,Daniss Jenkins,DET,IND,pts,betmgm,24.5,over,875.0,0.1026,0.0959,0.2126,0.11000000000000001,0.11670000000000001,,6,1.0,1.0,100.0,pending,,,,
@@ -328,29 +328,29 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,morning,4449,Kevin Huerter,DET,IND,pts,draftkings,17.5,over,710.0,0.1235,0.1155,0.2326,0.1091,0.1171,,3,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,4749,Darius Garland,LAC,SAS,pra,betmgm,28.5,under,-120.0,0.5455,0.5101,0.6544,0.1089,0.14429999999999998,0.5192,3,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,4159,John Collins,DET,IND,pts,betmgm,19.5,over,475.0,0.1739,0.1626,0.2826,0.10870000000000002,0.12000000000000002,,7,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,5390,Scottie Barnes,TOR,OKC,pts,draftkings,39.5,over,1440.0,0.0649,0.0607,0.1732,0.1083,0.11249999999999999,,6,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,5201,Immanuel Quickley,TOR,OKC,reb,fanduel,3.5,under,114.0,0.4673,0.4405,0.5745,0.10720000000000002,0.134,0.4365,8,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,4767,RJ Barrett,TOR,OKC,reb,draftkings,8.5,over,920.0,0.098,0.0917,0.2051,0.1071,0.1134,,3,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,5390,Scottie Barnes,TOR,OKC,pts,draftkings,39.5,over,1440.0,0.0649,0.0607,0.1732,0.1083,0.11249999999999999,,6,1.0,1.0,100.0,pending,,,0.06458072187147938,-0.0003
+2026-12-13,firehose,morning,5201,Immanuel Quickley,TOR,OKC,reb,fanduel,3.5,under,114.0,0.4673,0.4405,0.5745,0.10720000000000002,0.134,0.4365,8,1.0,1.0,100.0,pending,,,0.44416822769761943,-0.0231
+2026-12-13,firehose,morning,4767,RJ Barrett,TOR,OKC,reb,draftkings,8.5,over,920.0,0.098,0.0917,0.2051,0.1071,0.1134,,3,1.0,1.0,100.0,pending,,,0.10995052226498078,0.012
 2026-12-13,firehose,morning,5699,Keegan Murray,SAC,NOP,pts,draftkings,12.5,under,101.0,0.4975,0.4698,0.6044,0.10690000000000005,0.13460000000000005,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5264,Isaac Okoro,CHI,HOU,ra,caesars,4.5,under,-117.0,0.5392,0.503,0.6459,0.10670000000000002,0.14290000000000003,,7,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,6932,Aday Mara,OKC,TOR,ast,thescore,1.5,under,-105.0,0.5122,0.4797,0.6189,0.10670000000000002,0.1392,,5,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,6932,Aday Mara,OKC,TOR,ast,thescore,1.5,under,-105.0,0.5122,0.4797,0.6189,0.10670000000000002,0.1392,,5,1.0,1.0,100.0,pending,,,0.385482012546409,-0.1267
 2026-12-13,firehose,morning,3884,Buddy Hield,CHI,HOU,threes,betmgm,2.5,over,-110.0,0.5238,0.4899,0.6304,0.10659999999999992,0.14049999999999996,0.5171,8,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,6559,Egor Demin,BKN,BOS,threes,fanduel,1.5,under,-104.0,0.5098,0.4812,0.6164,0.10659999999999992,0.13519999999999993,,5,1.0,1.0,100.0,pending,,,0.5,-0.0098
 2026-12-13,firehose,morning,3922,Pascal Siakam,IND,DET,ast,fanduel,5.5,over,747.0,0.1181,0.1104,0.2246,0.1065,0.1142,,6,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,4767,RJ Barrett,TOR,OKC,pts,betmgm,29.5,over,1500.0,0.0625,0.0585,0.1687,0.10619999999999999,0.11019999999999999,,6,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,4767,RJ Barrett,TOR,OKC,pts,betmgm,29.5,over,1500.0,0.0625,0.0585,0.1687,0.10619999999999999,0.11019999999999999,,6,1.0,1.0,100.0,pending,,,0.07788161993769471,0.0154
 2026-12-13,firehose,morning,5931,Amen Thompson,HOU,CHI,pts,draftkings,29.5,over,1820.0,0.0521,0.0487,0.1582,0.1061,0.10950000000000001,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6928,Keaton Wagler,LAC,SAS,ast,hardrock,3.5,over,350.0,0.2222,0.2078,0.3281,0.1059,0.12029999999999999,,6,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,6975,Allen Graves,TOR,OKC,pts,betmgm,9.5,over,200.0,0.3333,0.3117,0.4375,0.10420000000000001,0.12580000000000002,,7,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,6975,Allen Graves,TOR,OKC,pts,betmgm,9.5,over,200.0,0.3333,0.3117,0.4375,0.10420000000000001,0.12580000000000002,,7,1.0,1.0,100.0,pending,,,0.3468933403573264,0.0136
 2026-12-13,firehose,morning,5169,Jalen Smith,CHI,HOU,pts,draftkings,24.5,over,1720.0,0.0549,0.0514,0.1582,0.1033,0.1068,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6546,Jeremiah Fears,NOP,SAC,reb,fanduel,7.5,over,1059.0,0.0863,0.0807,0.1892,0.1029,0.10850000000000001,,6,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,5390,Scottie Barnes,TOR,OKC,pr,fanduel,31.5,under,-108.0,0.5192,0.4896,0.6219,0.10270000000000001,0.13230000000000003,,7,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,5390,Scottie Barnes,TOR,OKC,pr,fanduel,31.5,under,-108.0,0.5192,0.4896,0.6219,0.10270000000000001,0.13230000000000003,,7,1.0,1.0,100.0,pending,,,0.48592938416806786,-0.0333
 2026-12-13,firehose,morning,3922,Pascal Siakam,IND,DET,pts,betmgm,29.5,over,700.0,0.125,0.1169,0.2276,0.1026,0.11069999999999999,,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,6585,Collin Murray-Boyles,TOR,OKC,pts,fanduel,8.5,under,104.0,0.4902,0.4628,0.592,0.10179999999999995,0.12919999999999998,0.4919,5,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,3211,Tobias Harris,SAS,LAC,reb,caesars,3.5,under,-112.0,0.5283,0.492,0.6299,0.10160000000000002,0.13790000000000002,,5,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,6289,Ajay Mitchell,OKC,TOR,pts,betmgm,17.5,under,-110.0,0.5238,0.4899,0.6254,0.10159999999999991,0.13549999999999995,0.5192,8,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,6289,Ajay Mitchell,OKC,TOR,pts,betmgm,17.5,under,-110.0,0.5238,0.4899,0.6254,0.10159999999999991,0.13549999999999995,0.5192,8,1.0,1.0,100.0,pending,,,0.5197289233604308,-0.0041
 2026-12-13,firehose,pregame,6929,Mikel Brown Jr.,BKN,BOS,ra,betmgm,5.5,under,115.0,0.4651,0.4335,0.5665,0.10139999999999999,0.133,,6,1.0,1.0,100.0,pending,,,0.445859872611465,-0.0192
 2026-12-13,firehose,pregame,4195,Derrick White,BOS,BKN,ast,fanduel,4.5,under,124.0,0.4464,0.4204,0.547,0.10060000000000002,0.12660000000000005,0.3993,7,1.0,1.0,100.0,pending,,,0.3486264514301898,-0.0978
-2026-12-13,firehose,pregame,4387,Shai Gilgeous-Alexander,OKC,TOR,reb,betrivers,4.5,under,-137.0,0.5781,0.5387,0.6784,0.10030000000000006,0.13970000000000005,0.5509,9,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,4387,Shai Gilgeous-Alexander,OKC,TOR,reb,betrivers,4.5,under,-137.0,0.5781,0.5387,0.6784,0.10030000000000006,0.13970000000000005,0.5509,9,1.0,1.0,100.0,pending,,,0.5310262249339252,-0.0471
 2026-12-13,firehose,pregame,6336,Daniss Jenkins,DET,IND,ra,fanduel,8.5,under,-138.0,0.5798,0.5467,0.6799,0.10009999999999997,0.13319999999999999,,4,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6250,Stephon Castle,SAS,LAC,ast,fanduel,7.5,under,118.0,0.4587,0.4307,0.5585,0.0998,0.12779999999999997,0.447,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5931,Amen Thompson,HOU,CHI,reb,fanduel,6.5,under,118.0,0.4587,0.4283,0.5565,0.0978,0.12819999999999998,0.4515,7,1.0,1.0,100.0,pending,,,,
@@ -364,13 +364,13 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,morning,4776,De'Andre Hunter,SAC,NOP,reb,fanduel,7.5,over,748.0,0.1179,0.1103,0.2131,0.0952,0.10280000000000002,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5366,Josh Giddey,CHI,HOU,reb,hardrock,6.5,under,-125.0,0.5556,0.5203,0.6504,0.0948,0.1301,0.5323,8,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5699,Keegan Murray,SAC,NOP,blk,hardrock,1.5,under,-220.0,0.6875,0.6322,0.7819,0.09440000000000004,0.14970000000000006,,4,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,3870,Jakob Poeltl,TOR,OKC,ast,hardrock,1.5,under,110.0,0.4762,0.4459,0.5705,0.0943,0.12459999999999999,,6,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,3870,Jakob Poeltl,TOR,OKC,ast,hardrock,1.5,under,110.0,0.4762,0.4459,0.5705,0.0943,0.12459999999999999,,6,1.0,1.0,100.0,pending,,,0.43481954859443683,-0.0414
 2026-12-13,firehose,pregame,5901,Noah Clowney,BKN,BOS,reb,fanduel,7.5,over,1057.0,0.0864,0.0808,0.1802,0.0938,0.0994,,4,1.0,1.0,100.0,pending,,,0.09837678307919331,0.012
 2026-12-13,firehose,morning,6585,Collin Murray-Boyles,TOR,OKC,ra,thescore,6.5,under,-130.0,0.5652,0.5306,0.6589,0.0937,0.12830000000000008,,5,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5932,Ausar Thompson,DET,IND,reb,caesars,12.5,over,650.0,0.1333,0.1247,0.2261,0.0928,0.10139999999999999,,5,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5291,Isaiah Joe,DET,IND,pts,caesars,29.5,over,1000.0,0.0909,0.085,0.1832,0.09230000000000001,0.0982,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5114,Tyrese Haliburton,IND,DET,reb,draftkings,6.5,over,1140.0,0.0806,0.0754,0.1727,0.09209999999999999,0.0973,,4,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,4387,Shai Gilgeous-Alexander,OKC,TOR,ra,caesars,9.5,under,-110.0,0.5238,0.4889,0.6159,0.09209999999999996,0.127,,7,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,4387,Shai Gilgeous-Alexander,OKC,TOR,ra,caesars,9.5,under,-110.0,0.5238,0.4889,0.6159,0.09209999999999996,0.127,,7,1.0,1.0,100.0,pending,,,0.4649026417924943,-0.0589
 2026-12-13,firehose,morning,6250,Stephon Castle,SAS,LAC,reb,fanduel,5.5,under,116.0,0.463,0.4355,0.555,0.09200000000000003,0.11950000000000005,0.433,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,3575,Marcus Smart,HOU,CHI,pra,betrivers,9.5,over,-152.0,0.6032,0.5641,0.6949,0.0917,0.13079999999999992,,4,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,4947,Max Strus,LAC,SAS,ra,fanduel,6.5,under,-114.0,0.5327,0.496,0.6244,0.0917,0.12839999999999996,,6,1.0,1.0,100.0,pending,,,,
@@ -393,9 +393,9 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,morning,4778,Rui Hachimura,LAC,SAS,pts,betmgm,19.5,over,600.0,0.1429,0.1336,0.2291,0.0862,0.0955,,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,5291,Isaiah Joe,DET,IND,reb,betmgm,3.5,under,-110.0,0.5238,0.4899,0.6094,0.08560000000000001,0.11950000000000005,,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5230,Jalen Green,NOP,SAC,pts,draftkings,24.5,over,830.0,0.1075,0.1006,0.1927,0.08520000000000001,0.09210000000000002,,5,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,4767,RJ Barrett,TOR,OKC,threes,fanduel,1.5,under,-112.0,0.5283,0.4969,0.6134,0.08509999999999995,0.11649999999999994,0.4939,8,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,4767,RJ Barrett,TOR,OKC,threes,fanduel,1.5,under,-112.0,0.5283,0.4969,0.6134,0.08509999999999995,0.11649999999999994,0.4939,8,1.0,1.0,100.0,pending,,,0.4960268053057605,-0.0323
 2026-12-13,firehose,morning,5643,Jabari Smith Jr.,HOU,CHI,pa,betmgm,15.5,under,-110.0,0.5238,0.4899,0.6089,0.08509999999999995,0.119,,7,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,5201,Immanuel Quickley,TOR,OKC,pts,fanduel,15.5,under,-102.0,0.505,0.4761,0.59,0.08499999999999996,0.11389999999999995,0.4796,9,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,5201,Immanuel Quickley,TOR,OKC,pts,fanduel,15.5,under,-102.0,0.505,0.4761,0.59,0.08499999999999996,0.11389999999999995,0.4796,9,1.0,1.0,100.0,pending,,,0.4930583101943673,-0.0119
 2026-12-13,firehose,morning,6268,Yves Missi,NOP,SAC,pr,hardrock,10.5,under,100.0,0.5,0.4694,0.585,0.08499999999999996,0.11559999999999998,,4,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,4776,De'Andre Hunter,SAC,NOP,pts,fanduel,24.5,over,749.0,0.1178,0.1102,0.2026,0.0848,0.0924,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6931,Darius Acuff Jr.,SAC,NOP,reb,draftkings,6.5,over,1000.0,0.0909,0.085,0.1757,0.0848,0.09069999999999999,,5,1.0,1.0,100.0,pending,,,,
@@ -403,7 +403,7 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,morning,5932,Ausar Thompson,DET,IND,stl,betrivers,1.5,over,-110.0,0.5238,0.4847,0.6084,0.08460000000000001,0.12370000000000003,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5404,Alperen Sengun,HOU,CHI,pts,caesars,21.5,under,-105.0,0.5122,0.4762,0.5965,0.08430000000000004,0.12030000000000002,,4,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5699,Keegan Murray,SAC,NOP,reb,draftkings,9.5,over,1120.0,0.082,0.0767,0.1662,0.08419999999999998,0.08949999999999998,,7,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,6261,Ja'Kobe Walter,TOR,OKC,stl,thescore,1.5,over,220.0,0.3125,0.2892,0.3966,0.08410000000000001,0.1074,,4,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,6261,Ja'Kobe Walter,TOR,OKC,stl,thescore,1.5,over,220.0,0.3125,0.2892,0.3966,0.08410000000000001,0.1074,,4,1.0,1.0,100.0,pending,,,0.33377837116154874,0.0213
 2026-12-13,firehose,morning,5122,Patrick Williams,CHI,HOU,pts,draftkings,9.5,over,277.0,0.2653,0.2481,0.3491,0.08380000000000004,0.10100000000000003,,2,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5230,Jalen Green,NOP,SAC,threes,thescore,1.5,under,-110.0,0.5238,0.4899,0.6074,0.08360000000000001,0.11750000000000005,0.5101,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,4749,Darius Garland,LAC,SAS,pr,caesars,20.5,under,-105.0,0.5122,0.4779,0.5955,0.08330000000000004,0.11760000000000004,,3,1.0,1.0,100.0,pending,,,,
@@ -411,11 +411,11 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,morning,5113,Devin Vassell,SAS,LAC,ast,betrivers,3.5,under,-112.0,0.5283,0.4911,0.6109,0.0826,0.11980000000000002,0.507,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6975,Allen Graves,TOR,OKC,ra,thescore,5.5,under,-120.0,0.5455,0.5101,0.6279,0.08240000000000003,0.11780000000000002,,3,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5114,Tyrese Haliburton,IND,DET,pts,hardrock,24.5,over,750.0,0.1176,0.11,0.1997,0.08209999999999999,0.08969999999999999,,6,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,4462,Kenrich Williams,OKC,TOR,ast,hardrock,1.5,under,-155.0,0.6078,0.5721,0.6899,0.08209999999999995,0.1177999999999999,,5,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,4462,Kenrich Williams,OKC,TOR,ast,hardrock,1.5,under,-155.0,0.6078,0.5721,0.6899,0.08209999999999995,0.1177999999999999,,5,1.0,1.0,100.0,pending,,,0.5445920303605312,-0.0632
 2026-12-13,firehose,morning,6268,Yves Missi,NOP,SAC,ra,thescore,7.5,under,-145.0,0.5918,0.5541,0.6734,0.0816,0.11929999999999996,,2,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5643,Jabari Smith Jr.,HOU,CHI,pra,betmgm,21.5,under,-105.0,0.5122,0.4754,0.5935,0.08130000000000004,0.11810000000000004,,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,3114,Paul George,BOS,BKN,pts,thescore,19.5,under,-115.0,0.5349,0.5,0.6159,0.08099999999999996,0.1159,,3,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,6975,Allen Graves,TOR,OKC,reb,draftkings,7.5,over,830.0,0.1075,0.1006,0.1882,0.08070000000000001,0.08760000000000001,,5,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,6975,Allen Graves,TOR,OKC,reb,draftkings,7.5,over,830.0,0.1075,0.1006,0.1882,0.08070000000000001,0.08760000000000001,,5,1.0,1.0,100.0,pending,,,0.10456520676226938,-0.0029
 2026-12-13,firehose,pregame,6336,Daniss Jenkins,DET,IND,ast,draftkings,8.5,over,990.0,0.0917,0.0858,0.1722,0.08049999999999999,0.08639999999999999,,3,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5931,Amen Thompson,HOU,CHI,pa,betmgm,20.5,under,-120.0,0.5455,0.5101,0.6259,0.08040000000000003,0.11580000000000001,,1,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5111,Tre Jones,CHI,HOU,reb,fanduel,5.5,over,1056.0,0.0865,0.0809,0.1657,0.07919999999999999,0.08479999999999999,,6,1.0,1.0,100.0,pending,,,,
@@ -425,16 +425,16 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,morning,5113,Devin Vassell,SAS,LAC,threes,fanduel,2.5,under,-166.0,0.6241,0.5851,0.7024,0.07830000000000004,0.11730000000000007,0.5905,8,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6541,Derik Queen,NOP,SAC,pts,caesars,16.5,over,500.0,0.1667,0.1559,0.2441,0.07740000000000002,0.0882,,1,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6268,Yves Missi,NOP,SAC,pa,hardrock,6.5,under,-125.0,0.5556,0.5203,0.6329,0.07730000000000004,0.11260000000000003,,4,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,4387,Shai Gilgeous-Alexander,OKC,TOR,stl,draftkings,0.5,under,173.0,0.3663,0.3433,0.4435,0.07719999999999999,0.10020000000000001,,6,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,4387,Shai Gilgeous-Alexander,OKC,TOR,stl,draftkings,0.5,under,173.0,0.3663,0.3433,0.4435,0.07719999999999999,0.10020000000000001,,6,1.0,1.0,100.0,pending,,,0.3494872596085562,-0.0168
 2026-12-13,firehose,morning,5182,Saddiq Bey,NOP,SAC,pr,draftkings,16.5,under,-117.0,0.5392,0.5051,0.6164,0.07719999999999994,0.11129999999999995,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5699,Keegan Murray,SAC,NOP,threes,betmgm,1.5,under,-118.0,0.5413,0.5071,0.6184,0.07709999999999995,0.11129999999999995,0.5192,8,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,2918,Brook Lopez,LAC,SAS,pr,fanduel,14.5,under,-102.0,0.505,0.4761,0.5815,0.07650000000000001,0.1054,,5,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,6289,Ajay Mitchell,OKC,TOR,threes,thescore,1.5,under,-225.0,0.6923,0.6472,0.7679,0.0756,0.12070000000000003,0.6638,8,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,6266,Jared McCain,OKC,TOR,pts,draftkings,24.5,over,1160.0,0.0794,0.0742,0.1547,0.0753,0.0805,,6,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,6289,Ajay Mitchell,OKC,TOR,threes,thescore,1.5,under,-225.0,0.6923,0.6472,0.7679,0.0756,0.12070000000000003,0.6638,8,1.0,1.0,100.0,pending,,,0.6662216288384513,-0.0261
+2026-12-13,firehose,pregame,6266,Jared McCain,OKC,TOR,pts,draftkings,24.5,over,1160.0,0.0794,0.0742,0.1547,0.0753,0.0805,,6,1.0,1.0,100.0,pending,,,0.08511652452207072,0.0057
 2026-12-13,firehose,morning,5169,Jalen Smith,CHI,HOU,ast,hardrock,1.5,under,110.0,0.4762,0.4494,0.5515,0.07529999999999998,0.10209999999999997,,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5643,Jabari Smith Jr.,HOU,CHI,ra,caesars,7.5,under,105.0,0.4878,0.4562,0.563,0.07519999999999993,0.10679999999999995,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5643,Jabari Smith Jr.,HOU,CHI,pts,caesars,23.5,over,1000.0,0.0909,0.085,0.1657,0.07479999999999999,0.08069999999999998,,1,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,6261,Ja'Kobe Walter,TOR,OKC,pts,draftkings,9.5,under,101.0,0.4975,0.469,0.572,0.07449999999999996,0.10299999999999998,0.4808,7,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,6261,Ja'Kobe Walter,TOR,OKC,pts,draftkings,9.5,under,101.0,0.4975,0.469,0.572,0.07449999999999996,0.10299999999999998,0.4808,7,1.0,1.0,100.0,pending,,,0.42351564256322816,-0.074
 2026-12-13,firehose,morning,4827,Nic Claxton,CHI,HOU,pts,thescore,14.5,over,1100.0,0.0833,0.0779,0.1572,0.07390000000000001,0.07930000000000001,,5,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5931,Amen Thompson,HOU,CHI,pra,betmgm,27.5,under,-120.0,0.5455,0.5101,0.6194,0.07389999999999997,0.10929999999999995,0.5192,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6931,Darius Acuff Jr.,SAC,NOP,pr,draftkings,28.5,under,-111.0,0.5261,0.4929,0.5995,0.07340000000000002,0.10660000000000003,,6,1.0,1.0,100.0,pending,,,,
@@ -445,13 +445,13 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,pregame,4147,Isaiah Hartenstein,OKC,TOR,ast,fanduel,2.5,under,134.0,0.4274,0.4033,0.499,0.0716,0.09570000000000001,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,3861,Brandon Ingram,LAC,SAS,ast,caesars,4.5,under,-138.0,0.5798,0.5526,0.6509,0.07110000000000005,0.09830000000000005,0.561,8,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,3575,Marcus Smart,HOU,CHI,pa,betrivers,9.5,over,120.0,0.4545,0.4251,0.5255,0.07099999999999995,0.10039999999999999,,5,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,6261,Ja'Kobe Walter,TOR,OKC,ra,caesars,4.5,under,103.0,0.4926,0.4601,0.5635,0.07090000000000002,0.10339999999999999,,5,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,6261,Ja'Kobe Walter,TOR,OKC,ra,caesars,4.5,under,103.0,0.4926,0.4601,0.5635,0.07090000000000002,0.10339999999999999,,5,1.0,1.0,100.0,pending,,,0.3621124462245957,-0.1305
 2026-12-13,firehose,morning,4449,Kevin Huerter,DET,IND,threes,betmgm,1.5,under,-120.0,0.5455,0.5101,0.6164,0.07089999999999996,0.10629999999999995,,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6541,Derik Queen,NOP,SAC,reb,draftkings,10.5,over,820.0,0.1087,0.1017,0.1792,0.0705,0.0775,,4,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,4195,Derrick White,BOS,BKN,reb,thescore,3.5,under,-150.0,0.6,0.5633,0.6704,0.07040000000000002,0.10709999999999997,,6,1.0,1.0,100.0,pending,,,0.523767082590612,-0.0762
 2026-12-13,firehose,pregame,4159,John Collins,DET,IND,threes,betrivers,1.5,over,123.0,0.4484,0.4176,0.5185,0.07009999999999994,0.10089999999999993,0.4581,8,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5704,Tari Eason,HOU,CHI,threes,thescore,1.5,under,-225.0,0.6923,0.6472,0.7624,0.07009999999999994,0.11519999999999997,0.6513,8,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,6975,Allen Graves,TOR,OKC,threes,betmgm,1.5,under,-160.0,0.6154,0.5752,0.6854,0.07000000000000006,0.11019999999999996,,7,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,6975,Allen Graves,TOR,OKC,threes,betmgm,1.5,under,-160.0,0.6154,0.5752,0.6854,0.07000000000000006,0.11019999999999996,,7,1.0,1.0,100.0,pending,,,0.6198856733017639,0.0045
 2026-12-13,firehose,morning,5728,Julian Champagnie,SAS,LAC,pts,draftkings,11.5,under,100.0,0.5,0.4711,0.57,0.06999999999999995,0.09889999999999993,,3,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5404,Alperen Sengun,HOU,CHI,stlblk,hardrock,1.5,under,110.0,0.4762,0.4393,0.546,0.06980000000000003,0.10670000000000002,,3,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,4108,Jayson Tatum,BOS,BKN,ast,betrivers,6.5,under,-110.0,0.5238,0.488,0.5935,0.06969999999999998,0.10550000000000004,0.5061,8,1.0,1.0,100.0,pending,,,0.4847854078405106,-0.039
@@ -459,11 +459,11 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,morning,5366,Josh Giddey,CHI,HOU,stl,hardrock,0.5,under,110.0,0.4762,0.4393,0.545,0.06880000000000003,0.10570000000000002,,4,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,5418,Day'Ron Sharpe,BKN,BOS,pts,thescore,14.5,over,550.0,0.1538,0.1439,0.2226,0.0688,0.07869999999999999,,6,1.0,1.0,100.0,pending,,,0.15602327867317803,0.0022
 2026-12-13,firehose,morning,4827,Nic Claxton,CHI,HOU,ast,hardrock,1.5,under,-140.0,0.5833,0.5506,0.6519,0.0686,0.10130000000000006,,6,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,6928,Keaton Wagler,LAC,SAS,threes,draftkings,1.5,over,217.0,0.3155,0.295,0.3841,0.0686,0.08910000000000001,,6,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,6928,Keaton Wagler,LAC,SAS,threes,draftkings,1.5,over,217.0,0.3155,0.2951,0.3841,0.0686,0.08900000000000002,,6,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6931,Darius Acuff Jr.,SAC,NOP,ast,draftkings,7.5,under,-104.0,0.5098,0.4768,0.5775,0.06769999999999998,0.10070000000000001,0.504,8,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6268,Yves Missi,NOP,SAC,ast,hardrock,1.5,under,-195.0,0.661,0.623,0.7284,0.06740000000000002,0.10540000000000005,,4,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6257,Reed Sheppard,HOU,CHI,pts,hardrock,19.5,over,1500.0,0.0625,0.0585,0.1297,0.06720000000000001,0.07120000000000001,,5,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,6266,Jared McCain,OKC,TOR,threes,betmgm,2.5,under,-140.0,0.5833,0.5446,0.6504,0.06709999999999994,0.1058,0.5893,9,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,6266,Jared McCain,OKC,TOR,threes,betmgm,2.5,under,-140.0,0.5833,0.5446,0.6504,0.06709999999999994,0.1058,0.5893,9,1.0,1.0,100.0,pending,,,0.5757448054250859,-0.0076
 2026-12-13,firehose,morning,4749,Darius Garland,LAC,SAS,ra,betmgm,9.5,under,-125.0,0.5556,0.5203,0.6219,0.06630000000000003,0.10160000000000002,,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,6585,Collin Murray-Boyles,TOR,OKC,ast,draftkings,3.5,over,980.0,0.0926,0.0866,0.1587,0.0661,0.07210000000000001,,5,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,3575,Marcus Smart,HOU,CHI,ra,betrivers,4.5,over,-114.0,0.5327,0.4982,0.598,0.06530000000000002,0.0998,,7,1.0,1.0,100.0,pending,,,,
@@ -471,14 +471,14 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,morning,5418,Day'Ron Sharpe,BKN,BOS,stlblk,hardrock,1.5,under,140.0,0.4167,0.3846,0.482,0.06529999999999997,0.09739999999999999,,3,1.0,1.0,100.0,pending,,,0.40281386011673814,-0.0139
 2026-12-13,firehose,morning,5333,Neemias Queta,BOS,BKN,reb,hardrock,13.5,over,2500.0,0.0385,0.036,0.1037,0.06520000000000001,0.06770000000000001,,1,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,4470,Duncan Robinson,DET,IND,stl,betrivers,1.5,over,205.0,0.3279,0.3034,0.3931,0.06519999999999998,0.0897,,4,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,5390,Scottie Barnes,TOR,OKC,stl,draftkings,3.5,over,1180.0,0.0781,0.0723,0.1432,0.06509999999999999,0.07089999999999999,,4,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,5390,Scottie Barnes,TOR,OKC,stl,draftkings,3.5,over,1180.0,0.0781,0.0723,0.1432,0.06509999999999999,0.07089999999999999,,4,1.0,1.0,100.0,pending,,,0.08496176720475784,0.0069
 2026-12-13,firehose,morning,4470,Duncan Robinson,DET,IND,threes,betmgm,2.5,over,-160.0,0.6154,0.5752,0.6804,0.06500000000000006,0.10519999999999996,,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5704,Tari Eason,HOU,CHI,ast,betmgm,1.5,under,-135.0,0.5745,0.5347,0.6394,0.06489999999999996,0.10470000000000002,,6,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,4387,Shai Gilgeous-Alexander,OKC,TOR,ast,draftkings,5.5,under,-134.0,0.5726,0.5388,0.6374,0.06479999999999997,0.09860000000000002,0.5476,9,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,4387,Shai Gilgeous-Alexander,OKC,TOR,ast,draftkings,5.5,under,-134.0,0.5726,0.5388,0.6374,0.06479999999999997,0.09860000000000002,0.5476,9,1.0,1.0,100.0,pending,,,0.5475786251628949,-0.025
 2026-12-13,firehose,morning,6929,Mikel Brown Jr.,BKN,BOS,pts,betmgm,13.5,under,-105.0,0.5122,0.4797,0.5765,0.06430000000000002,0.0968,,5,1.0,1.0,100.0,pending,,,0.5092182443906603,-0.003
 2026-12-13,firehose,morning,5114,Tyrese Haliburton,IND,DET,stl,betrivers,0.5,over,-167.0,0.6255,0.5788,0.6889,0.06340000000000001,0.11009999999999998,,4,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,4375,Michael Porter Jr.,NOP,SAC,ast,thescore,2.5,under,-170.0,0.6296,0.5915,0.6929,0.06329999999999991,0.10139999999999993,,7,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,morning,6266,Jared McCain,OKC,TOR,reb,betmgm,2.5,under,135.0,0.4255,0.396,0.4885,0.063,0.09249999999999997,,7,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,6266,Jared McCain,OKC,TOR,reb,betmgm,2.5,under,135.0,0.4255,0.396,0.4885,0.063,0.09249999999999997,,7,1.0,1.0,100.0,pending,,,0.4111558557148782,-0.0143
 2026-12-13,firehose,pregame,3721,Kelly Oubre Jr.,IND,DET,pts,caesars,11.5,under,-115.0,0.5349,0.5,0.5975,0.06259999999999999,0.09750000000000003,,4,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,5901,Noah Clowney,BKN,BOS,pts,fanduel,9.5,over,161.0,0.3831,0.3583,0.4455,0.06240000000000001,0.0872,,6,1.0,1.0,100.0,pending,,,0.3738317757009346,-0.0093
 2026-12-13,firehose,morning,4749,Darius Garland,LAC,SAS,ast,draftkings,6.5,under,-110.0,0.5238,0.4899,0.586,0.06219999999999992,0.09609999999999996,0.498,8,1.0,1.0,100.0,pending,,,,
@@ -487,13 +487,13 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,morning,4083,Derrick Jones Jr.,LAC,SAS,pts,betrivers,8.5,under,-115.0,0.5349,0.498,0.597,0.06209999999999993,0.09899999999999998,0.4939,8,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5230,Jalen Green,NOP,SAC,reb,draftkings,6.5,over,820.0,0.1087,0.1017,0.1702,0.061499999999999985,0.06849999999999999,,4,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,4083,Derrick Jones Jr.,LAC,SAS,pr,fanduel,12.5,under,100.0,0.5,0.4677,0.561,0.061000000000000054,0.09330000000000005,,5,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,6261,Ja'Kobe Walter,TOR,OKC,ast,betrivers,1.5,over,-108.0,0.5192,0.4813,0.58,0.060799999999999965,0.09869999999999995,,5,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,6261,Ja'Kobe Walter,TOR,OKC,ast,betrivers,1.5,over,-108.0,0.5192,0.4813,0.58,0.060799999999999965,0.09869999999999995,,5,1.0,1.0,100.0,pending,,,0.5451147971971463,0.0259
 2026-12-13,firehose,morning,5366,Josh Giddey,CHI,HOU,threes,betmgm,1.5,under,-150.0,0.6,0.5575,0.6584,0.05840000000000001,0.10089999999999999,0.5905,8,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5366,Josh Giddey,CHI,HOU,pts,fanduel,12.5,under,100.0,0.5,0.4677,0.5575,0.057499999999999996,0.08979999999999999,0.4677,7,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,5201,Immanuel Quickley,TOR,OKC,ast,draftkings,10.5,over,800.0,0.1111,0.1039,0.1682,0.057099999999999984,0.06429999999999998,,5,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,5201,Immanuel Quickley,TOR,OKC,ast,draftkings,10.5,over,800.0,0.1111,0.1039,0.1682,0.057099999999999984,0.06429999999999998,,5,1.0,1.0,100.0,pending,,,0.12059089538739823,0.0095
 2026-12-13,firehose,morning,5938,Matas Buzelis,CHI,HOU,pts,caesars,23.5,over,400.0,0.2,0.187,0.2566,0.056599999999999984,0.0696,,2,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,3597,Zach LaVine,SAC,NOP,ast,draftkings,4.5,over,910.0,0.099,0.0926,0.1552,0.0562,0.0626,,5,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,6585,Collin Murray-Boyles,TOR,OKC,blk,betrivers,0.5,over,-157.0,0.6109,0.5652,0.6669,0.05600000000000005,0.10170000000000001,,5,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,6585,Collin Murray-Boyles,TOR,OKC,blk,betrivers,0.5,over,-157.0,0.6109,0.5653,0.6669,0.05600000000000005,0.10160000000000002,,5,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,3935,Fred VanVleet,HOU,CHI,pts,draftkings,11.5,under,-111.0,0.5261,0.4969,0.582,0.05589999999999995,0.08509999999999995,0.4899,8,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5111,Tre Jones,CHI,HOU,stl,hardrock,0.5,over,-180.0,0.6429,0.5912,0.6984,0.055499999999999994,0.10720000000000007,,4,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,4777,Zion Williamson,NOP,SAC,threes,thescore,0.5,under,-190.0,0.6552,0.6113,0.7099,0.05469999999999997,0.09860000000000002,,2,1.0,1.0,100.0,pending,,,,
@@ -505,7 +505,7 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,pregame,3114,Paul George,BOS,BKN,reb,draftkings,9.5,over,1380.0,0.0676,0.0632,0.1202,0.05260000000000001,0.056999999999999995,,2,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,4195,Derrick White,BOS,BKN,stlblk,hardrock,1.5,under,125.0,0.4444,0.4112,0.4965,0.05209999999999998,0.08529999999999999,,2,1.0,1.0,100.0,pending,,,0.3876893329036416,-0.0567
 2026-12-13,firehose,morning,5401,Trey Murphy III,BKN,BOS,threes,thescore,2.5,under,-120.0,0.5455,0.5101,0.5975,0.052000000000000046,0.08740000000000003,,6,1.0,1.0,100.0,pending,,,0.5278561417538897,-0.0176
-2026-12-13,firehose,pregame,5201,Immanuel Quickley,TOR,OKC,threes,draftkings,2.5,under,121.0,0.4525,0.4249,0.5045,0.051999999999999935,0.07959999999999995,0.435,9,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,5201,Immanuel Quickley,TOR,OKC,threes,draftkings,2.5,under,121.0,0.4525,0.4249,0.5045,0.051999999999999935,0.07959999999999995,0.435,9,1.0,1.0,100.0,pending,,,0.47969543147208116,0.0272
 2026-12-13,firehose,morning,5728,Julian Champagnie,SAS,LAC,threes,thescore,2.5,under,120.0,0.4545,0.4248,0.5065,0.051999999999999935,0.08169999999999994,0.433,8,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,3574,Julius Randle,BKN,BOS,ast,thescore,7.5,over,800.0,0.1111,0.1039,0.1627,0.05160000000000001,0.058800000000000005,,5,1.0,1.0,100.0,pending,,,0.11401138357913927,0.0029
 2026-12-13,firehose,morning,6928,Keaton Wagler,LAC,SAS,ra,thescore,5.5,under,-145.0,0.5918,0.5541,0.6434,0.05159999999999998,0.08929999999999993,,3,1.0,1.0,100.0,pending,,,,
@@ -523,13 +523,13 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,morning,6546,Jeremiah Fears,NOP,SAC,pr,draftkings,18.5,under,-107.0,0.5169,0.4838,0.5645,0.047599999999999976,0.0807,,7,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6931,Darius Acuff Jr.,SAC,NOP,threes,fanduel,2.5,under,116.0,0.463,0.4355,0.51,0.046999999999999986,0.07450000000000001,0.433,8,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,3865,Domantas Sabonis,SAC,NOP,ast,betrivers,7.5,over,475.0,0.1739,0.1626,0.2206,0.04669999999999999,0.057999999999999996,,6,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,6266,Jared McCain,OKC,TOR,ast,fanduel,3.5,over,828.0,0.1078,0.1008,0.1542,0.0464,0.0534,,6,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,6266,Jared McCain,OKC,TOR,ast,fanduel,3.5,over,828.0,0.1078,0.1008,0.1542,0.0464,0.0534,,6,1.0,1.0,100.0,pending,,,0.11203656964361636,0.0042
 2026-12-13,firehose,morning,6546,Jeremiah Fears,NOP,SAC,stlblk,caesars,2.5,over,260.0,0.2778,0.2564,0.3241,0.04630000000000001,0.06769999999999998,,1,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,5401,Trey Murphy III,BKN,BOS,ast,draftkings,2.5,under,118.0,0.4587,0.4295,0.504,0.04530000000000001,0.07450000000000001,,7,1.0,1.0,100.0,pending,,,0.4367735291186169,-0.0219
 2026-12-13,firehose,morning,5113,Devin Vassell,SAS,LAC,stl,draftkings,2.5,over,528.0,0.1592,0.1473,0.2041,0.044899999999999995,0.05680000000000002,,4,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,5418,Day'Ron Sharpe,BKN,BOS,stl,draftkings,1.5,over,201.0,0.3322,0.3074,0.3771,0.044899999999999995,0.06969999999999998,,4,1.0,1.0,100.0,pending,,,0.34872367136281207,0.0165
 2026-12-13,firehose,morning,3922,Pascal Siakam,IND,DET,threes,fanduel,1.5,over,110.0,0.4762,0.4466,0.5195,0.04329999999999995,0.07289999999999996,,7,1.0,1.0,100.0,pending,,,,
-2026-12-13,firehose,pregame,4462,Kenrich Williams,OKC,TOR,threes,thescore,1.5,under,-170.0,0.6296,0.5915,0.6719,0.042300000000000004,0.08040000000000003,0.6104,7,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,pregame,4462,Kenrich Williams,OKC,TOR,threes,thescore,1.5,under,-170.0,0.6296,0.5915,0.6719,0.042300000000000004,0.08040000000000003,0.6104,7,1.0,1.0,100.0,pending,,,0.5992714025500911,-0.0303
 2026-12-13,firehose,morning,3597,Zach LaVine,SAC,NOP,threes,draftkings,1.5,over,-152.0,0.6032,0.5646,0.6454,0.042200000000000015,0.08079999999999998,0.5752,8,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,4776,De'Andre Hunter,SAC,NOP,ra,thescore,6.5,under,-110.0,0.5238,0.4899,0.566,0.042199999999999904,0.07609999999999995,,5,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,4749,Darius Garland,LAC,SAS,threes,thescore,2.5,under,-130.0,0.5652,0.5306,0.6069,0.04169999999999996,0.07630000000000003,0.5379,8,1.0,1.0,100.0,pending,,,,
@@ -547,7 +547,7 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-13,firehose,morning,4470,Duncan Robinson,DET,IND,ast,draftkings,4.5,over,830.0,0.1075,0.1006,0.1457,0.0382,0.0451,,4,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,6250,Stephon Castle,SAS,LAC,stlblk,caesars,2.5,over,340.0,0.2273,0.2098,0.2651,0.0378,0.055300000000000016,,1,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,6929,Mikel Brown Jr.,BKN,BOS,threes,draftkings,2.5,under,-158.0,0.6124,0.5784,0.6489,0.03649999999999998,0.07050000000000001,0.5977,9,1.0,1.0,100.0,pending,,,0.5925606053307979,-0.0198
-2026-12-13,firehose,morning,5932,Ausar Thompson,DET,IND,blk,betrivers,1.5,over,195.0,0.339,0.3136,0.3751,0.036099999999999965,0.0615,,5,1.0,1.0,100.0,pending,,,,
+2026-12-13,firehose,morning,5932,Ausar Thompson,DET,IND,blk,betrivers,1.5,over,195.0,0.339,0.3137,0.3751,0.036099999999999965,0.06140000000000001,,5,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,morning,5113,Devin Vassell,SAS,LAC,reb,betmgm,6.5,over,600.0,0.1429,0.1336,0.1782,0.0353,0.0446,,5,1.0,1.0,100.0,pending,,,,
 2026-12-13,firehose,pregame,6929,Mikel Brown Jr.,BKN,BOS,reb,draftkings,4.5,over,710.0,0.1235,0.1155,0.1587,0.03520000000000001,0.0432,,5,1.0,1.0,100.0,pending,,,0.13845621322256835,0.015
 2026-12-13,firehose,morning,3935,Fred VanVleet,HOU,CHI,threes,draftkings,2.5,under,-138.0,0.5798,0.5431,0.6139,0.03410000000000002,0.07079999999999997,0.5635,8,1.0,1.0,100.0,pending,,,,
