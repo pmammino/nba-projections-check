@@ -1,5 +1,5 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-13,kelly,pregame,4108,Jayson Tatum,BOS,BKN,pts,hardrock,44.5,over,2250.0,0.0426,0.0398,0.1577,0.11510000000000001,0.1179,,5,0.2504,1.0,8.3456,pending,,,,
+2026-12-13,kelly,pregame,4108,Jayson Tatum,BOS,BKN,pts,hardrock,44.5,over,2250.0,0.0426,0.0398,0.1577,0.11510000000000001,0.1179,,5,0.2504,1.0,8.3456,pending,,,0.05629996622002026,0.0137
 2026-12-13,kelly,morning,2811,Kevin Durant,HOU,CHI,pts,draftkings,34.5,over,1760.0,0.0538,0.0503,0.1987,0.14489999999999997,0.14839999999999998,,6,0.2504,1.0,8.3456,pending,,,,
 2026-12-13,kelly,morning,4375,Michael Porter Jr.,NOP,SAC,pts,draftkings,34.5,over,1700.0,0.0556,0.052,0.1732,0.1176,0.1212,,6,0.2504,1.0,8.3456,pending,,,,
 2026-12-13,kelly,morning,5931,Amen Thompson,HOU,CHI,pts,draftkings,29.5,over,1820.0,0.0521,0.0487,0.1582,0.1061,0.10950000000000001,,6,0.2336,1.0,8.3456,pending,,,,
