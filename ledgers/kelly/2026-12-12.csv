@@ -1,8 +1,8 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
 2026-12-12,kelly,morning,6562,Yaxel Lendeborg,GSW,CLE,pts,hardrock,34.5,over,2500.0,0.0385,0.036,0.1702,0.13169999999999998,0.13419999999999999,,6,0.2504,1.0,8.3456,pending,,,,
+2026-12-12,kelly,pregame,6924,Darryn Peterson,UTA,DEN,pts,draftkings,29.5,over,1880.0,0.0505,0.0472,0.1762,0.12569999999999998,0.129,,6,0.2504,1.0,8.3456,pending,,,,
 2026-12-12,kelly,morning,4761,Ja Morant,POR,ATL,pts,draftkings,34.5,over,2100.0,0.0455,0.0425,0.1522,0.1067,0.10969999999999999,,6,0.2333,1.0,8.3456,pending,,,,
 2026-12-12,kelly,morning,6254,Donovan Clingan,POR,ATL,pts,fanduel,24.5,over,1799.0,0.0527,0.0492,0.1747,0.122,0.1255,,6,0.2504,1.0,8.3456,pending,,,,
-2026-12-12,kelly,morning,6924,Darryn Peterson,UTA,DEN,pts,draftkings,29.5,over,1760.0,0.0538,0.0503,0.1752,0.1214,0.1249,,6,0.2504,1.0,8.3456,pending,,,,
 2026-12-12,kelly,pregame,5337,Ayo Dosunmu,MIN,PHX,pts,hardrock,34.5,over,2000.0,0.0476,0.0445,0.1517,0.1041,0.1072,,6,0.228,1.0,8.3456,pending,,,,
 2026-12-12,kelly,morning,5799,Sidy Cissoko,POR,ATL,reb,fanduel,7.5,over,1697.0,0.0556,0.052,0.1637,0.10810000000000002,0.11170000000000002,,5,0.2387,1.0,8.3456,pending,,,,
 2026-12-12,kelly,morning,5896,Brandon Miller,CHA,WAS,pts,draftkings,34.5,over,1700.0,0.0556,0.052,0.1622,0.10660000000000001,0.11020000000000002,,6,0.2356,1.0,8.3456,pending,,,0.05664117813650524,0.001
