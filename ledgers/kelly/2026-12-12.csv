@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
 2026-12-12,kelly,morning,6562,Yaxel Lendeborg,GSW,CLE,pts,hardrock,34.5,over,2500.0,0.0385,0.036,0.1702,0.13169999999999998,0.13419999999999999,,6,0.2504,1.0,8.3456,pending,,,0.046185293461059373,0.0077
-2026-12-12,kelly,pregame,6924,Darryn Peterson,UTA,DEN,pts,draftkings,29.5,over,1880.0,0.0505,0.0472,0.1762,0.12569999999999998,0.129,,6,0.2504,1.0,8.3456,pending,,,,
+2026-12-12,kelly,pregame,6924,Darryn Peterson,UTA,DEN,pts,draftkings,29.5,over,1880.0,0.0505,0.0472,0.1762,0.12569999999999998,0.129,,6,0.2504,1.0,8.3456,pending,,,0.05841121495327104,0.0079
 2026-12-12,kelly,morning,4761,Ja Morant,POR,ATL,pts,draftkings,34.5,over,2100.0,0.0455,0.0425,0.1522,0.1067,0.10969999999999999,,6,0.2333,1.0,8.3456,pending,,,,
 2026-12-12,kelly,pregame,6254,Donovan Clingan,POR,ATL,pts,draftkings,24.5,over,1820.0,0.0521,0.0487,0.1742,0.12209999999999999,0.1255,,6,0.2504,1.0,8.3456,pending,,,,
 2026-12-12,kelly,pregame,5337,Ayo Dosunmu,MIN,PHX,pts,hardrock,34.5,over,2000.0,0.0476,0.0445,0.1517,0.1041,0.1072,,6,0.228,1.0,8.3456,pending,,,0.05841121495327104,0.0108
