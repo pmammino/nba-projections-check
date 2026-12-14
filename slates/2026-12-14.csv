@@ -5,10 +5,13 @@ player_id,name,team
 2816,Al Horford,GSW
 2929,DeAndre Jordan,NOP
 3014,Stephen Curry,GSW
+3114,Paul George,BOS
 3186,Kyrie Irving,DAL
 3197,Klay Thompson,MIA
 3212,Nikola Vucevic,ORL
 3297,Anthony Davis,WAS
+3299,Draymond Green,GSW
+3300,Andre Drummond,NYK
 3356,Khris Middleton,WAS
 3440,Rudy Gobert,MIN
 3444,Dennis Schroder,CHA
@@ -37,6 +40,7 @@ player_id,name,team
 3911,Dorian Finney-Smith,ATL
 3914,Caris LeVert,MIL
 3917,Georges Niang,GSW
+3919,Gary Payton,GSW
 3935,Fred VanVleet,HOU
 3977,Royce O'Neale,CHA
 4108,Jayson Tatum,BOS
@@ -56,6 +60,7 @@ player_id,name,team
 4373,Anfernee Simons,PHI
 4375,Michael Porter,NOP
 4383,Miles Bridges,PHX
+4384,Jaren Jackson,UTA
 4386,Mikal Bridges,NYK
 4405,Jalen Brunson,NYK
 4407,Wendell Carter,ORL
@@ -89,6 +94,7 @@ player_id,name,team
 4824,Daniel Gafford,DAL
 4827,Nic Claxton,CHI
 4833,Charles Bassey,GSW
+4855,Tacko Fall,PHI
 4860,Terance Mann,NOP
 4914,Goga Bitadze,ORL
 4931,Caleb Martin,DAL
@@ -98,6 +104,7 @@ player_id,name,team
 5122,Patrick Williams,CHI
 5124,Paul Reed,DET
 5137,Isaiah Stewart,MEM
+5151,LaMelo Ball,MIN
 5158,Tyrese Maxey,PHI
 5159,Desmond Bane,ORL
 5169,Jalen Smith,CHI
@@ -110,6 +117,7 @@ player_id,name,team
 5264,Isaac Okoro,CHI
 5287,Jonathan Kuminga,MIN
 5291,Isaiah Joe,DET
+5333,Neemias Queta,BOS
 5334,Austin Reaves,LAL
 5337,Ayo Dosunmu,MIN
 5338,Sam Hauser,BOS
@@ -169,6 +177,7 @@ player_id,name,team
 5903,Taylor Hendricks,MEM
 5910,Anthony Black,ORL
 5926,Jalen Wilson,ATL
+5930,Olivier-Maxence Prosper,MEM
 5931,Amen Thompson,HOU
 5932,Ausar Thompson,DET
 5935,Jordan Hawkins,CHI
@@ -182,6 +191,7 @@ player_id,name,team
 5960,Jaime Jaquez,MIL
 5962,Marcus Sasser,DAL
 5978,Julian Phillips,HOU
+6013,Pelle Larsson,MIA
 6050,Pete Nance,MIL
 6067,Myron Gardner,MIA
 6178,Elijah Harkless,DET
@@ -199,6 +209,7 @@ player_id,name,team
 6269,Kyshawn George,WAS
 6270,Bub Carrington,WAS
 6273,Tyler Kolek,NYK
+6274,Justin Edwards,PHI
 6275,Kel'el Ware,MIL
 6276,Ryan Dunn,PHX
 6278,Terrence Shannon,MIN
@@ -211,6 +222,7 @@ player_id,name,team
 6296,Jamal Shead,TOR
 6297,Cam Spencer,MEM
 6298,Grant Nelson,BKN
+6300,Zyon Pullin,MIN
 6305,Jaylen Wells,MEM
 6313,Isaiah Crawford,HOU
 6323,Jamison Battle,TOR
@@ -229,6 +241,7 @@ player_id,name,team
 6553,Hugo Gonzalez,BOS
 6554,Bogoljub Markovic,MIL
 6557,Kasparas Jakucionis,MIL
+6558,Labaron Philon,PHI
 6559,Egor Demin,BKN
 6560,Danny Wolf,BKN
 6562,Yaxel Lendeborg,GSW
@@ -240,12 +253,14 @@ player_id,name,team
 6578,Adou Thiero,LAL
 6581,Javon Small,MEM
 6582,Sion James,CHA
+6585,Collin Murray-Boyles,TOR
 6586,Noa Essengue,CHI
 6588,Will Riley,WAS
 6589,Liam McNeeley,CHA
 6592,Cedric Coward,MEM
 6608,Nate Bittle,TOR
 6610,Drake Powell,BKN
+6612,Alijah Martin,TOR
 6615,Zuby Ejiofor,ATL
 6625,Will Richard,GSW
 6634,Mohamed Diawara,NYK
@@ -263,6 +278,7 @@ player_id,name,team
 6967,Brayden Burries,MIL
 6971,Morez Johnson,DAL
 6972,Hannes Steinbach,CHA
+6974,Tyler Bilodeau,BKN
 6975,Allen Graves,TOR
 6976,Kylan Boswell,CHA
 6978,Christian Anderson,CHA
@@ -270,5 +286,7 @@ player_id,name,team
 6984,Chris Cenac,BOS
 6986,Dailyn Swain,CHI
 6987,Isaiah Evans,MIN
+6990,Ebuka Okorie,DET
 6994,Ryan Conwell,MIA
 7008,Tobe Awaka,CHI
+7038,Carson Cooper,LAL
