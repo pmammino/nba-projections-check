@@ -1,4 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
 2026-12-14,sharp,pregame,3572,Joel Embiid,PHI,ORL,pra,betrivers,34.5,under,-108.0,0.5192,0.4831,0.9613,0.44210000000000005,0.47820000000000007,0.5192,6,1.0,1.0,100.0,pending,,,,
+2026-12-14,sharp,pregame,3114,Paul George,BOS,WAS,threes,draftkings,3.5,over,161.0,0.3831,0.3584,0.4575,0.07440000000000002,0.09910000000000002,0.3993,8,1.0,1.0,100.0,pending,,,,
 2026-12-14,sharp,pregame,3574,Julius Randle,BKN,DET,pts,draftkings,22.5,under,-113.0,0.5305,0.5,0.6029,0.07240000000000002,0.10289999999999999,0.5306,8,1.0,1.0,100.0,pending,,,,
+2026-12-14,sharp,pregame,3297,Anthony Davis,WAS,BOS,reb,betrivers,10.5,under,-115.0,0.5349,0.497,0.6059,0.07099999999999995,0.1089,0.5419,7,1.0,1.0,100.0,pending,,,,
 2026-12-14,sharp,pregame,6336,Daniss Jenkins,DET,BKN,pts,draftkings,15.5,under,-108.0,0.5192,0.4896,0.5815,0.06230000000000002,0.09190000000000004,0.5232,8,1.0,1.0,100.0,pending,,,,
