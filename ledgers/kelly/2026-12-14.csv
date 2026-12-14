@@ -5,9 +5,9 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-14,kelly,pregame,4780,Tyler Herro,MIL,DAL,pts,hardrock,39.5,over,2000.0,0.0476,0.0445,0.1807,0.1331,0.1362,,6,0.3063,1.0,10.2111,pending,,,,
 2026-12-14,kelly,morning,5385,Dyson Daniels,ATL,PHX,reb,hardrock,14.5,over,1750.0,0.0541,0.0506,0.1772,0.12309999999999999,0.1266,,4,0.3063,1.0,10.2111,pending,,,,
 2026-12-14,kelly,morning,3456,Giannis Antetokounmpo,MIA,CHI,pts,hardrock,44.5,over,1400.0,0.0667,0.0623,0.2021,0.13540000000000002,0.1398,,6,0.3063,1.0,10.2111,pending,,,,
-2026-12-14,kelly,pregame,2344,LeBron James,PHI,ORL,pts,draftkings,29.5,over,1640.0,0.0575,0.0537,0.1742,0.1167,0.1205,,6,0.3063,1.0,10.2111,pending,,,,
+2026-12-14,kelly,pregame,2344,LeBron James,PHI,ORL,pts,draftkings,29.5,over,1640.0,0.0575,0.0537,0.1742,0.1167,0.1205,,6,0.3063,1.0,10.2111,pending,,,0.0644947541347832,0.007
 2026-12-14,kelly,morning,3711,Devin Booker,PHX,ATL,pts,draftkings,39.5,over,1460.0,0.0641,0.06,0.1862,0.1221,0.1262,,6,0.3063,1.0,10.2111,pending,,,,
 2026-12-14,kelly,morning,3580,Jusuf Nurkic,UTA,MIN,reb,hardrock,14.5,over,1500.0,0.0625,0.0585,0.1802,0.1177,0.1217,,4,0.3063,1.0,10.2111,pending,,,,
 2026-12-14,kelly,morning,6263,Zach Edey,MEM,GSW,reb,betmgm,12.5,over,1050.0,0.087,0.0813,0.2471,0.1601,0.1658,,4,0.3063,1.0,10.2111,pending,,,,
 2026-12-14,kelly,pregame,5943,Kris Murray,MEM,GSW,reb,hardrock,8.5,over,2000.0,0.0476,0.0445,0.1347,0.08709999999999998,0.09019999999999999,,3,0.2334,1.0,10.2111,pending,,,,
-2026-12-14,kelly,pregame,5390,Scottie Barnes,TOR,CHA,pts,draftkings,39.5,over,1100.0,0.0833,0.0779,0.2351,0.1518,0.1572,,6,0.3063,1.0,10.2111,pending,,,,
+2026-12-14,kelly,pregame,5390,Scottie Barnes,TOR,CHA,pts,draftkings,39.5,over,1100.0,0.0833,0.0779,0.2351,0.1518,0.1572,,6,0.3063,1.0,10.2111,pending,,,0.10103561505430661,0.0177
