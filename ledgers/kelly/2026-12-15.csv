@@ -1,0 +1,7 @@
+date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-12-15,kelly,morning,5710,Christian Braun,DEN,POR,pts,draftkings,24.5,over,2100.0,0.0455,0.0425,0.1537,0.1082,0.1112,,6,0.2895,1.0,10.2111,pending,,,,
+2026-12-15,kelly,morning,5987,Toumani Camara,POR,DEN,reb,draftkings,9.5,over,1780.0,0.0532,0.0497,0.1662,0.11299999999999999,0.11649999999999999,,6,0.3047,1.0,10.2111,pending,,,,
+2026-12-15,kelly,morning,6250,Stephon Castle,SAS,CLE,pts,betmgm,29.5,over,1300.0,0.0714,0.0668,0.2101,0.1387,0.1433,,6,0.3063,1.0,10.2111,pending,,,,
+2026-12-15,kelly,morning,4761,Ja Morant,POR,DEN,pts,draftkings,34.5,over,1760.0,0.0538,0.0503,0.1572,0.1034,0.10690000000000001,,6,0.2791,1.0,10.2111,pending,,,,
+2026-12-15,kelly,morning,5809,Victor Wembanyama,SAS,CLE,reb,betmgm,19.5,over,1150.0,0.08,0.0748,0.2246,0.1446,0.1498,,3,0.3063,1.0,10.2111,pending,,,,
+2026-12-15,kelly,morning,5355,Evan Mobley,CLE,SAS,reb,betmgm,12.5,over,1050.0,0.087,0.0813,0.2196,0.1326,0.13829999999999998,,4,0.3063,1.0,10.2111,pending,,,,

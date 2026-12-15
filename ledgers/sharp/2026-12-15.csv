@@ -1,0 +1,3 @@
+date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-12-15,sharp,morning,5987,Toumani Camara,POR,DEN,ast,draftkings,1.5,under,124.0,0.4464,0.4181,0.569,0.12259999999999993,0.15089999999999992,0.4735,8,1.0,1.0,100.0,pending,,,,
+2026-12-15,sharp,morning,3882,Jamal Murray,DEN,POR,ast,draftkings,5.5,under,-142.0,0.5868,0.5497,0.6209,0.03410000000000002,0.07120000000000004,0.5915,8,1.0,1.0,100.0,pending,,,,
