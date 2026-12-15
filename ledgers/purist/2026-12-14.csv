@@ -2,8 +2,8 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-14,purist,pregame,3572,Joel Embiid,PHI,ORL,pr,betmgm,29.5,under,-105.0,0.5122,0.4797,0.9603,0.44810000000000005,0.4806,,7,3.1455,1.0,104.8497,pending,,,0.5187593796898449,0.0066
 2026-12-14,purist,pregame,3114,Paul George,BOS,WAS,pra,betmgm,33.5,under,105.0,0.4878,0.4518,0.9318,0.44399999999999995,0.48,0.4677,3,3.1455,1.0,104.8497,pending,,,,
 2026-12-14,purist,pregame,5379,Jalen Suggs,ORL,PHI,pa,betmgm,17.5,under,115.0,0.4651,0.4335,0.8983,0.4332,0.4648,,2,3.1455,1.0,104.8497,pending,,,,
-2026-12-14,purist,pregame,3580,Jusuf Nurkic,UTA,MIN,ra,hardrock,13.5,under,100.0,0.5,0.4653,0.9078,0.40780000000000005,0.44250000000000006,,6,3.1455,1.0,104.8497,pending,,,,
+2026-12-14,purist,pregame,3580,Jusuf Nurkic,UTA,MIN,ra,hardrock,13.5,under,100.0,0.5,0.4653,0.9078,0.40780000000000005,0.44250000000000006,,6,3.1455,1.0,104.8497,pending,,,0.4958445875753168,-0.0042
 2026-12-14,purist,morning,4814,Grant Williams,CHA,TOR,reb,hardrock,2.5,under,130.0,0.4348,0.4112,0.8388,0.40399999999999997,0.4276,,6,3.1455,1.0,104.8497,pending,,,0.4148730426102689,-0.0199
-2026-12-14,purist,pregame,5397,Bones Hyland,MIN,UTA,pa,draftkings,18.5,under,-107.0,0.5169,0.4838,0.9113,0.3944,0.4275,,6,3.1455,1.0,104.8497,pending,,,,
+2026-12-14,purist,pregame,5397,Bones Hyland,MIN,UTA,pa,draftkings,18.5,under,-107.0,0.5169,0.4838,0.9113,0.3944,0.4275,,6,3.1455,1.0,104.8497,pending,,,0.5,-0.0169
 2026-12-14,purist,morning,5932,Ausar Thompson,DET,BKN,pra,fanduel,26.5,under,-102.0,0.505,0.4718,0.8963,0.3913,0.4245,,4,3.1455,1.0,104.8497,pending,,,0.5203045685279188,0.0153
 2026-12-14,purist,morning,3870,Jakob Poeltl,TOR,CHA,pra,fanduel,21.5,under,-108.0,0.5192,0.4858,0.9093,0.3901,0.4235,,5,3.1455,1.0,104.8497,pending,,,0.4812851924407293,-0.0379
