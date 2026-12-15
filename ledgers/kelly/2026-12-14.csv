@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
 2026-12-14,kelly,pregame,6548,Cooper Flagg,DAL,MIL,reb,fanduel,13.5,over,2496.0,0.0385,0.036,0.1702,0.13169999999999998,0.13419999999999999,,4,0.3063,1.0,10.2111,pending,,,0.044503782821539835,0.006
-2026-12-14,kelly,morning,2811,Kevin Durant,HOU,NYK,pts,draftkings,34.5,over,2300.0,0.0417,0.039,0.1802,0.1385,0.1412,,6,0.3063,1.0,10.2111,pending,,,,
+2026-12-14,kelly,morning,2811,Kevin Durant,HOU,NYK,pts,draftkings,34.5,over,2300.0,0.0417,0.039,0.1802,0.1385,0.1412,,6,0.3063,1.0,10.2111,pending,,,0.09364523439402167,0.0519
 2026-12-14,kelly,morning,4375,Michael Porter Jr.,NOP,LAL,pts,hardrock,34.5,over,2250.0,0.0426,0.0398,0.1672,0.12459999999999999,0.12739999999999999,,6,0.3063,1.0,10.2111,pending,,,,
 2026-12-14,kelly,pregame,4780,Tyler Herro,MIL,DAL,pts,hardrock,39.5,over,2000.0,0.0476,0.0445,0.1807,0.1331,0.1362,,6,0.3063,1.0,10.2111,pending,,,0.051949941036816924,0.0043
 2026-12-14,kelly,morning,5385,Dyson Daniels,ATL,PHX,reb,hardrock,14.5,over,1750.0,0.0541,0.0506,0.1772,0.12309999999999999,0.1266,,4,0.3063,1.0,10.2111,pending,,,,
