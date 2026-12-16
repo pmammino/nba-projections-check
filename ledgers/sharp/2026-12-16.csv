@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-12-16,sharp,pregame,6562,Yaxel Lendeborg,GSW,IND,threes,fanduel,1.5,under,122.0,0.4505,0.425,0.6784,0.2279,0.2534,0.4649,8,1.0,1.0,100.0,pending,,,,
 2026-12-16,sharp,morning,4824,Daniel Gafford,DAL,BKN,pts,fanduel,13.5,under,-102.0,0.505,0.4718,0.6739,0.16890000000000005,0.20210000000000006,0.5131,8,1.0,1.0,100.0,pending,,,,
+2026-12-16,sharp,pregame,4159,John Collins,DET,PHX,pts,caesars,12.5,under,-107.0,0.5169,0.482,0.6804,0.16349999999999998,0.19840000000000002,0.5212,7,1.0,1.0,100.0,pending,,,,
 2026-12-16,sharp,morning,4749,Darius Garland,LAC,CHA,ast,fanduel,6.5,under,108.0,0.4808,0.4489,0.6194,0.13859999999999995,0.17049999999999993,0.504,8,1.0,1.0,100.0,pending,,,,
-2026-12-16,sharp,morning,6548,Cooper Flagg,DAL,BKN,reb,betmgm,6.5,under,100.0,0.5,0.4653,0.6264,0.12639999999999996,0.16109999999999997,0.5,8,1.0,1.0,100.0,pending,,,,
-2026-12-16,sharp,morning,2918,Brook Lopez,LAC,CHA,pts,betmgm,9.5,under,100.0,0.5,0.4653,0.587,0.08699999999999997,0.12169999999999997,0.502,8,1.0,1.0,100.0,pending,,,,
-2026-12-16,sharp,morning,4449,Kevin Huerter,DET,PHX,threes,betmgm,1.5,under,-175.0,0.6364,0.5941,0.7094,0.07300000000000006,0.11530000000000007,0.6366,8,1.0,1.0,100.0,pending,,,,
+2026-12-16,sharp,pregame,5738,Gui Santos,GSW,IND,reb,betrivers,4.5,under,-114.0,0.5327,0.496,0.6704,0.13770000000000004,0.1744,0.5438,8,1.0,1.0,100.0,pending,,,,

@@ -1,12 +1,12 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
 2026-12-16,kelly,morning,4780,Tyler Herro,MIL,HOU,pts,hardrock,39.5,over,2500.0,0.0385,0.036,0.1562,0.1177,0.1202,,5,0.2557,1.0,8.523,pending,,,,
 2026-12-16,kelly,morning,3574,Julius Randle,BKN,DAL,pts,fanduel,39.5,over,2497.0,0.0385,0.036,0.1552,0.1167,0.1192,,5,0.2557,1.0,8.523,pending,,,,
+2026-12-16,kelly,pregame,5291,Isaiah Joe,DET,PHX,pts,hardrock,29.5,over,2250.0,0.0426,0.0398,0.1657,0.12309999999999999,0.12589999999999998,,6,0.2557,1.0,8.523,pending,,,,
 2026-12-16,kelly,morning,5809,Victor Wembanyama,SAS,TOR,pts,draftkings,49.5,over,1420.0,0.0658,0.0615,0.2366,0.1708,0.1751,,5,0.2557,1.0,8.523,pending,,,,
 2026-12-16,kelly,morning,3186,Kyrie Irving,DAL,BKN,pts,caesars,35.5,over,1700.0,0.0556,0.052,0.1912,0.1356,0.13920000000000002,,1,0.2557,1.0,8.523,pending,,,,
 2026-12-16,kelly,morning,4108,Jayson Tatum,BOS,WAS,pts,hardrock,44.5,over,2000.0,0.0476,0.0445,0.1627,0.11510000000000001,0.11820000000000001,,6,0.2557,1.0,8.523,pending,,,,
 2026-12-16,kelly,morning,4386,Mikal Bridges,NYK,NOP,reb,draftkings,7.5,over,1600.0,0.0588,0.055,0.1887,0.12990000000000002,0.1337,,5,0.2557,1.0,8.523,pending,,,,
 2026-12-16,kelly,morning,5703,Jalen Duren,DET,PHX,pts,betmgm,19.5,over,550.0,0.1538,0.1439,0.4735,0.3197,0.3296,,7,0.2557,1.0,8.523,pending,,,,
-2026-12-16,kelly,morning,6562,Yaxel Lendeborg,GSW,IND,pts,hardrock,34.5,over,2500.0,0.0385,0.036,0.1182,0.0797,0.0822,,5,0.1767,1.0,8.523,pending,,,,
 2026-12-16,kelly,morning,6560,Danny Wolf,BKN,DAL,pts,betmgm,19.5,over,1450.0,0.0645,0.0603,0.1957,0.1312,0.13540000000000002,,6,0.2557,1.0,8.523,pending,,,,
 2026-12-16,kelly,morning,5931,Amen Thompson,HOU,MIL,pts,betmgm,29.5,over,1650.0,0.0571,0.0534,0.1667,0.10959999999999999,0.11329999999999998,,6,0.2476,1.0,8.523,pending,,,,
 2026-12-16,kelly,morning,4767,RJ Barrett,TOR,SAS,pts,betmgm,24.5,over,875.0,0.1026,0.0959,0.2856,0.18300000000000002,0.18970000000000004,,6,0.2557,1.0,8.523,pending,,,,
