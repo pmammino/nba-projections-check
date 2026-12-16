@@ -1,5 +1,5 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-15,budget,morning,4761,Ja Morant,POR,DEN,pra,fanduel,29.5,under,-110.0,0.5238,0.4918,0.9153,0.39149999999999996,0.4235,0.4939,8,2.6881,1.0,100.0,pending,,,,
-2026-12-15,budget,morning,5799,Sidy Cissoko,POR,DEN,pra,thescore,13.5,under,-110.0,0.5238,0.4899,0.9038,0.38,0.41390000000000005,,5,2.6092,1.0,100.0,pending,,,,
-2026-12-15,budget,morning,6549,Dylan Harper,SAS,CLE,pra,thescore,27.5,under,-105.0,0.5122,0.4797,0.8818,0.36960000000000004,0.4021,,4,2.5378,1.0,100.0,pending,,,,
-2026-12-15,budget,pregame,5809,Victor Wembanyama,SAS,CLE,pra,betmgm,50.5,under,-120.0,0.5455,0.5101,0.8608,0.3153,0.3507,,1,2.1649,1.0,100.0,pending,,,0.5,-0.0455
+2026-12-15,budget,pregame,4761,Ja Morant,POR,DEN,pra,betmgm,29.5,under,-105.0,0.5122,0.4797,0.9123,0.4001,0.4326,0.4788,8,3.2552,1.0,100.0,pending,,,,
+2026-12-15,budget,pregame,5799,Sidy Cissoko,POR,DEN,pra,fanduel,13.5,under,100.0,0.5,0.4711,0.8808,0.3808,0.4097,,6,3.0982,1.0,100.0,pending,,,,
+2026-12-15,budget,pregame,3211,Tobias Harris,SAS,CLE,pts,hardrock,8.5,under,-120.0,0.5455,0.5101,0.8118,0.2663,0.30169999999999997,0.5391,7,2.1666,1.0,100.0,pending,,,0.48124062031015513,-0.0643
+2026-12-15,budget,morning,3018,James Harden,CLE,SAS,stl,hardrock,0.5,under,135.0,0.4255,0.3916,0.6074,0.18190000000000006,0.21580000000000005,,5,1.4799,1.0,100.0,pending,,,0.3718400490271182,-0.0537
