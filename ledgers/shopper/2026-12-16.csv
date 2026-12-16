@@ -1,0 +1,6 @@
+date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-12-16,shopper,morning,3580,Jusuf Nurkic,UTA,CHI,ra,draftkings,14.5,under,100.0,0.5,0.4677,0.9128,0.41279999999999994,0.44509999999999994,,5,1.0,1.0,100.0,pending,,,,
+2026-12-16,shopper,morning,4773,Kevin Porter Jr.,ORL,CLE,pra,betrivers,17.5,under,106.0,0.4854,0.452,0.8963,0.4109,0.4443,,1,1.0,1.0,100.0,pending,,,,
+2026-12-16,shopper,morning,6931,Darius Acuff Jr.,SAC,OKC,ra,hardrock,10.5,under,105.0,0.4878,0.4632,0.8983,0.4105,0.4351,,6,1.0,1.0,100.0,pending,,,,
+2026-12-16,shopper,morning,5932,Ausar Thompson,DET,PHX,ra,fanduel,13.5,under,-102.0,0.505,0.4718,0.9058,0.40080000000000005,0.43400000000000005,,5,1.0,1.0,100.0,pending,,,,
+2026-12-16,shopper,morning,3588,Jerami Grant,MEM,MIA,pr,draftkings,13.5,under,-104.0,0.5098,0.4768,0.8993,0.38949999999999996,0.4225,,5,1.0,1.0,100.0,pending,,,,
