@@ -1,7 +1,7 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-15,kelly,morning,5710,Christian Braun,DEN,POR,pts,draftkings,24.5,over,2100.0,0.0455,0.0425,0.1537,0.1082,0.1112,,6,0.2895,1.0,10.2111,pending,,,,
+2026-12-15,kelly,morning,5710,Christian Braun,DEN,POR,pts,draftkings,24.5,over,2100.0,0.0455,0.0425,0.1537,0.1082,0.1112,,6,0.2895,1.0,10.2111,pending,,,0.053404539385847806,0.0079
 2026-12-15,kelly,morning,6250,Stephon Castle,SAS,CLE,pts,betmgm,29.5,over,1300.0,0.0714,0.0668,0.2101,0.1387,0.1433,,6,0.3063,1.0,10.2111,pending,,,0.11682242990654207,0.0454
-2026-12-15,kelly,morning,4761,Ja Morant,POR,DEN,pts,draftkings,34.5,over,1760.0,0.0538,0.0503,0.1572,0.1034,0.10690000000000001,,6,0.2791,1.0,10.2111,pending,,,,
+2026-12-15,kelly,morning,4761,Ja Morant,POR,DEN,pts,draftkings,34.5,over,1760.0,0.0538,0.0503,0.1572,0.1034,0.10690000000000001,,6,0.2791,1.0,10.2111,pending,,,0.05512199197461218,0.0013
 2026-12-15,kelly,morning,5809,Victor Wembanyama,SAS,CLE,reb,betmgm,19.5,over,1150.0,0.08,0.0748,0.2246,0.1446,0.1498,,3,0.3063,1.0,10.2111,pending,,,0.09171535223281026,0.0117
-2026-12-15,kelly,pregame,5113,Devin Vassell,SAS,CLE,ast,hardrock,7.5,over,2000.0,0.0476,0.0445,0.1327,0.08510000000000001,0.08820000000000001,,4,0.2281,1.0,10.2111,pending,,,0.06149116141985105,0.0139
-2026-12-15,kelly,morning,3612,Nikola Jokic,DEN,POR,pts,betmgm,39.5,over,1450.0,0.0645,0.0603,0.1667,0.10219999999999999,0.1064,,6,0.2788,1.0,10.2111,pending,,,,
+2026-12-15,kelly,pregame,5113,Devin Vassell,SAS,CLE,ast,hardrock,7.5,over,2000.0,0.0476,0.0446,0.1327,0.08510000000000001,0.08810000000000001,,4,0.2281,1.0,10.2111,pending,,,0.06149116141985105,0.0139
+2026-12-15,kelly,morning,3612,Nikola Jokic,DEN,POR,pts,betmgm,39.5,over,1450.0,0.0645,0.0603,0.1667,0.10219999999999999,0.1064,,6,0.2788,1.0,10.2111,pending,,,0.07788161993769471,0.0134

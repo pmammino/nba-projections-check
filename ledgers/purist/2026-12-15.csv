@@ -1,5 +1,5 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-15,purist,pregame,4761,Ja Morant,POR,DEN,pra,betmgm,29.5,under,-105.0,0.5122,0.4797,0.9123,0.4001,0.4326,0.4788,8,3.1455,1.0,104.8497,pending,,,,
-2026-12-15,purist,pregame,5799,Sidy Cissoko,POR,DEN,pra,fanduel,13.5,under,100.0,0.5,0.4711,0.8808,0.3808,0.4097,,6,3.1455,1.0,104.8497,pending,,,,
+2026-12-15,purist,pregame,4761,Ja Morant,POR,DEN,pra,betmgm,29.5,under,-105.0,0.5122,0.4797,0.9138,0.40159999999999996,0.43409999999999993,0.4788,8,3.1455,1.0,104.8497,pending,,,0.498472988445124,-0.0137
+2026-12-15,purist,pregame,5799,Sidy Cissoko,POR,DEN,pra,fanduel,13.5,under,100.0,0.5,0.4711,0.8928,0.39280000000000004,0.4217,,6,3.1455,1.0,104.8497,pending,,,0.4898785425101214,-0.0101
 2026-12-15,purist,pregame,3211,Tobias Harris,SAS,CLE,pts,hardrock,8.5,under,-120.0,0.5455,0.5101,0.8118,0.2663,0.30169999999999997,0.5391,7,3.1455,1.0,104.8497,pending,,,0.48124062031015513,-0.0643
 2026-12-15,purist,morning,3018,James Harden,CLE,SAS,stl,hardrock,0.5,under,135.0,0.4255,0.3916,0.6074,0.18190000000000006,0.21580000000000005,,5,3.1455,1.0,104.8497,pending,,,0.3718400490271182,-0.0537
