@@ -1,5 +1,5 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-15,disciplined,pregame,6549,Dylan Harper,SAS,CLE,pra,draftkings,27.5,under,-110.0,0.5238,0.4899,0.8908,0.367,0.40090000000000003,,6,1.0,1.0,100.0,pending,,,,
-2026-12-15,disciplined,morning,4761,Ja Morant,POR,DEN,pra,draftkings,29.5,under,-118.0,0.5413,0.5071,0.9028,0.36150000000000004,0.39570000000000005,0.4939,8,1.0,1.0,100.0,pending,,,,
-2026-12-15,disciplined,morning,5152,Deni Avdija,POR,DEN,pa,draftkings,32.5,under,-116.0,0.537,0.5031,0.8888,0.3518,0.38570000000000004,,7,1.0,1.0,100.0,pending,,,,
-2026-12-15,disciplined,morning,5809,Victor Wembanyama,SAS,CLE,pra,draftkings,48.5,under,-109.0,0.5215,0.4878,0.8463,0.3248000000000001,0.35850000000000004,0.5101,8,1.0,1.0,100.0,pending,,,,
+2026-12-15,disciplined,morning,4761,Ja Morant,POR,DEN,pra,draftkings,29.5,under,-118.0,0.5413,0.5071,0.9153,0.374,0.4082,0.4939,8,1.0,1.0,100.0,pending,,,,
+2026-12-15,disciplined,morning,5152,Deni Avdija,POR,DEN,pa,draftkings,32.5,under,-116.0,0.537,0.5031,0.8983,0.36129999999999995,0.3952,,7,1.0,1.0,100.0,pending,,,,
+2026-12-15,disciplined,pregame,6549,Dylan Harper,SAS,CLE,pra,draftkings,27.5,under,-110.0,0.5238,0.4899,0.8818,0.358,0.3919,,6,1.0,1.0,100.0,pending,,,,
+2026-12-15,disciplined,pregame,3211,Tobias Harris,SAS,CLE,pr,draftkings,11.5,under,-105.0,0.5122,0.4797,0.8133,0.30110000000000003,0.3336,,3,1.0,1.0,100.0,pending,,,0.4304906542056075,-0.0817
