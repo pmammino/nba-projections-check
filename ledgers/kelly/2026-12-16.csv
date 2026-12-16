@@ -7,7 +7,7 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-16,kelly,pregame,6560,Danny Wolf,BKN,DAL,pts,betmgm,19.5,over,1550.0,0.0606,0.0567,0.1957,0.1351,0.139,,6,0.2557,1.0,8.523,pending,,,,
 2026-12-16,kelly,morning,4386,Mikal Bridges,NYK,NOP,reb,draftkings,7.5,over,1600.0,0.0588,0.055,0.1887,0.12990000000000002,0.1337,,5,0.2557,1.0,8.523,pending,,,,
 2026-12-16,kelly,pregame,3186,Kyrie Irving,DAL,BKN,ast,hardrock,10.5,over,2250.0,0.0426,0.0398,0.1357,0.09309999999999999,0.09589999999999999,,2,0.2073,1.0,8.523,pending,,,,
-2026-12-16,kelly,morning,5703,Jalen Duren,DET,PHX,pts,betmgm,19.5,over,550.0,0.1538,0.1439,0.4735,0.3197,0.3296,,7,0.2557,1.0,8.523,pending,,,,
+2026-12-16,kelly,morning,5703,Jalen Duren,DET,PHX,pts,betmgm,19.5,over,550.0,0.1538,0.1439,0.4735,0.3197,0.3296,,7,0.2557,1.0,8.523,pending,,,0.17307062539873078,0.0193
 2026-12-16,kelly,morning,5931,Amen Thompson,HOU,MIL,pts,betmgm,29.5,over,1650.0,0.0571,0.0534,0.1667,0.10959999999999999,0.11329999999999998,,6,0.2476,1.0,8.523,pending,,,,
 2026-12-16,kelly,morning,4767,RJ Barrett,TOR,SAS,pts,betmgm,24.5,over,875.0,0.1026,0.0959,0.2856,0.18300000000000002,0.18970000000000004,,6,0.2557,1.0,8.523,pending,,,,
-2026-12-16,kelly,morning,6336,Daniss Jenkins,DET,PHX,reb,draftkings,7.5,over,1840.0,0.0515,0.0482,0.1432,0.0917,0.095,,4,0.2059,1.0,8.523,pending,,,,
+2026-12-16,kelly,morning,6336,Daniss Jenkins,DET,PHX,reb,draftkings,7.5,over,1840.0,0.0515,0.0482,0.1432,0.0917,0.095,,4,0.2059,1.0,8.523,pending,,,0.06677952862925106,0.0153
