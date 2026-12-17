@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-17,disciplined,morning,3572,Joel Embiid,PHI,DAL,pr,draftkings,28.5,under,-116.0,0.537,0.5031,0.9403,0.4033,0.43720000000000003,,7,1.0,1.0,100.0,pending,,,,
-2026-12-17,disciplined,pregame,4761,Ja Morant,POR,IND,pra,draftkings,30.5,under,-112.0,0.5283,0.4959,0.9198,0.39149999999999996,0.42389999999999994,0.5,7,1.0,1.0,100.0,pending,,,,
-2026-12-17,disciplined,morning,6927,Kingston Flemings,ATL,DEN,pa,draftkings,19.5,under,-104.0,0.5098,0.4776,0.8968,0.387,0.4192,,7,1.0,1.0,100.0,pending,,,,
-2026-12-17,disciplined,morning,5152,Deni Avdija,POR,IND,pa,draftkings,32.5,under,-116.0,0.537,0.5041,0.8918,0.3548,0.38770000000000004,,6,1.0,1.0,100.0,pending,,,,
-2026-12-17,disciplined,morning,5385,Dyson Daniels,ATL,DEN,ra,draftkings,15.5,under,-114.0,0.5327,0.499,0.8793,0.3466,0.38029999999999997,,6,1.0,1.0,100.0,pending,,,,
+2026-12-17,disciplined,pregame,3572,Joel Embiid,PHI,DAL,pa,draftkings,24.5,under,-112.0,0.5283,0.4959,0.9328,0.40449999999999997,0.43689999999999996,,7,1.0,1.0,100.0,pending,,,0.5050612472919869,-0.0232
+2026-12-17,disciplined,morning,4761,Ja Morant,POR,IND,pa,draftkings,26.5,under,-107.0,0.5169,0.4838,0.9168,0.3998999999999999,0.43299999999999994,,4,1.0,1.0,100.0,pending,,,0.48748454129429986,-0.0294
+2026-12-17,disciplined,morning,6927,Kingston Flemings,ATL,DEN,pa,draftkings,19.5,under,-104.0,0.5098,0.4776,0.9083,0.39849999999999997,0.43069999999999997,,7,1.0,1.0,100.0,pending,,,,
+2026-12-17,disciplined,morning,5799,Sidy Cissoko,POR,IND,pr,draftkings,10.5,under,-101.0,0.5025,0.4723,0.8608,0.35830000000000006,0.3885,,4,1.0,1.0,100.0,pending,,,0.4693877551020408,-0.0331
+2026-12-17,disciplined,morning,5385,Dyson Daniels,ATL,DEN,ra,draftkings,15.5,under,-114.0,0.5327,0.499,0.8763,0.3436,0.37729999999999997,,6,1.0,1.0,100.0,pending,,,,
