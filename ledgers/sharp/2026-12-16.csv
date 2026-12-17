@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-16,sharp,pregame,3456,Giannis Antetokounmpo,MIA,MEM,pra,draftkings,46.5,under,-120.0,0.5455,0.5112,0.8513,0.30579999999999996,0.34009999999999996,0.5504,3,1.0,1.0,100.0,pending,,,,
-2026-12-16,sharp,pregame,4387,Shai Gilgeous-Alexander,OKC,SAC,pra,betmgm,41.5,under,-115.0,0.5349,0.5,0.8213,0.2864,0.32130000000000003,0.5446,7,1.0,1.0,100.0,pending,,,,
+2026-12-16,sharp,pregame,3456,Giannis Antetokounmpo,MIA,MEM,pra,draftkings,46.5,under,-120.0,0.5455,0.5112,0.8513,0.30579999999999996,0.34009999999999996,0.5504,3,1.0,1.0,100.0,pending,,,0.5415513674245367,-0.0039
+2026-12-16,sharp,pregame,4387,Shai Gilgeous-Alexander,OKC,SAC,pra,betmgm,41.5,under,-115.0,0.5349,0.5,0.8213,0.2864,0.32130000000000003,0.5446,7,1.0,1.0,100.0,pending,,,0.4898785425101214,-0.045
 2026-12-16,sharp,pregame,6562,Yaxel Lendeborg,GSW,IND,threes,fanduel,1.5,under,122.0,0.4505,0.425,0.6784,0.2279,0.2534,0.4649,8,1.0,1.0,100.0,pending,,,0.4333319664255523,-0.0172
 2026-12-16,sharp,morning,4824,Daniel Gafford,DAL,BKN,pts,fanduel,13.5,under,-102.0,0.505,0.4718,0.6739,0.16890000000000005,0.20210000000000006,0.5131,8,1.0,1.0,100.0,pending,,,0.5373369112612196,0.0323
 2026-12-16,sharp,pregame,5694,Jake LaRavia,LAL,MIN,pts,betmgm,6.5,under,-115.0,0.5349,0.5,0.7034,0.16849999999999998,0.20340000000000003,0.5548,7,1.0,1.0,100.0,pending,,,,
