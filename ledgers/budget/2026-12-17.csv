@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-17,budget,pregame,3572,Joel Embiid,PHI,DAL,pr,fanduel,28.5,under,-102.0,0.505,0.4761,0.9383,0.4333,0.4622,,5,2.1827,1.0,100.0,pending,,,0.48784883956417835,-0.0172
-2026-12-17,budget,morning,6927,Kingston Flemings,ATL,DEN,pa,betmgm,19.5,under,100.0,0.5,0.4653,0.9083,0.4083,0.443,,7,2.0567,1.0,100.0,pending,,,,
-2026-12-17,budget,morning,4761,Ja Morant,POR,IND,pa,fanduel,26.5,under,-104.0,0.5098,0.4759,0.9168,0.4069999999999999,0.44089999999999996,,4,2.0502,1.0,100.0,pending,,,,
-2026-12-17,budget,morning,5152,Deni Avdija,POR,IND,pa,fanduel,32.5,under,-108.0,0.5192,0.4858,0.8893,0.3701,0.40349999999999997,,6,1.8643,1.0,100.0,pending,,,0.5190999001905454,-0.0001
-2026-12-17,budget,morning,5385,Dyson Daniels,ATL,DEN,ra,fanduel,15.5,under,-104.0,0.5098,0.4759,0.8763,0.36649999999999994,0.4004,,6,1.8462,1.0,100.0,pending,,,,
+2026-12-17,budget,pregame,3572,Joel Embiid,PHI,DAL,pr,fanduel,28.5,under,-102.0,0.505,0.4761,0.9373,0.4323,0.4612,,5,2.1847,1.0,100.0,pending,,,0.48784883956417835,-0.0172
+2026-12-17,budget,morning,6927,Kingston Flemings,ATL,DEN,pa,betmgm,19.5,under,100.0,0.5,0.4653,0.9058,0.40580000000000005,0.44050000000000006,,7,2.0507,1.0,100.0,pending,,,,
+2026-12-17,budget,morning,4761,Ja Morant,POR,IND,pa,betmgm,27.5,under,-111.0,0.5261,0.491,0.9228,0.39669999999999994,0.43179999999999996,,3,2.0048,1.0,100.0,pending,,,0.5220573491076801,-0.004
+2026-12-17,budget,morning,5152,Deni Avdija,POR,IND,pa,fanduel,32.5,under,-108.0,0.5192,0.4858,0.8928,0.37360000000000004,0.40700000000000003,,6,1.888,1.0,100.0,pending,,,0.5190999001905454,-0.0001
+2026-12-17,budget,pregame,5385,Dyson Daniels,ATL,DEN,ra,draftkings,15.5,under,-103.0,0.5074,0.4773,0.8778,0.37040000000000006,0.4005,,6,1.8718,1.0,100.0,pending,,,,
