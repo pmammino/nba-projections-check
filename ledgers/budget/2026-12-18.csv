@@ -1,0 +1,6 @@
+date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-12-18,budget,morning,5379,Jalen Suggs,ORL,BKN,pra,thescore,24.5,under,-110.0,0.5238,0.4899,0.9368,0.4129999999999999,0.44689999999999996,,7,2.0969,1.0,100.0,pending,,,,
+2026-12-18,budget,morning,3861,Brandon Ingram,LAC,MIA,pra,thescore,29.5,under,-105.0,0.5122,0.4797,0.9048,0.39260000000000006,0.42510000000000003,,7,1.9933,1.0,100.0,pending,,,,
+2026-12-18,budget,morning,4767,RJ Barrett,TOR,GSW,pra,betrivers,33.5,under,-109.0,0.5215,0.4842,0.9138,0.3923,0.4295999999999999,,2,1.9918,1.0,100.0,pending,,,,
+2026-12-18,budget,morning,5151,LaMelo Ball,MIN,LAL,pra,draftkings,33.5,under,-106.0,0.5146,0.4808,0.9058,0.3912000000000001,0.42500000000000004,,2,1.9862,1.0,100.0,pending,,,,
+2026-12-18,budget,morning,3580,Jusuf Nurkic,UTA,BOS,ra,betmgm,12.5,under,105.0,0.4878,0.4554,0.8683,0.38049999999999995,0.41289999999999993,,6,1.9319,1.0,100.0,pending,,,,
