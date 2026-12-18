@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-17,disciplined,morning,3572,Joel Embiid,PHI,DAL,pra,draftkings,32.5,under,-111.0,0.5261,0.4919,0.9343,0.4082,0.4424,,6,1.0,1.0,100.0,pending,,,0.47733174219805763,-0.0488
-2026-12-17,disciplined,morning,6927,Kingston Flemings,ATL,DEN,pa,draftkings,19.5,under,-104.0,0.5098,0.4776,0.9058,0.396,0.4282,,7,1.0,1.0,100.0,pending,,,,
-2026-12-17,disciplined,morning,4761,Ja Morant,POR,IND,pa,draftkings,26.5,under,-107.0,0.5169,0.4838,0.9053,0.38839999999999997,0.4215,,4,1.0,1.0,100.0,pending,,,0.48748454129429986,-0.0294
-2026-12-17,disciplined,pregame,5385,Dyson Daniels,ATL,DEN,ra,draftkings,15.5,under,-103.0,0.5074,0.4773,0.8778,0.37040000000000006,0.4005,,6,1.0,1.0,100.0,pending,,,,
-2026-12-17,disciplined,morning,5152,Deni Avdija,POR,IND,pa,draftkings,32.5,under,-116.0,0.537,0.5041,0.8928,0.3558,0.38870000000000005,,6,1.0,1.0,100.0,pending,,,0.5191532258064516,-0.0178
+2026-12-17,disciplined,morning,6927,Kingston Flemings,ATL,DEN,pa,draftkings,19.5,under,-104.0,0.5098,0.4776,0.8958,0.386,0.4182,,7,1.0,1.0,100.0,pending,,,0.4898785425101214,-0.0199
+2026-12-17,disciplined,pregame,5385,Dyson Daniels,ATL,DEN,ra,draftkings,15.5,under,-103.0,0.5074,0.4773,0.8758,0.36840000000000006,0.3985,,6,1.0,1.0,100.0,pending,,,0.47794265089232013,-0.0295
+2026-12-17,disciplined,morning,6971,Morez Johnson Jr.,DAL,PHI,pts,draftkings,10.5,under,-111.0,0.5261,0.4958,0.7809,0.2548,0.2851,,7,1.0,1.0,100.0,pending,,,0.5422857989351869,0.0162
+2026-12-17,disciplined,morning,6254,Donovan Clingan,POR,IND,reb,draftkings,15.5,over,415.0,0.1942,0.1816,0.4445,0.25029999999999997,0.2629,,6,1.0,1.0,100.0,pending,,,0.2031694433157253,0.009
+2026-12-17,disciplined,pregame,5377,Scoot Henderson,POR,IND,threes,draftkings,1.5,under,147.0,0.4049,0.3798,0.6189,0.21400000000000002,0.23909999999999998,,7,1.0,1.0,100.0,pending,,,0.38614074387766717,-0.0188
