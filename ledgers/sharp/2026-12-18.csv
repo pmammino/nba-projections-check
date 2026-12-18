@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-12-18,sharp,pregame,5896,Brandon Miller,CHA,OKC,pra,betmgm,30.5,under,-110.0,0.5238,0.4899,0.8223,0.2985,0.33240000000000003,0.5371,8,1.0,1.0,100.0,pending,,,,
 2026-12-18,sharp,morning,2918,Brook Lopez,LAC,MIA,pts,betrivers,9.5,over,-107.0,0.5169,0.4802,0.6419,0.125,0.1617,0.5192,8,1.0,1.0,100.0,pending,,,,
 2026-12-18,sharp,morning,4387,Shai Gilgeous-Alexander,OKC,CHA,pts,draftkings,31.5,under,-108.0,0.5192,0.4896,0.6364,0.11719999999999997,0.14679999999999999,0.5192,7,1.0,1.0,100.0,pending,,,,
 2026-12-18,sharp,morning,4121,OG Anunoby,NYK,WAS,pts,betrivers,17.5,under,-114.0,0.5327,0.496,0.6454,0.11270000000000002,0.14939999999999998,0.5404,7,1.0,1.0,100.0,pending,,,,
-2026-12-18,sharp,morning,2811,Kevin Durant,HOU,MEM,pts,betrivers,21.5,under,-109.0,0.5215,0.4851,0.6149,0.09340000000000004,0.12980000000000003,0.5261,7,1.0,1.0,100.0,pending,,,,
-2026-12-18,sharp,morning,4166,Donovan Mitchell,CLE,DET,pts,betmgm,23.5,under,-105.0,0.5122,0.4797,0.5955,0.08330000000000004,0.11580000000000001,0.5323,8,1.0,1.0,100.0,pending,,,,
+2026-12-18,sharp,pregame,4386,Mikal Bridges,NYK,WAS,reb,betrivers,3.5,under,105.0,0.4878,0.4547,0.599,0.11119999999999997,0.14429999999999998,0.5,8,1.0,1.0,100.0,pending,,,,
