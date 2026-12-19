@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-19,disciplined,morning,6927,Kingston Flemings,ATL,ORL,pa,draftkings,19.5,under,-111.0,0.5261,0.4929,0.8943,0.36819999999999997,0.4014,,7,1.0,1.0,100.0,pending,,,,
-2026-12-19,disciplined,morning,5379,Jalen Suggs,ORL,ATL,pr,draftkings,20.5,under,-114.0,0.5327,0.498,0.9008,0.3681000000000001,0.40280000000000005,,7,1.0,1.0,100.0,pending,,,,
-2026-12-19,disciplined,morning,4761,Ja Morant,POR,CHA,pa,draftkings,25.5,under,-112.0,0.5283,0.4949,0.8883,0.36,0.39339999999999997,,6,1.0,1.0,100.0,pending,,,,
-2026-12-19,disciplined,morning,5152,Deni Avdija,POR,CHA,pra,draftkings,38.5,under,-114.0,0.5327,0.499,0.8743,0.3416,0.37529999999999997,0.5,8,1.0,1.0,100.0,pending,,,,
-2026-12-19,disciplined,morning,3726,Norman Powell,CHI,DAL,pa,draftkings,22.5,under,-107.0,0.5169,0.4838,0.8513,0.3343999999999999,0.36749999999999994,,1,1.0,1.0,100.0,pending,,,,
+2026-12-19,disciplined,morning,5379,Jalen Suggs,ORL,ATL,pra,draftkings,26.5,under,-122.0,0.5495,0.5142,0.9248,0.37529999999999997,0.41059999999999997,,5,1.0,1.0,100.0,pending,,,,
+2026-12-19,disciplined,morning,5385,Dyson Daniels,ATL,ORL,ra,draftkings,15.5,under,-109.0,0.5215,0.4888,0.8833,0.3618,0.39449999999999996,,7,1.0,1.0,100.0,pending,,,,
+2026-12-19,disciplined,pregame,5152,Deni Avdija,POR,CHA,pa,draftkings,30.5,under,-107.0,0.5169,0.4838,0.8753,0.35839999999999994,0.39149999999999996,,2,1.0,1.0,100.0,pending,,,,
+2026-12-19,disciplined,morning,4761,Ja Morant,POR,CHA,pa,draftkings,25.5,under,-112.0,0.5283,0.4949,0.8748,0.34650000000000003,0.3799,,6,1.0,1.0,100.0,pending,,,,
+2026-12-19,disciplined,morning,3726,Norman Powell,CHI,DAL,pa,draftkings,22.5,under,-107.0,0.5169,0.4838,0.8468,0.32989999999999997,0.363,,1,1.0,1.0,100.0,pending,,,,
