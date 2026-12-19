@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
 2026-12-18,sharp,pregame,5809,Victor Wembanyama,SAS,CHI,pra,draftkings,46.5,under,-112.0,0.5283,0.4949,0.8753,0.347,0.38039999999999996,0.5302,6,1.0,1.0,100.0,pending,,,,
 2026-12-18,sharp,pregame,5896,Brandon Miller,CHA,OKC,pra,betmgm,30.5,under,-110.0,0.5238,0.4899,0.8223,0.2985,0.33240000000000003,0.5371,8,1.0,1.0,100.0,pending,,,0.519532020814975,-0.0043
-2026-12-18,sharp,pregame,3114,Paul George,BOS,UTA,pra,draftkings,28.5,under,-117.0,0.5392,0.5051,0.8323,0.2931,0.32720000000000005,0.5399,7,1.0,1.0,100.0,pending,,,,
+2026-12-18,sharp,pregame,3114,Paul George,BOS,UTA,pra,draftkings,28.5,under,-117.0,0.5392,0.5051,0.8323,0.2931,0.32720000000000005,0.5399,7,1.0,1.0,100.0,pending,,,0.5255382931220939,-0.0137
 2026-12-18,sharp,pregame,4153,Bam Adebayo,MIA,LAC,pra,betmgm,33.5,under,-115.0,0.5349,0.5,0.7284,0.1935,0.22840000000000005,0.5438,4,1.0,1.0,100.0,pending,,,,
 2026-12-18,sharp,pregame,5694,Jake LaRavia,LAL,MIN,pts,betmgm,6.5,under,-115.0,0.5349,0.5,0.7069,0.17199999999999993,0.20689999999999997,0.5371,6,1.0,1.0,100.0,pending,,,,
