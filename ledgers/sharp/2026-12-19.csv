@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-19,sharp,pregame,5159,Desmond Bane,ORL,ATL,pra,fanduel,27.5,under,-111.0,0.5261,0.4958,0.8158,0.28969999999999996,0.31999999999999995,0.5282,7,1.0,1.0,100.0,pending,,,,
+2026-12-19,sharp,pregame,5159,Desmond Bane,ORL,ATL,pra,fanduel,27.5,under,-111.0,0.5261,0.4958,0.8188,0.29269999999999996,0.32299999999999995,0.5282,7,1.0,1.0,100.0,pending,,,,
 2026-12-19,sharp,morning,4801,Coby White,CHA,POR,pts,caesars,22.5,under,-106.0,0.5146,0.4791,0.6864,0.17180000000000006,0.20729999999999998,0.5192,6,1.0,1.0,100.0,pending,,,,
-2026-12-19,sharp,pregame,3029,Jrue Holiday,POR,CHA,threes,betrivers,1.5,under,120.0,0.4545,0.4237,0.6174,0.16289999999999993,0.19369999999999993,0.4621,7,1.0,1.0,100.0,pending,,,,
+2026-12-19,sharp,pregame,3029,Jrue Holiday,POR,CHA,threes,betrivers,1.5,under,120.0,0.4545,0.4237,0.6174,0.16289999999999993,0.19369999999999993,0.4621,7,1.0,1.0,100.0,pending,,,0.4554079696394687,0.0009
 2026-12-19,sharp,morning,4396,Luka Doncic,LAL,DEN,reb,fanduel,6.5,under,102.0,0.495,0.4621,0.5785,0.08350000000000002,0.1164,0.5,8,1.0,1.0,100.0,pending,,,,
 2026-12-19,sharp,morning,4916,Cameron Johnson,DEN,LAL,ast,betrivers,2.5,under,-129.0,0.5633,0.5226,0.6449,0.0816,0.12230000000000008,0.583,8,1.0,1.0,100.0,pending,,,,

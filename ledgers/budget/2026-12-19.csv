@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-19,budget,pregame,5379,Jalen Suggs,ORL,ATL,pra,betrivers,26.5,under,-105.0,0.5122,0.4762,0.9318,0.4196,0.45559999999999995,0.4918,6,2.2221,1.0,100.0,pending,,,,
-2026-12-19,budget,morning,6927,Kingston Flemings,ATL,ORL,pa,hardrock,19.5,under,-110.0,0.5238,0.4899,0.8983,0.37449999999999994,0.4084,,7,1.9833,1.0,100.0,pending,,,,
-2026-12-19,budget,pregame,4761,Ja Morant,POR,CHA,pa,fanduel,25.5,under,-106.0,0.5146,0.4808,0.8868,0.3722000000000001,0.406,,7,1.9711,1.0,100.0,pending,,,,
-2026-12-19,budget,morning,5152,Deni Avdija,POR,CHA,pa,fanduel,30.5,under,-104.0,0.5098,0.4759,0.8808,0.371,0.40490000000000004,,3,1.9647,1.0,100.0,pending,,,,
-2026-12-19,budget,morning,3726,Norman Powell,CHI,DAL,pra,fanduel,25.5,under,-104.0,0.5098,0.4759,0.8608,0.351,0.3849,,4,1.8588,1.0,100.0,pending,,,,
+2026-12-19,budget,pregame,5379,Jalen Suggs,ORL,ATL,pra,betrivers,26.5,under,-105.0,0.5122,0.4762,0.9308,0.41859999999999997,0.45459999999999995,0.4918,6,2.2332,1.0,100.0,pending,,,,
+2026-12-19,budget,pregame,4761,Ja Morant,POR,CHA,pa,fanduel,25.5,under,-106.0,0.5146,0.4808,0.8878,0.3732000000000001,0.40700000000000003,,7,1.991,1.0,100.0,pending,,,0.4909456197754797,-0.0237
+2026-12-19,budget,morning,5152,Deni Avdija,POR,CHA,pa,fanduel,30.5,under,-104.0,0.5098,0.4759,0.8753,0.36549999999999994,0.3994,,3,1.95,1.0,100.0,pending,,,0.4920127795527156,-0.0178
+2026-12-19,budget,morning,5385,Dyson Daniels,ATL,ORL,ra,caesars,15.5,under,-108.0,0.5192,0.484,0.8798,0.36060000000000003,0.39580000000000004,,7,1.9238,1.0,100.0,pending,,,,
+2026-12-19,budget,morning,3726,Norman Powell,CHI,DAL,pra,fanduel,25.5,under,-104.0,0.5098,0.4759,0.8663,0.35649999999999993,0.39039999999999997,,4,1.9019,1.0,100.0,pending,,,,
