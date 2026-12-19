@@ -1,0 +1,6 @@
+date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-12-19,shopper,morning,5379,Jalen Suggs,ORL,ATL,pra,fanduel,25.5,under,-104.0,0.5098,0.4759,0.8988,0.389,0.42290000000000005,,2,1.0,1.0,100.0,pending,,,,
+2026-12-19,shopper,morning,5799,Sidy Cissoko,POR,CHA,pra,fanduel,12.5,under,-110.0,0.5238,0.4899,0.9013,0.37749999999999995,0.4114,,5,1.0,1.0,100.0,pending,,,,
+2026-12-19,shopper,morning,4761,Ja Morant,POR,CHA,pa,caesars,25.5,under,-107.0,0.5169,0.482,0.8883,0.37139999999999995,0.4063,,6,1.0,1.0,100.0,pending,,,,
+2026-12-19,shopper,morning,6927,Kingston Flemings,ATL,ORL,pa,hardrock,19.5,under,-110.0,0.5238,0.4899,0.8943,0.37049999999999994,0.4044,,7,1.0,1.0,100.0,pending,,,,
+2026-12-19,shopper,morning,3726,Norman Powell,CHI,DAL,pra,fanduel,25.5,under,-104.0,0.5098,0.4759,0.8573,0.3474999999999999,0.38139999999999996,,4,1.0,1.0,100.0,pending,,,,
