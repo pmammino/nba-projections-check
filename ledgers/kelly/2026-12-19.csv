@@ -1,13 +1,13 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-19,kelly,pregame,5385,Dyson Daniels,ATL,ORL,reb,hardrock,15.5,over,3000.0,0.0323,0.0302,0.1527,0.12040000000000001,0.1225,,4,0.0885,1.0,2.9507,pending,,,,
+2026-12-19,kelly,pregame,5385,Dyson Daniels,ATL,ORL,reb,hardrock,15.5,over,3000.0,0.0323,0.0302,0.1527,0.12040000000000001,0.1225,,4,0.0885,1.0,2.9507,pending,,,0.04248088360237893,0.0102
 2026-12-19,kelly,morning,6548,Cooper Flagg,DAL,CHI,pts,fanduel,44.5,over,1398.0,0.0668,0.0624,0.2151,0.14830000000000002,0.1527,,6,0.0885,1.0,2.9507,pending,,,,
-2026-12-19,kelly,morning,4914,Goga Bitadze,ORL,ATL,reb,betmgm,14.5,over,1150.0,0.08,0.0748,0.2286,0.1486,0.1538,,4,0.0885,1.0,2.9507,pending,,,,
+2026-12-19,kelly,morning,4914,Goga Bitadze,ORL,ATL,reb,betmgm,14.5,over,1150.0,0.08,0.0748,0.2286,0.1486,0.1538,,4,0.0885,1.0,2.9507,pending,,,0.07788161993769471,-0.0021
 2026-12-19,kelly,morning,3882,Jamal Murray,DEN,LAL,pts,fanduel,39.5,over,1398.0,0.0668,0.0624,0.1832,0.1164,0.1208,,6,0.0885,1.0,2.9507,pending,,,,
-2026-12-19,kelly,morning,5159,Desmond Bane,ORL,ATL,pts,draftkings,34.5,over,1700.0,0.0556,0.052,0.1477,0.0921,0.09570000000000001,,6,0.072,1.0,2.9507,pending,,,,
+2026-12-19,kelly,morning,5159,Desmond Bane,ORL,ATL,pts,draftkings,34.5,over,1700.0,0.0556,0.052,0.1477,0.0921,0.09570000000000001,,6,0.072,1.0,2.9507,pending,,,0.05848432035371317,0.0029
 2026-12-19,kelly,morning,4396,Luka Doncic,LAL,DEN,stl,draftkings,4.5,over,2000.0,0.0476,0.044,0.1222,0.0746,0.0782,,1,0.0578,1.0,2.9507,pending,,,,
 2026-12-19,kelly,morning,5428,Santi Aldama,DAL,CHI,reb,draftkings,9.5,over,1100.0,0.0833,0.0779,0.2006,0.1173,0.1227,,6,0.0885,1.0,2.9507,pending,,,,
 2026-12-19,kelly,pregame,4806,Naz Reid,CHA,POR,reb,fanduel,13.5,over,1496.0,0.0627,0.0586,0.1492,0.0865,0.0906,,5,0.0681,1.0,2.9507,pending,,,0.06230529595015574,-0.0004
 2026-12-19,kelly,pregame,5204,Naji Marshall,DAL,CHI,reb,draftkings,6.5,over,1340.0,0.0694,0.0649,0.1562,0.0868,0.0913,,5,0.0688,1.0,2.9507,pending,,,,
 2026-12-19,kelly,pregame,6254,Donovan Clingan,POR,CHA,pts,betmgm,19.5,over,1250.0,0.0741,0.0693,0.1562,0.0821,0.0869,,6,0.0654,1.0,2.9507,pending,,,0.08496176720475784,0.0109
 2026-12-19,kelly,morning,5644,Walker Kessler,LAL,DEN,pts,thescore,19.5,over,900.0,0.1,0.0935,0.1927,0.0927,0.09920000000000001,,6,0.076,1.0,2.9507,pending,,,,
-2026-12-19,kelly,morning,5799,Sidy Cissoko,POR,CHA,pa,thescore,8.5,under,100.0,0.5,0.4694,0.8618,0.3618,0.3924,,2,0.0885,1.0,2.9507,pending,,,,
+2026-12-19,kelly,morning,4814,Grant Williams,CHA,POR,reb,fanduel,3.5,under,134.0,0.4274,0.4033,0.6884,0.261,0.2851,,6,0.0885,1.0,2.9507,pending,,,0.5909787681439923,0.1636
