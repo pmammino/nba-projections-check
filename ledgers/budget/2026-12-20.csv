@@ -1,0 +1,6 @@
+date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-12-20,budget,morning,5385,Dyson Daniels,ATL,OKC,ra,fanduel,15.5,under,-104.0,0.5098,0.4759,0.9063,0.39649999999999996,0.4304,,7,2.0611,1.0,100.0,pending,,,,
+2026-12-20,budget,morning,3861,Brandon Ingram,LAC,IND,pra,thescore,29.5,under,-105.0,0.5122,0.4797,0.8968,0.38460000000000005,0.4171,0.4858,8,1.9993,1.0,100.0,pending,,,,
+2026-12-20,budget,morning,4767,RJ Barrett,TOR,HOU,pr,hardrock,27.5,under,-105.0,0.5122,0.4797,0.8938,0.38160000000000005,0.4141,,4,1.9837,1.0,100.0,pending,,,,
+2026-12-20,budget,morning,6592,Cedric Coward,MEM,PHX,pra,hardrock,32.5,under,-105.0,0.5122,0.4797,0.8928,0.38060000000000005,0.4131,,4,1.9785,1.0,100.0,pending,,,,
+2026-12-20,budget,morning,3870,Jakob Poeltl,TOR,HOU,pra,thescore,21.5,under,-115.0,0.5349,0.5,0.9153,0.38039999999999996,0.4153,,6,1.9774,1.0,100.0,pending,,,,
