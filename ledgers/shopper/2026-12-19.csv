@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-19,shopper,pregame,5400,Ziaire Williams,LAL,DEN,ra,betmgm,4.5,under,105.0,0.4878,0.4554,0.8798,0.392,0.4244,,7,1.0,1.0,100.0,pending,,,0.4685647598057181,-0.0192
-2026-12-19,shopper,pregame,4412,Collin Sexton,LAL,DEN,pr,thescore,14.5,under,140.0,0.4167,0.3887,0.7839,0.3672,0.39520000000000005,,5,1.0,1.0,100.0,pending,,,0.38115685779237185,-0.0355
-2026-12-19,shopper,morning,4814,Grant Williams,CHA,POR,reb,fanduel,3.5,under,134.0,0.4274,0.4033,0.6884,0.261,0.2851,,6,1.0,1.0,100.0,pending,,,0.5909787681439923,0.1636
-2026-12-19,shopper,pregame,4827,Nic Claxton,CHI,DAL,reb,fanduel,6.5,under,116.0,0.463,0.4369,0.7229,0.25989999999999996,0.286,,6,1.0,1.0,100.0,pending,,,0.4567612571580796,-0.0062
-2026-12-19,shopper,morning,5987,Toumani Camara,POR,CHA,stl,hardrock,0.5,under,155.0,0.3922,0.3616,0.6294,0.23719999999999997,0.2678,,5,1.0,1.0,100.0,pending,,,0.33635875805803306,-0.0558
+2026-12-19,shopper,pregame,5400,Ziaire Williams,LAL,DEN,ra,betmgm,4.5,under,105.0,0.4878,0.4554,0.8798,0.392,0.4244,,7,1.0,1.0,100.0,lost,9.0,-1.0,0.4685647598057181,-0.0192
+2026-12-19,shopper,pregame,4412,Collin Sexton,LAL,DEN,pr,thescore,14.5,under,140.0,0.4167,0.3887,0.7839,0.3672,0.39520000000000005,,5,1.0,1.0,100.0,lost,16.0,-1.0,0.38115685779237185,-0.0355
+2026-12-19,shopper,morning,4814,Grant Williams,CHA,POR,reb,fanduel,3.5,under,134.0,0.4274,0.4033,0.6884,0.261,0.2851,,6,1.0,1.0,100.0,won,1.0,1.34,0.5909787681439923,0.1636
+2026-12-19,shopper,pregame,4827,Nic Claxton,CHI,DAL,reb,fanduel,6.5,under,116.0,0.463,0.4369,0.7229,0.25989999999999996,0.286,,6,1.0,1.0,100.0,won,4.0,1.16,0.4567612571580796,-0.0062
+2026-12-19,shopper,morning,5987,Toumani Camara,POR,CHA,stl,hardrock,0.5,under,155.0,0.3922,0.3616,0.6294,0.23719999999999997,0.2678,,5,1.0,1.0,100.0,lost,2.0,-1.0,0.33635875805803306,-0.0558
