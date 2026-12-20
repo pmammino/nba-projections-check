@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-12-20,sharp,pregame,4767,RJ Barrett,TOR,HOU,pra,betmgm,32.5,under,-125.0,0.5556,0.5203,0.9098,0.35420000000000007,0.38950000000000007,0.561,3,1.0,1.0,100.0,pending,,,,
 2026-12-20,sharp,morning,5385,Dyson Daniels,ATL,OKC,pra,betmgm,26.5,under,-105.0,0.5122,0.4797,0.8608,0.3486,0.3811,0.5192,8,1.0,1.0,100.0,pending,,,,
 2026-12-20,sharp,morning,3114,Paul George,BOS,DET,pra,draftkings,26.5,under,-119.0,0.5434,0.5103,0.8353,0.29190000000000005,0.32500000000000007,0.5485,7,1.0,1.0,100.0,pending,,,,
-2026-12-20,sharp,morning,4767,RJ Barrett,TOR,HOU,reb,hardrock,5.5,under,115.0,0.4651,0.4401,0.6384,0.17329999999999995,0.19829999999999998,0.4657,8,1.0,1.0,100.0,pending,,,,
+2026-12-20,sharp,pregame,5404,Alperen Sengun,HOU,TOR,pra,betrivers,37.5,under,-112.0,0.5283,0.4911,0.6924,0.16410000000000002,0.20130000000000003,0.5351,4,1.0,1.0,100.0,pending,,,,
 2026-12-20,sharp,morning,5333,Neemias Queta,BOS,DET,reb,betrivers,7.5,under,-112.0,0.5283,0.4911,0.6789,0.15059999999999996,0.18779999999999997,0.5323,8,1.0,1.0,100.0,pending,,,,
-2026-12-20,sharp,morning,3574,Julius Randle,BKN,WAS,pts,draftkings,23.5,under,-109.0,0.5215,0.4947,0.6544,0.13290000000000002,0.1597,0.5282,6,1.0,1.0,100.0,pending,,,,
