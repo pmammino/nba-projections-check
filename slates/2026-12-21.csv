@@ -67,6 +67,7 @@ player_id,name,team
 4454,Grayson Allen,CHA
 4456,Jevon Carter,ORL
 4458,Jarred Vanderbilt,LAL
+4533,Jordan McLaughlin,SAS
 4631,Gabe Vincent,SAC
 4749,Darius Garland,LAC
 4761,Ja Morant,POR
@@ -143,6 +144,7 @@ player_id,name,team
 5710,Christian Braun,DEN
 5719,Bryce McGowens,NOP
 5722,Peyton Watson,CLE
+5725,Jamaree Bouyea,PHX
 5728,Julian Champagnie,SAS
 5732,Collin Gillespie,PHX
 5750,AJ Green,MIL
@@ -189,6 +191,7 @@ player_id,name,team
 6287,Adem Bona,PHI
 6293,Oso Ighodaro,PHX
 6297,Cam Spencer,MEM
+6298,Grant Nelson,BKN
 6300,Zyon Pullin,MIN
 6305,Jaylen Wells,MEM
 6315,Spencer Jones,DEN
@@ -205,6 +208,7 @@ player_id,name,team
 6557,Kasparas Jakucionis,MIL
 6559,Egor Demin,BKN
 6560,Danny Wolf,BKN
+6564,Rasheer Fleming,PHX
 6565,Kam Jones,MIL
 6566,Johni Broome,MIN
 6567,Ryan Kalkbrenner,CHA
@@ -216,8 +220,10 @@ player_id,name,team
 6592,Cedric Coward,MEM
 6594,Alex Karaban,SAC
 6614,Ryan Nembhard,DEN
+6616,Yanic Konan Niederhauser,LAC
 6619,Kobe Sanders,LAC
 6638,Dylan Cardwell,SAC
+6647,Jahmai Mashack,MEM
 6658,Norchad Omier,CLE
 6663,Chris Youngblood,POR
 6823,Jayson Kent,POR
@@ -227,11 +233,14 @@ player_id,name,team
 6931,Darius Acuff,SAC
 6965,Nate Ament,MIL
 6967,Brayden Burries,MIL
+6974,Tyler Bilodeau,BKN
 6978,Christian Anderson,CHA
 6979,Nick Martinelli,LAC
 6983,Cameron Carr,LAL
 6986,Dailyn Swain,CHI
 6989,Meleek Thomas,CLE
+6992,Joshua Jefferson,BKN
+6993,Tarris Reed,SAS
 6994,Ryan Conwell,MIA
 6995,Baba Miller,LAC
 6997,Braden Smith,IND

@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
 2026-12-21,disciplined,morning,5379,Jalen Suggs,ORL,SAC,pra,draftkings,28.5,under,-111.0,0.5261,0.4958,0.9393,0.4132,0.4435,,3,1.0,1.0,100.0,pending,,,,
-2026-12-21,disciplined,morning,4121,OG Anunoby,NYK,CLE,pa,draftkings,21.5,under,-108.0,0.5192,0.4858,0.9048,0.38560000000000005,0.41900000000000004,,5,1.0,1.0,100.0,pending,,,,
+2026-12-21,disciplined,pregame,4121,OG Anunoby,NYK,CLE,pra,draftkings,27.5,under,-108.0,0.5192,0.4877,0.9193,0.4001,0.4316,,3,1.0,1.0,100.0,pending,,,,
 2026-12-21,disciplined,morning,3726,Norman Powell,CHI,MIA,pa,draftkings,24.5,under,-112.0,0.5283,0.4969,0.9078,0.37950000000000006,0.41090000000000004,,7,1.0,1.0,100.0,pending,,,,
 2026-12-21,disciplined,morning,4773,Kevin Porter Jr.,ORL,SAC,pra,draftkings,20.5,under,-108.0,0.5192,0.4867,0.8943,0.3751,0.40759999999999996,,2,1.0,1.0,100.0,pending,,,,
-2026-12-21,disciplined,morning,5158,Tyrese Maxey,PHI,CHA,pr,draftkings,28.5,under,-111.0,0.5261,0.4929,0.8893,0.36319999999999997,0.3964,,6,1.0,1.0,100.0,pending,,,,
+2026-12-21,disciplined,pregame,5158,Tyrese Maxey,PHI,CHA,pra,draftkings,33.5,under,-113.0,0.5305,0.499,0.9008,0.3703000000000001,0.40180000000000005,0.4878,6,1.0,1.0,100.0,pending,,,,
