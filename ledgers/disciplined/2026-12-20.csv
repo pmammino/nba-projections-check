@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-20,disciplined,pregame,5932,Ausar Thompson,DET,BOS,ra,draftkings,13.5,under,-106.0,0.5146,0.4808,0.9038,0.3892000000000001,0.42300000000000004,,6,1.0,1.0,100.0,pending,,,0.48960239560805197,-0.025
-2026-12-20,disciplined,morning,3870,Jakob Poeltl,TOR,HOU,pra,draftkings,21.5,under,-117.0,0.5392,0.504,0.9153,0.3761,0.4113,,6,1.0,1.0,100.0,pending,,,,
-2026-12-20,disciplined,morning,5385,Dyson Daniels,ATL,OKC,ra,draftkings,15.5,under,-113.0,0.5305,0.496,0.9063,0.3758,0.4103,,7,1.0,1.0,100.0,pending,,,0.5015067639244065,-0.029
-2026-12-20,disciplined,morning,4767,RJ Barrett,TOR,HOU,pr,draftkings,27.5,under,-108.0,0.5192,0.4858,0.8938,0.37460000000000004,0.40800000000000003,,4,1.0,1.0,100.0,pending,,,0.4898785425101214,-0.0293
-2026-12-20,disciplined,pregame,3861,Brandon Ingram,LAC,IND,pr,draftkings,24.5,under,-106.0,0.5146,0.4808,0.8778,0.3632000000000001,0.397,,5,1.0,1.0,100.0,pending,,,0.482561546470473,-0.032
+2026-12-20,disciplined,pregame,5932,Ausar Thompson,DET,BOS,ra,draftkings,13.5,under,-106.0,0.5146,0.4808,0.9038,0.3892000000000001,0.42300000000000004,,6,1.0,1.0,100.0,lost,15.0,-1.0,0.48960239560805197,-0.025
+2026-12-20,disciplined,morning,3870,Jakob Poeltl,TOR,HOU,pra,draftkings,21.5,under,-117.0,0.5392,0.504,0.9153,0.3761,0.4113,,6,1.0,1.0,100.0,void,,0.0,,
+2026-12-20,disciplined,morning,5385,Dyson Daniels,ATL,OKC,ra,draftkings,15.5,under,-113.0,0.5305,0.496,0.9063,0.3758,0.4103,,7,1.0,1.0,100.0,won,13.0,0.885,0.5015067639244065,-0.029
+2026-12-20,disciplined,morning,4767,RJ Barrett,TOR,HOU,pr,draftkings,27.5,under,-108.0,0.5192,0.4858,0.8938,0.37460000000000004,0.40800000000000003,,4,1.0,1.0,100.0,won,25.0,0.9259,0.4898785425101214,-0.0293
+2026-12-20,disciplined,pregame,3861,Brandon Ingram,LAC,IND,pr,draftkings,24.5,under,-106.0,0.5146,0.4808,0.8778,0.3632000000000001,0.397,,5,1.0,1.0,100.0,lost,25.0,-1.0,0.482561546470473,-0.032
