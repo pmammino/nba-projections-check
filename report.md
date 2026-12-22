@@ -1,18 +1,18 @@
 # NBA paper trading report
 
-_Updated 2026-12-22 03:11Z_
+_Updated 2026-12-22 05:53Z_
 
 ## Personas
 
 | persona | bets | settled | staked | pnl | roi |
 |---|---|---|---|---|---|
-| firehose | 16082 | 10095 | 16082.0 | -467.11 | -2.9% |
-| disciplined | 123 | 91 | 123.0 | -10.07 | -8.2% |
-| shopper | 123 | 91 | 123.0 | +6.67 | +5.4% |
-| kelly | 268 | 190 | 171.2 | -97.58 | -57.0% |
-| budget | 123 | 91 | 260.0 | +14.75 | +5.7% |
-| purist | 179 | 130 | 558.5 | +12.91 | +2.3% |
-| sharp | 122 | 89 | 122.0 | +14.77 | +12.1% |
+| firehose | 16082 | 11052 | 16082.0 | -469.25 | -2.9% |
+| disciplined | 123 | 96 | 123.0 | -9.26 | -7.5% |
+| shopper | 123 | 96 | 123.0 | +7.53 | +6.1% |
+| kelly | 268 | 201 | 171.2 | -98.34 | -57.4% |
+| budget | 123 | 96 | 260.0 | +16.39 | +6.3% |
+| purist | 179 | 138 | 558.5 | +12.36 | +2.2% |
+| sharp | 122 | 94 | 122.0 | +15.42 | +12.6% |
 
 Personas show what a strategy would have *felt* like. Only the filter table below, with
 far more bets, can say whether the simulator is real.
@@ -21,10 +21,10 @@ far more bets, can say whether the simulator is real.
 
 | preset | bets | settled | roi | ±2σ | verdict | CLV beat rate |
 |---|---|---|---|---|---|---|
-| Realistic | 14559 | 9108 | -2.5% | 2.1% | negative | 21% (n=10580) |
-| Sharp books | 323 | 194 | -3.7% | 14.3% | too few bets to call | 30% (n=261) |
-| Ladders | 60615 | 38026 | -20.0% | 2.2% | negative | 44% (n=33059) |
-| Everything | 299086 | 188664 | -20.5% | 0.9% | negative | 22% (n=208638) |
+| Realistic | 14559 | 9956 | -1.9% | 2.0% | indistinguishable from zero | 21% (n=10580) |
+| Sharp books | 323 | 211 | -0.9% | 13.6% | indistinguishable from zero | 30% (n=261) |
+| Ladders | 60615 | 41391 | -20.3% | 2.1% | negative | 44% (n=33059) |
+| Everything | 299086 | 204579 | -20.6% | 0.9% | negative | 22% (n=208638) |
 
 ## Is the feed's floor/ceiling calibrated?
 
@@ -33,17 +33,17 @@ for that stat (an over-tight band prices every long-shot over as value).
 
 | stat | n | below floor (real / exp) | above ceiling (real / exp) | inside band (real / exp) |
 |---|---|---|---|---|
-| ast | 2211 | 5% / 7% | 18% / 18% | 76% / 75% |
-| blk | 2211 | 0% / 0% | 16% / 15% | 84% / 85% |
-| dreb | 2211 | 8% / 10% | 19% / 18% | 73% / 72% |
-| fga | 2211 | 5% / 8% | 20% / 17% | 74% / 75% |
-| fgm | 2211 | 5% / 6% | 20% / 17% | 75% / 78% |
-| fta | 2211 | 11% / 7% | 22% / 17% | 67% / 76% |
-| ftm | 2211 | 7% / 5% | 20% / 17% | 73% / 78% |
-| oreb | 2211 | 1% / 2% | 21% / 15% | 77% / 83% |
-| pts | 2211 | 4% / 6% | 22% / 19% | 73% / 75% |
-| reb | 2211 | 5% / 5% | 19% / 17% | 76% / 77% |
-| stl | 2211 | 0% / 0% | 18% / 15% | 82% / 85% |
-| threes | 2211 | 4% / 4% | 18% / 14% | 78% / 82% |
-| threesa | 2211 | 6% / 11% | 20% / 17% | 73% / 72% |
-| tov | 2211 | 2% / 3% | 18% / 16% | 80% / 81% |
+| ast | 2409 | 5% / 7% | 19% / 18% | 76% / 75% |
+| blk | 2409 | 0% / 0% | 16% / 14% | 84% / 85% |
+| dreb | 2409 | 8% / 10% | 19% / 18% | 73% / 72% |
+| fga | 2409 | 5% / 8% | 21% / 17% | 74% / 75% |
+| fgm | 2409 | 5% / 6% | 20% / 17% | 75% / 78% |
+| fta | 2409 | 11% / 7% | 23% / 17% | 67% / 76% |
+| ftm | 2409 | 7% / 5% | 21% / 17% | 72% / 78% |
+| oreb | 2409 | 1% / 2% | 21% / 15% | 78% / 83% |
+| pts | 2409 | 4% / 6% | 23% / 19% | 73% / 75% |
+| reb | 2409 | 4% / 5% | 20% / 17% | 76% / 78% |
+| stl | 2409 | 0% / 0% | 17% / 15% | 82% / 85% |
+| threes | 2409 | 4% / 4% | 17% / 14% | 79% / 82% |
+| threesa | 2409 | 6% / 11% | 21% / 17% | 73% / 72% |
+| tov | 2409 | 2% / 3% | 18% / 16% | 80% / 81% |

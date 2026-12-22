@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-21,budget,pregame,6549,Dylan Harper,SAS,MIL,pra,caesars,34.5,under,102.0,0.495,0.4629,0.9423,0.44730000000000003,0.47940000000000005,0.496,7,2.0835,1.0,100.0,pending,,,0.4898785425101214,-0.0051
-2026-12-21,budget,pregame,4151,Luke Kornet,SAS,MIL,pra,draftkings,16.5,under,-102.0,0.505,0.4727,0.9433,0.4383,0.4706,,6,2.0415,1.0,100.0,pending,,,0.4898435267431871,-0.0152
-2026-12-21,budget,pregame,5901,Noah Clowney,BKN,POR,pra,caesars,17.5,under,-108.0,0.5192,0.4831,0.9518,0.4326,0.4687,,6,2.015,1.0,100.0,pending,,,,
-2026-12-21,budget,pregame,5379,Jalen Suggs,ORL,SAC,pra,fanduel,28.5,under,-108.0,0.5192,0.4896,0.9393,0.42010000000000003,0.44970000000000004,,4,1.9568,1.0,100.0,pending,,,0.47969543147208116,-0.0395
-2026-12-21,budget,pregame,4121,OG Anunoby,NYK,CLE,pa,thescore,22.5,under,-105.0,0.5122,0.4797,0.9208,0.40859999999999996,0.44109999999999994,,5,1.9032,1.0,100.0,pending,,,0.5,-0.0122
+2026-12-21,budget,pregame,6549,Dylan Harper,SAS,MIL,pra,caesars,34.5,under,102.0,0.495,0.4629,0.9423,0.44730000000000003,0.47940000000000005,0.496,7,2.0835,1.0,100.0,lost,42.0,-2.0835,0.4898785425101214,-0.0051
+2026-12-21,budget,pregame,4151,Luke Kornet,SAS,MIL,pra,draftkings,16.5,under,-102.0,0.505,0.4727,0.9433,0.4383,0.4706,,6,2.0415,1.0,100.0,won,14.0,2.0015,0.4898435267431871,-0.0152
+2026-12-21,budget,pregame,5901,Noah Clowney,BKN,POR,pra,caesars,17.5,under,-108.0,0.5192,0.4831,0.9518,0.4326,0.4687,,6,2.015,1.0,100.0,won,15.0,1.8657,,
+2026-12-21,budget,pregame,5379,Jalen Suggs,ORL,SAC,pra,fanduel,28.5,under,-108.0,0.5192,0.4896,0.9393,0.42010000000000003,0.44970000000000004,,4,1.9568,1.0,100.0,lost,35.0,-1.9568,0.47969543147208116,-0.0395
+2026-12-21,budget,pregame,4121,OG Anunoby,NYK,CLE,pa,thescore,22.5,under,-105.0,0.5122,0.4797,0.9208,0.40859999999999996,0.44109999999999994,,5,1.9032,1.0,100.0,won,18.0,1.8126,0.5,-0.0122
