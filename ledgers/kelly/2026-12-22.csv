@@ -1,0 +1,10 @@
+date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-12-22,kelly,morning,6548,Cooper Flagg,DAL,GSW,pts,betmgm,44.5,over,1600.0,0.0588,0.055,0.1657,0.1069,0.11069999999999999,,6,0.0473,1.0,1.6644,pending,,,,
+2026-12-22,kelly,morning,4470,Duncan Robinson,DET,OKC,pts,fanduel,24.5,over,1059.0,0.0863,0.0807,0.1892,0.1029,0.10850000000000001,,6,0.0469,1.0,1.6644,pending,,,,
+2026-12-22,kelly,morning,4387,Shai Gilgeous-Alexander,OKC,DET,pts,draftkings,44.5,over,860.0,0.1042,0.0974,0.2216,0.11739999999999999,0.12419999999999999,,6,0.0499,1.0,1.6644,pending,,,,
+2026-12-22,kelly,morning,6249,Zaccharie Risacher,DAL,GSW,pts,thescore,19.5,over,900.0,0.1,0.0935,0.1902,0.0902,0.09670000000000001,,6,0.0417,1.0,1.6644,pending,,,,
+2026-12-22,kelly,morning,6261,Ja'Kobe Walter,TOR,WAS,pts,draftkings,24.5,over,1600.0,0.0588,0.055,0.1117,0.052899999999999996,0.05669999999999999,,2,0.0234,1.0,1.6644,pending,,,,
+2026-12-22,kelly,morning,6336,Daniss Jenkins,DET,OKC,pts,thescore,24.5,over,900.0,0.1,0.0935,0.1882,0.0882,0.0947,,6,0.0408,1.0,1.6644,pending,,,,
+2026-12-22,kelly,morning,3870,Jakob Poeltl,TOR,WAS,reb,hardrock,13.5,over,1400.0,0.0667,0.0623,0.1252,0.05850000000000001,0.06290000000000001,,5,0.0261,1.0,1.6644,pending,,,,
+2026-12-22,kelly,morning,4767,RJ Barrett,TOR,WAS,pra,thescore,33.5,under,-105.0,0.5122,0.4797,0.9178,0.40559999999999996,0.43809999999999993,,7,0.0499,1.0,1.6644,pending,,,,
+2026-12-22,kelly,morning,4824,Daniel Gafford,DAL,GSW,blk,draftkings,3.5,over,1100.0,0.0833,0.0772,0.1482,0.0649,0.071,,3,0.0294,1.0,1.6644,pending,,,,
