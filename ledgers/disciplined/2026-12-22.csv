@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-22,disciplined,morning,5932,Ausar Thompson,DET,OKC,ra,draftkings,13.5,under,100.0,0.5,0.4686,0.9058,0.40580000000000005,0.43720000000000003,,7,1.0,1.0,100.0,pending,,,,
-2026-12-22,disciplined,pregame,4767,RJ Barrett,TOR,WAS,pr,draftkings,28.5,under,-106.0,0.5146,0.4817,0.9063,0.39170000000000005,0.4246,,2,1.0,1.0,100.0,pending,,,,
-2026-12-22,disciplined,pregame,3870,Jakob Poeltl,TOR,WAS,pra,draftkings,20.5,under,-104.0,0.5098,0.4768,0.8998,0.39,0.42300000000000004,,5,1.0,1.0,100.0,pending,,,,
-2026-12-22,disciplined,pregame,5124,Paul Reed,DET,OKC,ra,draftkings,8.5,under,108.0,0.4808,0.4503,0.8598,0.379,0.40950000000000003,,6,1.0,1.0,100.0,pending,,,,
-2026-12-22,disciplined,morning,6548,Cooper Flagg,DAL,GSW,pa,draftkings,37.5,under,-110.0,0.5238,0.4908,0.8463,0.3225,0.35550000000000004,,5,1.0,1.0,100.0,pending,,,,
+2026-12-22,disciplined,morning,5932,Ausar Thompson,DET,OKC,ra,draftkings,13.5,under,100.0,0.5,0.4686,0.8963,0.3963,0.42769999999999997,,7,1.0,1.0,100.0,pending,,,,
+2026-12-22,disciplined,pregame,3870,Jakob Poeltl,TOR,WAS,pra,draftkings,20.5,under,-104.0,0.5098,0.4768,0.9038,0.394,0.42700000000000005,,5,1.0,1.0,100.0,pending,,,,
+2026-12-22,disciplined,pregame,4767,RJ Barrett,TOR,WAS,pr,draftkings,28.5,under,-106.0,0.5146,0.4817,0.8968,0.3822000000000001,0.4151,,2,1.0,1.0,100.0,pending,,,,
+2026-12-22,disciplined,pregame,5124,Paul Reed,DET,OKC,ra,draftkings,8.5,under,108.0,0.4808,0.4503,0.8538,0.373,0.4035,,6,1.0,1.0,100.0,pending,,,,
+2026-12-22,disciplined,morning,6548,Cooper Flagg,DAL,GSW,pa,draftkings,37.5,under,-110.0,0.5238,0.4908,0.8508,0.32699999999999996,0.36,,5,1.0,1.0,100.0,pending,,,,
