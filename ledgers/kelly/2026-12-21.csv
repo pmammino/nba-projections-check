@@ -9,5 +9,5 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-21,kelly,morning,4386,Mikal Bridges,NYK,CLE,reb,draftkings,7.5,over,1620.0,0.0581,0.0544,0.1887,0.1306,0.1343,,5,0.0727,1.0,2.4242,pending,,,0.0644947541347832,0.0064
 2026-12-21,kelly,morning,5334,Austin Reaves,LAL,IND,pts,hardrock,39.5,over,2000.0,0.0476,0.0445,0.1482,0.1006,0.1037,,6,0.064,1.0,2.4242,pending,,,,
 2026-12-21,kelly,morning,3882,Jamal Murray,DEN,LAC,pts,betmgm,39.5,over,1500.0,0.0625,0.0585,0.1882,0.1257,0.1297,,6,0.0727,1.0,2.4242,pending,,,,
-2026-12-21,kelly,morning,4761,Ja Morant,POR,BKN,pts,draftkings,34.5,over,2100.0,0.0455,0.0425,0.1367,0.09119999999999999,0.09419999999999998,,6,0.0579,1.0,2.4242,pending,,,,
+2026-12-21,kelly,morning,4761,Ja Morant,POR,BKN,pts,draftkings,34.5,over,2100.0,0.0455,0.0425,0.1367,0.09119999999999999,0.09419999999999998,,6,0.0579,1.0,2.4242,pending,,,0.04918839153959665,0.0037
 2026-12-21,kelly,pregame,6967,Brayden Burries,MIL,SAS,reb,draftkings,11.5,over,1340.0,0.0694,0.0649,0.2056,0.1362,0.1407,,5,0.0727,1.0,2.4242,pending,,,,
