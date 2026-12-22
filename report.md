@@ -1,6 +1,6 @@
 # NBA paper trading report
 
-_Updated 2026-12-22 02:40Z_
+_Updated 2026-12-22 03:11Z_
 
 ## Personas
 
@@ -21,10 +21,10 @@ far more bets, can say whether the simulator is real.
 
 | preset | bets | settled | roi | ±2σ | verdict | CLV beat rate |
 |---|---|---|---|---|---|---|
-| Realistic | 14559 | 9108 | -2.5% | 2.1% | negative | 21% (n=10481) |
-| Sharp books | 323 | 194 | -3.7% | 14.3% | too few bets to call | 29% (n=260) |
-| Ladders | 60615 | 38026 | -20.0% | 2.2% | negative | 44% (n=32794) |
-| Everything | 299086 | 188664 | -20.5% | 0.9% | negative | 22% (n=207057) |
+| Realistic | 14559 | 9108 | -2.5% | 2.1% | negative | 21% (n=10580) |
+| Sharp books | 323 | 194 | -3.7% | 14.3% | too few bets to call | 30% (n=261) |
+| Ladders | 60615 | 38026 | -20.0% | 2.2% | negative | 44% (n=33059) |
+| Everything | 299086 | 188664 | -20.5% | 0.9% | negative | 22% (n=208638) |
 
 ## Is the feed's floor/ceiling calibrated?
 
