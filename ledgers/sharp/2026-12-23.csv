@@ -1,5 +1,5 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-23,sharp,pregame,4166,Donovan Mitchell,CLE,WAS,pra,betmgm,35.5,under,-111.0,0.5261,0.491,0.7514,0.22529999999999994,0.26039999999999996,0.5419,5,1.0,1.0,100.0,pending,,,,
+2026-12-23,sharp,pregame,4166,Donovan Mitchell,CLE,WAS,pra,betmgm,35.5,under,-111.0,0.5261,0.491,0.7514,0.22529999999999994,0.26039999999999996,0.5419,5,1.0,1.0,100.0,pending,,,0.5238589211618258,-0.0022
 2026-12-23,sharp,morning,6929,Mikel Brown Jr.,BKN,SAS,threes,betrivers,2.5,under,125.0,0.4444,0.4112,0.6204,0.17599999999999993,0.20919999999999994,0.4718,8,1.0,1.0,100.0,pending,,,,
 2026-12-23,sharp,pregame,4893,Dean Wade,PHI,HOU,pts,draftkings,5.5,over,108.0,0.4808,0.4541,0.6339,0.1531,0.17980000000000002,0.4849,8,1.0,1.0,100.0,pending,,,,
 2026-12-23,sharp,morning,4121,OG Anunoby,NYK,UTA,pts,thescore,18.5,under,-105.0,0.5122,0.4797,0.6584,0.1462,0.17869999999999997,0.5232,8,1.0,1.0,100.0,pending,,,,
