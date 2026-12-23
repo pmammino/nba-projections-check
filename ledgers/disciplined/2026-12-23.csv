@@ -1,0 +1,6 @@
+date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-12-23,disciplined,morning,5379,Jalen Suggs,ORL,CHA,pa,draftkings,22.5,under,-108.0,0.5192,0.4858,0.9293,0.4101,0.4435,,7,1.0,1.0,100.0,pending,,,,
+2026-12-23,disciplined,morning,3861,Brandon Ingram,LAC,GSW,pra,draftkings,28.5,under,-114.0,0.5327,0.499,0.9238,0.3911,0.42479999999999996,,6,1.0,1.0,100.0,pending,,,,
+2026-12-23,disciplined,morning,3894,Jaylen Brown,PHI,HOU,pra,draftkings,32.5,under,-109.0,0.5215,0.4888,0.9083,0.38680000000000003,0.4195,,6,1.0,1.0,100.0,pending,,,,
+2026-12-23,disciplined,morning,5932,Ausar Thompson,DET,ATL,pra,draftkings,26.5,under,-114.0,0.5327,0.501,0.9193,0.38660000000000005,0.4183,,5,1.0,1.0,100.0,pending,,,,
+2026-12-23,disciplined,morning,3029,Jrue Holiday,POR,BOS,pa,draftkings,19.5,under,-103.0,0.5074,0.4747,0.8928,0.3854000000000001,0.4181,,7,1.0,1.0,100.0,pending,,,,
