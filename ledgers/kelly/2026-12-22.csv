@@ -1,10 +1,10 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-22,kelly,morning,6548,Cooper Flagg,DAL,GSW,pts,betmgm,44.5,over,1600.0,0.0588,0.055,0.1657,0.1069,0.11069999999999999,,6,0.0473,1.0,1.6644,pending,,,,
+2026-12-22,kelly,pregame,6562,Yaxel Lendeborg,GSW,DAL,reb,hardrock,13.5,over,2000.0,0.0476,0.0446,0.1917,0.1441,0.1471,,4,0.0499,1.0,1.6644,pending,,,,
+2026-12-22,kelly,pregame,5889,Brandin Podziemski,GSW,DAL,pts,draftkings,29.5,over,1320.0,0.0704,0.0659,0.1757,0.10529999999999999,0.1098,,6,0.0471,1.0,1.6644,pending,,,,
 2026-12-22,kelly,pregame,4462,Kenrich Williams,OKC,DET,reb,fanduel,8.5,over,797.0,0.1115,0.1043,0.2426,0.1311,0.1383,,4,0.0499,1.0,1.6644,pending,,,0.13360682127589515,0.0221
 2026-12-22,kelly,morning,4387,Shai Gilgeous-Alexander,OKC,DET,pts,draftkings,44.5,over,860.0,0.1042,0.0974,0.2216,0.11739999999999999,0.12419999999999999,,6,0.0499,1.0,1.6644,pending,,,0.10384215991692625,-0.0004
 2026-12-22,kelly,pregame,6932,Aday Mara,OKC,DET,reb,thescore,13.5,over,900.0,0.1,0.0936,0.2071,0.1071,0.1135,,6,0.0495,1.0,1.6644,pending,,,0.11682242990654207,0.0168
-2026-12-22,kelly,morning,6249,Zaccharie Risacher,DAL,GSW,pts,thescore,19.5,over,900.0,0.1,0.0935,0.1902,0.0902,0.09670000000000001,,6,0.0417,1.0,1.6644,pending,,,,
+2026-12-22,kelly,pregame,5204,Naji Marshall,DAL,GSW,pts,betmgm,19.5,over,850.0,0.1053,0.0984,0.2136,0.10830000000000001,0.11520000000000001,,6,0.0499,1.0,1.6644,pending,,,,
 2026-12-22,kelly,pregame,3870,Jakob Poeltl,TOR,WAS,reb,betmgm,12.5,over,1050.0,0.087,0.0814,0.1597,0.07270000000000001,0.07830000000000001,,4,0.0332,1.0,1.6644,pending,,,,
-2026-12-22,kelly,morning,4824,Daniel Gafford,DAL,GSW,blk,draftkings,3.5,over,1100.0,0.0833,0.0772,0.1482,0.0649,0.071,,3,0.0294,1.0,1.6644,pending,,,,
 2026-12-22,kelly,morning,5201,Immanuel Quickley,TOR,WAS,ast,hardrock,11.5,over,900.0,0.1,0.0936,0.1682,0.06819999999999998,0.07459999999999999,,5,0.0315,1.0,1.6644,pending,,,0.10327020396473356,0.0033
 2026-12-22,kelly,morning,6975,Allen Graves,TOR,WAS,pts,draftkings,17.5,over,1040.0,0.0877,0.082,0.1447,0.056999999999999995,0.06269999999999999,,2,0.026,1.0,1.6644,pending,,,,

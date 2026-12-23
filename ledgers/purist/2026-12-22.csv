@@ -1,7 +1,7 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-22,purist,pregame,5124,Paul Reed,DET,OKC,pra,thescore,19.5,under,115.0,0.4651,0.4367,0.8858,0.4207,0.44910000000000005,,4,3.3709,1.0,112.3623,pending,,,0.6638203455926848,0.1987
-2026-12-22,purist,morning,5932,Ausar Thompson,DET,OKC,ra,fanduel,13.5,under,104.0,0.4902,0.4581,0.8948,0.4046,0.43670000000000003,,7,3.3709,1.0,112.3623,pending,,,0.4743168501128191,-0.0159
-2026-12-22,purist,morning,6548,Cooper Flagg,DAL,GSW,pa,draftkings,37.5,under,-110.0,0.5238,0.4908,0.8543,0.3304999999999999,0.36349999999999993,,5,3.3709,1.0,112.3623,pending,,,,
-2026-12-22,purist,morning,4824,Daniel Gafford,DAL,GSW,pr,betmgm,17.5,under,-110.0,0.5238,0.4899,0.7559,0.23209999999999997,0.266,,7,3.3709,1.0,112.3623,pending,,,,
+2026-12-22,purist,pregame,5588,Brandon Williams,GSW,DAL,pa,caesars,16.5,under,-102.0,0.505,0.4678,0.8718,0.3668,0.404,,3,3.3709,1.0,112.3623,pending,,,,
+2026-12-22,purist,pregame,6548,Cooper Flagg,DAL,GSW,pa,draftkings,37.5,under,-105.0,0.5122,0.4797,0.8378,0.3256,0.3581,,5,3.3709,1.0,112.3623,pending,,,,
+2026-12-22,purist,morning,6256,Nikola Topic,OKC,DET,ast,betrivers,2.5,under,112.0,0.4717,0.4388,0.7749,0.3032,0.3361,,4,3.3709,1.0,112.3623,pending,,,0.44688155636086213,-0.0248
+2026-12-22,purist,pregame,5124,Paul Reed,DET,OKC,pts,hardrock,11.5,under,-110.0,0.5238,0.4899,0.7629,0.23909999999999998,0.273,,7,3.3709,1.0,112.3623,pending,,,0.6821158369890012,0.1583
 2026-12-22,purist,pregame,6296,Jamal Shead,TOR,WAS,pts,hardrock,9.5,under,-115.0,0.5349,0.5,0.7129,0.17799999999999994,0.21289999999999998,,7,3.3709,1.0,112.3623,pending,,,0.5030135004821601,-0.0319
 2026-12-22,purist,pregame,4767,RJ Barrett,TOR,WAS,reb,caesars,6.5,under,102.0,0.495,0.4669,0.6489,0.15390000000000004,0.18200000000000005,0.4727,8,3.3709,1.0,112.3623,pending,,,0.47969543147208116,-0.0153
