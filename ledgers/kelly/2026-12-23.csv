@@ -1,13 +1,13 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
 2026-12-23,kelly,morning,3922,Pascal Siakam,IND,PHX,pts,hardrock,39.5,over,3000.0,0.0323,0.0302,0.1407,0.1084,0.11049999999999999,,5,0.0367,1.0,1.3107,pending,,,,
-2026-12-23,kelly,morning,2811,Kevin Durant,HOU,PHI,pts,fanduel,39.5,over,2498.0,0.0385,0.036,0.1607,0.1222,0.1247,,5,0.0393,1.0,1.3107,pending,,,,
-2026-12-23,kelly,morning,3894,Jaylen Brown,PHI,HOU,pts,hardrock,39.5,over,2000.0,0.0476,0.0445,0.1797,0.1321,0.1352,,6,0.0393,1.0,1.3107,pending,,,,
+2026-12-23,kelly,morning,2811,Kevin Durant,HOU,PHI,pts,fanduel,39.5,over,2498.0,0.0385,0.036,0.1607,0.1222,0.1247,,5,0.0393,1.0,1.3107,pending,,,0.04063388866314505,0.0021
+2026-12-23,kelly,morning,3894,Jaylen Brown,PHI,HOU,pts,hardrock,39.5,over,2000.0,0.0476,0.0445,0.1797,0.1321,0.1352,,6,0.0393,1.0,1.3107,pending,,,0.05841121495327104,0.0108
 2026-12-23,kelly,morning,3014,Stephen Curry,GSW,LAC,pts,hardrock,44.5,over,2500.0,0.0385,0.036,0.1352,0.09669999999999998,0.09919999999999998,,5,0.033,1.0,1.3107,pending,,,,
-2026-12-23,kelly,pregame,6551,Ace Bailey,UTA,NYK,reb,draftkings,9.5,over,1760.0,0.0538,0.0503,0.1872,0.13340000000000002,0.13690000000000002,,6,0.0393,1.0,1.3107,pending,,,,
+2026-12-23,kelly,pregame,6551,Ace Bailey,UTA,NYK,reb,draftkings,9.5,over,1760.0,0.0538,0.0503,0.1872,0.13340000000000002,0.13690000000000002,,6,0.0393,1.0,1.3107,pending,,,0.06230529595015574,0.0085
 2026-12-23,kelly,morning,4765,Nickeil Alexander-Walker,ATL,DET,pts,hardrock,39.5,over,2000.0,0.0476,0.0445,0.1647,0.11710000000000001,0.12020000000000002,,6,0.0393,1.0,1.3107,pending,,,0.05197883421870614,0.0044
 2026-12-23,kelly,morning,4166,Donovan Mitchell,CLE,WAS,reb,fanduel,9.5,over,2497.0,0.0385,0.036,0.1322,0.0937,0.09620000000000001,,5,0.0319,1.0,1.3107,pending,,,0.044503782821539835,0.006
 2026-12-23,kelly,pregame,4806,Naz Reid,CHA,ORL,reb,hardrock,15.5,over,2500.0,0.0385,0.036,0.1242,0.0857,0.0882,,4,0.0292,1.0,1.3107,pending,,,0.044588713704787036,0.0061
 2026-12-23,kelly,pregame,3018,James Harden,CLE,WAS,pts,hardrock,34.5,over,2250.0,0.0426,0.0398,0.1367,0.09409999999999999,0.09689999999999999,,6,0.0322,1.0,1.3107,pending,,,0.044503782821539835,0.0019
 2026-12-23,kelly,pregame,4767,RJ Barrett,TOR,MEM,pts,draftkings,34.5,over,1600.0,0.0588,0.055,0.1817,0.12290000000000001,0.1267,,6,0.0393,1.0,1.3107,pending,,,,
 2026-12-23,kelly,morning,6548,Cooper Flagg,DAL,SAC,pts,draftkings,44.5,over,1460.0,0.0641,0.06,0.1952,0.1311,0.13520000000000001,,6,0.0393,1.0,1.3107,pending,,,,
-2026-12-23,kelly,pregame,5809,Victor Wembanyama,SAS,BKN,pts,fanduel,44.5,over,1297.0,0.0716,0.0669,0.2171,0.1455,0.1502,,6,0.0393,1.0,1.3107,pending,,,,
+2026-12-23,kelly,pregame,5809,Victor Wembanyama,SAS,BKN,pts,fanduel,44.5,over,1297.0,0.0716,0.0669,0.2171,0.1455,0.1502,,6,0.0393,1.0,1.3107,pending,,,0.07189072609633354,0.0003
