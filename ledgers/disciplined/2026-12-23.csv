@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
 2026-12-23,disciplined,pregame,5379,Jalen Suggs,ORL,CHA,pr,draftkings,23.5,under,-111.0,0.5261,0.4929,0.9513,0.4252,0.45840000000000003,,7,1.0,1.0,100.0,pending,,,0.5050612472919869,-0.021
 2026-12-23,disciplined,pregame,4387,Shai Gilgeous-Alexander,OKC,NOP,pra,draftkings,43.5,under,-107.0,0.5169,0.4856,0.9118,0.39490000000000003,0.4262000000000001,,5,1.0,1.0,100.0,pending,,,0.5203045685279188,0.0034
-2026-12-23,disciplined,morning,3861,Brandon Ingram,LAC,GSW,pra,draftkings,28.5,under,-114.0,0.5327,0.499,0.9238,0.3911,0.42479999999999996,,6,1.0,1.0,100.0,pending,,,,
+2026-12-23,disciplined,pregame,3861,Brandon Ingram,LAC,GSW,pr,draftkings,24.5,under,-109.0,0.5215,0.4897,0.9143,0.39280000000000004,0.4246,,7,1.0,1.0,100.0,pending,,,,
 2026-12-23,disciplined,morning,3894,Jaylen Brown,PHI,HOU,pra,draftkings,32.5,under,-109.0,0.5215,0.4888,0.9083,0.38680000000000003,0.4195,,6,1.0,1.0,100.0,pending,,,0.4847854078405106,-0.0367
 2026-12-23,disciplined,morning,5932,Ausar Thompson,DET,ATL,pra,draftkings,26.5,under,-114.0,0.5327,0.501,0.9193,0.38660000000000005,0.4183,,5,1.0,1.0,100.0,pending,,,,
