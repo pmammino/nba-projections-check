@@ -1,0 +1,6 @@
+date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-12-25,disciplined,morning,5391,Quentin Grimes,LAL,PHI,pa,draftkings,22.5,under,-115.0,0.5349,0.5,0.9218,0.3868999999999999,0.42179999999999995,,6,1.0,1.0,100.0,pending,,,,
+2026-12-25,disciplined,pregame,5809,Victor Wembanyama,SAS,NYK,pr,draftkings,41.5,under,-108.0,0.5192,0.4867,0.8933,0.3741,0.40659999999999996,,4,1.0,1.0,100.0,pending,,,,
+2026-12-25,disciplined,morning,3894,Jaylen Brown,PHI,LAL,pra,draftkings,31.5,under,-108.0,0.5192,0.4877,0.8908,0.37160000000000004,0.4031,0.5021,7,1.0,1.0,100.0,pending,,,,
+2026-12-25,disciplined,morning,4147,Isaiah Hartenstein,OKC,MIN,pra,draftkings,25.5,under,-112.0,0.5283,0.4939,0.8903,0.362,0.3964,,7,1.0,1.0,100.0,pending,,,,
+2026-12-25,disciplined,morning,5151,LaMelo Ball,MIN,OKC,pr,draftkings,27.5,under,-113.0,0.5305,0.5,0.8853,0.3548,0.3853,,6,1.0,1.0,100.0,pending,,,,
