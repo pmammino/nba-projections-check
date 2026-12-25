@@ -91,6 +91,7 @@ player_id,name,team
 6250,Stephon Castle,SAS
 6251,Bronny James,LAL
 6256,Nikola Topic,OKC
+6259,Cody Williams,MIN
 6266,Jared McCain,OKC
 6273,Tyler Kolek,NYK
 6280,Baylor Scheierman,BOS
@@ -103,7 +104,9 @@ player_id,name,team
 6553,Hugo Gonzalez,BOS
 6556,Carter Bryant,SAS
 6562,Yaxel Lendeborg,GSW
+6566,Johni Broome,MIN
 6578,Adou Thiero,LAL
+6597,Rocco Zikarsky,MIN
 6614,Ryan Nembhard,DEN
 6625,Will Richard,GSW
 6633,Brooks Barnhizer,OKC
@@ -111,4 +114,5 @@ player_id,name,team
 6982,Bennett Stirtz,OKC
 6983,Cameron Carr,LAL
 6984,Chris Cenac,BOS
+6987,Isaiah Evans,MIN
 6994,Ryan Conwell,MIA
