@@ -1,13 +1,13 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
 2026-12-25,kelly,morning,5809,Victor Wembanyama,SAS,NYK,pts,betmgm,44.5,over,1300.0,0.0714,0.0668,0.2276,0.1562,0.1608,,6,0.0393,1.0,1.3107,pending,,,0.07788161993769471,0.0065
 2026-12-25,kelly,morning,5287,Jonathan Kuminga,MIN,OKC,pts,draftkings,29.5,over,1880.0,0.0505,0.0472,0.1602,0.1097,0.11300000000000002,,6,0.0379,1.0,1.3107,pending,,,,
+2026-12-25,kelly,pregame,5221,Jaden McDaniels,MIN,OKC,reb,fanduel,11.5,over,1697.0,0.0556,0.0521,0.1727,0.1171,0.12059999999999998,,4,0.0393,1.0,1.3107,pending,,,,
 2026-12-25,kelly,morning,3571,Andrew Wiggins,MIA,BOS,pts,fanduel,14.5,over,1196.0,0.0772,0.0722,0.1997,0.12249999999999998,0.1275,,4,0.0393,1.0,1.3107,pending,,,0.08574517997163507,0.0085
+2026-12-25,kelly,pregame,5151,LaMelo Ball,MIN,OKC,pts,thescore,34.5,over,900.0,0.1,0.0935,0.2446,0.1446,0.1511,,6,0.0393,1.0,1.3107,pending,,,,
 2026-12-25,kelly,morning,3882,Jamal Murray,DEN,GSW,pts,thescore,34.5,over,900.0,0.1,0.0935,0.2261,0.1261,0.1326,,6,0.0393,1.0,1.3107,pending,,,,
 2026-12-25,kelly,morning,3456,Giannis Antetokounmpo,MIA,BOS,pts,betmgm,39.5,over,1100.0,0.0833,0.0779,0.1877,0.1044,0.10980000000000001,,6,0.0373,1.0,1.3107,pending,,,0.09345794392523363,0.0102
 2026-12-25,kelly,pregame,6994,Ryan Conwell,MIA,BOS,pts,thescore,14.5,over,900.0,0.1,0.0935,0.2211,0.12109999999999999,0.1276,,4,0.0393,1.0,1.3107,pending,,,0.1134741391555417,0.0135
 2026-12-25,kelly,morning,3741,Karl-Anthony Towns,NYK,SAS,pts,thescore,29.5,over,900.0,0.1,0.0935,0.2151,0.11510000000000001,0.12160000000000001,,6,0.0393,1.0,1.3107,pending,,,0.10680907877169554,0.0068
 2026-12-25,kelly,morning,5113,Devin Vassell,SAS,NYK,reb,draftkings,7.5,over,1500.0,0.0625,0.0585,0.1342,0.07170000000000001,0.07570000000000002,,5,0.0251,1.0,1.3107,pending,,,0.06927917756343759,0.0068
 2026-12-25,kelly,morning,3894,Jaylen Brown,PHI,LAL,ast,draftkings,6.5,over,1080.0,0.0847,0.0793,0.1817,0.097,0.1024,,5,0.0347,1.0,1.3107,pending,,,0.08919931715855317,0.0045
-2026-12-25,kelly,morning,6932,Aday Mara,OKC,MIN,reb,draftkings,13.5,over,910.0,0.099,0.0927,0.2116,0.1126,0.1189,,6,0.0393,1.0,1.3107,pending,,,,
-2026-12-25,kelly,morning,5337,Ayo Dosunmu,MIN,OKC,pts,fanduel,29.5,over,1059.0,0.0863,0.0807,0.1827,0.0964,0.10200000000000001,,6,0.0346,1.0,1.3107,pending,,,,
 2026-12-25,kelly,morning,5889,Brandin Podziemski,GSW,DEN,pts,caesars,27.5,over,1100.0,0.0833,0.0779,0.1757,0.0924,0.0978,,1,0.033,1.0,1.3107,pending,,,,
