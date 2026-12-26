@@ -1,0 +1,13 @@
+date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-12-26,kelly,morning,4765,Nickeil Alexander-Walker,ATL,CHA,pts,hardrock,39.5,over,2500.0,0.0385,0.036,0.1492,0.11069999999999999,0.1132,,5,0.0258,1.0,0.8946,pending,,,,
+2026-12-26,kelly,morning,4767,RJ Barrett,TOR,ORL,pts,hardrock,34.5,over,2000.0,0.0476,0.0445,0.1757,0.1281,0.13119999999999998,,6,0.0268,1.0,0.8946,pending,,,,
+2026-12-26,kelly,morning,5896,Brandon Miller,CHA,ATL,pts,hardrock,39.5,over,2500.0,0.0385,0.036,0.1417,0.10319999999999999,0.10569999999999999,,6,0.024,1.0,0.8946,pending,,,,
+2026-12-26,kelly,morning,4375,Michael Porter Jr.,NOP,BKN,pts,hardrock,34.5,over,2000.0,0.0476,0.0445,0.1562,0.1086,0.11170000000000001,,6,0.0255,1.0,0.8946,pending,,,,
+2026-12-26,kelly,morning,3861,Brandon Ingram,LAC,MEM,pts,draftkings,34.5,over,1900.0,0.05,0.0468,0.1517,0.1017,0.1049,,6,0.0239,1.0,0.8946,pending,,,,
+2026-12-26,kelly,morning,5899,Keyonte George,UTA,IND,pts,draftkings,34.5,over,1600.0,0.0588,0.055,0.1777,0.1189,0.1227,,6,0.0268,1.0,0.8946,pending,,,,
+2026-12-26,kelly,morning,3922,Pascal Siakam,IND,UTA,ast,draftkings,7.5,over,1980.0,0.0481,0.045,0.1417,0.09359999999999999,0.0967,,4,0.022,1.0,0.8946,pending,,,,
+2026-12-26,kelly,morning,5182,Saddiq Bey,NOP,BKN,pts,draftkings,24.5,over,2100.0,0.0455,0.0425,0.1317,0.08620000000000001,0.0892,,5,0.0202,1.0,0.8946,pending,,,,
+2026-12-26,kelly,morning,6923,Cameron Boozer,MEM,LAC,ast,draftkings,5.5,over,558.0,0.152,0.1421,0.426,0.274,0.2839,,6,0.0268,1.0,0.8946,pending,,,,
+2026-12-26,kelly,morning,5366,Josh Giddey,CHI,DET,reb,hardrock,13.5,over,2000.0,0.0476,0.0445,0.1212,0.0736,0.0767,,5,0.0173,1.0,0.8946,pending,,,,
+2026-12-26,kelly,morning,6336,Daniss Jenkins,DET,CHI,reb,draftkings,7.5,over,1780.0,0.0532,0.0497,0.1297,0.07650000000000001,0.08000000000000002,,4,0.0181,1.0,0.8946,pending,,,,
+2026-12-26,kelly,morning,6263,Zach Edey,MEM,LAC,reb,betmgm,12.5,over,1050.0,0.087,0.0813,0.2101,0.12310000000000001,0.12880000000000003,,4,0.0268,1.0,0.8946,pending,,,,

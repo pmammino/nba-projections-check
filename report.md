@@ -1,17 +1,17 @@
 # NBA paper trading report
 
-_Updated 2026-12-26 06:10Z_
+_Updated 2026-12-26 15:06Z_
 
 ## Personas
 
 | persona | bets | settled | staked | pnl | roi |
 |---|---|---|---|---|---|
-| firehose | 18329 | 11735 | 18329.0 | -509.34 | -2.8% |
-| disciplined | 138 | 106 | 138.0 | -7.62 | -5.5% |
-| shopper | 138 | 106 | 138.0 | +9.10 | +6.6% |
-| kelly | 301 | 220 | 172.5 | -99.11 | -57.5% |
-| budget | 138 | 106 | 290.0 | +19.76 | +6.8% |
-| purist | 201 | 152 | 635.7 | +17.84 | +2.8% |
+| firehose | 19031 | 11735 | 19031.0 | -509.34 | -2.7% |
+| disciplined | 143 | 106 | 143.0 | -7.62 | -5.3% |
+| shopper | 143 | 106 | 143.0 | +9.10 | +6.4% |
+| kelly | 313 | 220 | 172.8 | -99.11 | -57.4% |
+| budget | 143 | 106 | 300.0 | +19.76 | +6.6% |
+| purist | 209 | 152 | 663.9 | +17.84 | +2.7% |
 | sharp | 136 | 103 | 136.0 | +16.01 | +11.8% |
 
 Personas show what a strategy would have *felt* like. Only the filter table below, with
@@ -21,10 +21,10 @@ far more bets, can say whether the simulator is real.
 
 | preset | bets | settled | roi | ±2σ | verdict | CLV beat rate |
 |---|---|---|---|---|---|---|
-| Realistic | 16640 | 10586 | -1.9% | 1.9% | indistinguishable from zero | 21% (n=12433) |
+| Realistic | 17261 | 10586 | -1.9% | 1.9% | indistinguishable from zero | 21% (n=12433) |
 | Sharp books | 355 | 224 | -2.3% | 13.2% | indistinguishable from zero | 30% (n=293) |
-| Ladders | 68672 | 43926 | -20.7% | 2.0% | negative | 44% (n=38408) |
-| Everything | 339446 | 217591 | -20.9% | 0.8% | negative | 22% (n=242169) |
+| Ladders | 70799 | 43926 | -20.7% | 2.0% | negative | 44% (n=38408) |
+| Everything | 346004 | 217591 | -20.9% | 0.8% | negative | 22% (n=242169) |
 
 ## Is the feed's floor/ceiling calibrated?
 
