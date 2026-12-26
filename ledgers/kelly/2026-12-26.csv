@@ -2,7 +2,7 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-26,kelly,morning,4767,RJ Barrett,TOR,ORL,pts,hardrock,34.5,over,2000.0,0.0476,0.0445,0.1757,0.1281,0.13119999999999998,,6,0.0268,1.0,0.8946,pending,,,,
 2026-12-26,kelly,pregame,5899,Keyonte George,UTA,IND,pts,draftkings,34.5,over,1760.0,0.0538,0.0503,0.1772,0.1234,0.1269,,6,0.0268,1.0,0.8946,pending,,,,
 2026-12-26,kelly,morning,4375,Michael Porter Jr.,NOP,BKN,pts,hardrock,34.5,over,2000.0,0.0476,0.0445,0.1562,0.1086,0.11170000000000001,,6,0.0255,1.0,0.8946,pending,,,,
-2026-12-26,kelly,pregame,5387,Corey Kispert,ATL,CHA,pts,draftkings,24.5,over,1320.0,0.0704,0.0659,0.2231,0.1527,0.1572,,6,0.0268,1.0,0.8946,pending,,,,
+2026-12-26,kelly,pregame,5387,Corey Kispert,ATL,CHA,pts,draftkings,24.5,over,1320.0,0.0704,0.0659,0.2231,0.1527,0.1572,,6,0.0268,1.0,0.8946,pending,,,0.08077609673745345,0.0104
 2026-12-26,kelly,morning,3861,Brandon Ingram,LAC,MEM,pts,draftkings,34.5,over,1900.0,0.05,0.0468,0.1517,0.1017,0.1049,,6,0.0239,1.0,0.8946,pending,,,,
 2026-12-26,kelly,morning,3922,Pascal Siakam,IND,UTA,ast,draftkings,7.5,over,1980.0,0.0481,0.045,0.1417,0.09359999999999999,0.0967,,4,0.022,1.0,0.8946,pending,,,,
 2026-12-26,kelly,morning,5182,Saddiq Bey,NOP,BKN,pts,draftkings,24.5,over,2100.0,0.0455,0.0425,0.1317,0.08620000000000001,0.0892,,5,0.0202,1.0,0.8946,pending,,,,
