@@ -1,5 +1,5 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-25,sharp,morning,3612,Nikola Jokic,DEN,GSW,pra,draftkings,44.5,under,-107.0,0.5169,0.4838,0.7654,0.24849999999999994,0.28159999999999996,0.5169,8,1.0,1.0,100.0,pending,,,,
+2026-12-25,sharp,morning,3612,Nikola Jokic,DEN,GSW,pra,draftkings,44.5,under,-107.0,0.5169,0.4838,0.7654,0.24849999999999994,0.28159999999999996,0.5169,8,1.0,1.0,100.0,pending,,,0.5,-0.0169
 2026-12-25,sharp,morning,6250,Stephon Castle,SAS,NYK,pra,thescore,28.5,under,-105.0,0.5122,0.4797,0.7499,0.23770000000000002,0.2702,0.5199,8,1.0,1.0,100.0,pending,,,0.5010248044690477,-0.0112
 2026-12-25,sharp,pregame,5158,Tyrese Maxey,PHI,LAL,reb,betrivers,3.5,under,-112.0,0.5283,0.4911,0.6939,0.16559999999999997,0.20279999999999998,0.5498,8,1.0,1.0,100.0,pending,,,0.5371848068943504,0.0089
 2026-12-25,sharp,morning,3211,Tobias Harris,SAS,NYK,reb,betmgm,4.5,under,-105.0,0.5122,0.4797,0.6719,0.15970000000000006,0.19220000000000004,0.5178,8,1.0,1.0,100.0,pending,,,0.5203045685279188,0.0081
