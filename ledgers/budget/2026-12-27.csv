@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-27,budget,morning,6256,Nikola Topic,OKC,HOU,ra,fanduel,8.5,under,100.0,0.5,0.4677,0.9508,0.4508,0.4831,,5,2.0541,1.0,100.0,pending,,,0.5197022629961294,0.0197
-2026-12-27,budget,morning,6932,Aday Mara,OKC,HOU,pr,thescore,25.5,under,-105.0,0.5122,0.4797,0.9608,0.4486,0.48109999999999997,,4,2.0441,1.0,100.0,pending,,,0.5304481350505269,0.0182
-2026-12-27,budget,morning,6549,Dylan Harper,SAS,ATL,pa,fanduel,30.5,under,-104.0,0.5098,0.4759,0.9473,0.4375,0.47140000000000004,,6,1.9935,1.0,100.0,pending,,,,
-2026-12-27,budget,pregame,5379,Jalen Suggs,ORL,MIL,ra,fanduel,11.5,under,106.0,0.4854,0.4572,0.9143,0.4289,0.4571,,7,1.9543,1.0,100.0,pending,,,0.4693877551020408,-0.016
-2026-12-27,budget,pregame,5124,Paul Reed,DET,POR,pr,fanduel,20.5,under,-102.0,0.505,0.4761,0.9338,0.42879999999999996,0.45769999999999994,,2,1.9539,1.0,100.0,pending,,,,
+2026-12-27,budget,pregame,3721,Kelly Oubre Jr.,IND,DEN,pr,thescore,19.5,under,140.0,0.4167,0.3887,0.8678,0.4511,0.4791,,5,2.0348,1.0,100.0,pending,,,,
+2026-12-27,budget,morning,6256,Nikola Topic,OKC,HOU,ra,fanduel,8.5,under,100.0,0.5,0.4677,0.9508,0.4508,0.4831,,5,2.0335,1.0,100.0,pending,,,0.5197022629961294,0.0197
+2026-12-27,budget,morning,6932,Aday Mara,OKC,HOU,pr,thescore,25.5,under,-105.0,0.5122,0.4797,0.9608,0.4486,0.48109999999999997,,4,2.0235,1.0,100.0,pending,,,0.5304481350505269,0.0182
+2026-12-27,budget,morning,6549,Dylan Harper,SAS,ATL,pa,fanduel,30.5,under,-104.0,0.5098,0.4759,0.9473,0.4375,0.47140000000000004,,6,1.9735,1.0,100.0,pending,,,,
+2026-12-27,budget,pregame,5379,Jalen Suggs,ORL,MIL,ra,fanduel,11.5,under,106.0,0.4854,0.4572,0.9143,0.4289,0.4571,,7,1.9347,1.0,100.0,pending,,,0.4693877551020408,-0.016
