@@ -5,5 +5,5 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-27,purist,pregame,3721,Kelly Oubre Jr.,IND,DEN,pr,thescore,19.5,under,140.0,0.4167,0.3887,0.8678,0.4511,0.4791,,5,3.5352,1.0,117.8402,pending,,,,
 2026-12-27,purist,morning,6549,Dylan Harper,SAS,ATL,pa,fanduel,30.5,under,-104.0,0.5098,0.4759,0.9473,0.4375,0.47140000000000004,,6,3.5352,1.0,117.8402,pending,,,,
 2026-12-27,purist,pregame,3444,Dennis Schroder,CHA,MIA,ra,betmgm,8.5,under,100.0,0.5,0.4653,0.9258,0.42579999999999996,0.46049999999999996,,7,3.5352,1.0,117.8402,pending,,,0.5005089581820815,0.0005
-2026-12-27,purist,pregame,5124,Paul Reed,DET,POR,pra,draftkings,23.5,under,-110.0,0.5238,0.4899,0.9503,0.4265,0.46040000000000003,,6,3.5352,1.0,117.8402,pending,,,,
+2026-12-27,purist,pregame,5124,Paul Reed,DET,POR,pra,draftkings,23.5,under,-110.0,0.5238,0.4899,0.9503,0.4265,0.46040000000000003,,6,3.5352,1.0,117.8402,pending,,,0.4368941334640889,-0.0869
 2026-12-27,purist,pregame,5379,Jalen Suggs,ORL,MIL,ra,betmgm,11.5,under,105.0,0.4878,0.4554,0.9143,0.4265,0.4589,,7,3.5352,1.0,117.8402,pending,,,0.4693877551020408,-0.0184
