@@ -74,6 +74,7 @@ player_id,name,team
 4407,Wendell Carter,ORL
 4412,Collin Sexton,LAL
 4414,Landry Shamet,NYK
+4433,Gary Trent,POR
 4436,Josh Okogie,UTA
 4449,Kevin Huerter,DET
 4454,Grayson Allen,CHA
@@ -138,6 +139,7 @@ player_id,name,team
 5391,Quentin Grimes,LAL
 5400,Ziaire Williams,LAL
 5401,Trey Murphy,BKN
+5403,Isaiah Jackson,LAC
 5404,Alperen Sengun,HOU
 5418,Day'Ron Sharpe,BKN
 5424,Jose Alvarado,NYK
@@ -146,6 +148,7 @@ player_id,name,team
 5640,Nikola Jovic,MIA
 5643,Jabari Smith,HOU
 5644,Walker Kessler,LAL
+5652,Blake Wesley,IND
 5659,Keon Ellis,BKN
 5668,Ryan Rollins,MIL
 5670,Dominick Barlow,PHI
@@ -155,6 +158,7 @@ player_id,name,team
 5694,Jake LaRavia,LAL
 5703,Jalen Duren,DET
 5704,Tari Eason,HOU
+5708,Moussa Diabate,CHA
 5710,Christian Braun,DEN
 5722,Peyton Watson,CLE
 5728,Julian Champagnie,SAS
@@ -196,11 +200,13 @@ player_id,name,team
 6254,Donovan Clingan,POR
 6256,Nikola Topic,OKC
 6257,Reed Sheppard,HOU
+6259,Cody Williams,MIN
 6262,Tidjane Salaun,CHA
 6263,Zach Edey,MEM
 6266,Jared McCain,OKC
 6267,Tristan da Silva,ORL
 6269,Kyshawn George,WAS
+6270,Bub Carrington,WAS
 6272,Johnny Furphy,IND
 6273,Tyler Kolek,NYK
 6275,Kel'el Ware,MIL
@@ -265,6 +271,7 @@ player_id,name,team
 6983,Cameron Carr,LAL
 6989,Meleek Thomas,CLE
 6990,Ebuka Okorie,DET
+6992,Joshua Jefferson,BKN
 6993,Tarris Reed,SAS
 6994,Ryan Conwell,MIA
 6995,Baba Miller,LAC
