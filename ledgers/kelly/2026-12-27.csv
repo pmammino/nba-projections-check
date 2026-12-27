@@ -2,9 +2,9 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-27,kelly,morning,3014,Stephen Curry,GSW,MIN,pts,hardrock,44.5,over,2250.0,0.0426,0.0398,0.2006,0.158,0.1608,,5,0.0268,1.0,0.8946,pending,,,,
 2026-12-27,kelly,morning,4765,Nickeil Alexander-Walker,ATL,SAS,pts,hardrock,39.5,over,2500.0,0.0385,0.036,0.1512,0.1127,0.1152,,5,0.0262,1.0,0.8946,pending,,,,
 2026-12-27,kelly,pregame,5152,Deni Avdija,POR,DET,reb,hardrock,14.5,over,3000.0,0.0323,0.0302,0.1192,0.0869,0.089,,3,0.0201,1.0,0.8946,pending,,,,
-2026-12-27,kelly,morning,4119,Lauri Markkanen,UTA,SAC,pts,hardrock,34.5,over,2000.0,0.0476,0.0445,0.1687,0.12109999999999999,0.12419999999999999,,6,0.0268,1.0,0.8946,pending,,,,
+2026-12-27,kelly,morning,4119,Lauri Markkanen,UTA,SAC,pts,hardrock,34.5,over,2000.0,0.0476,0.0445,0.1687,0.12109999999999999,0.12419999999999999,,6,0.0268,1.0,0.8946,pending,,,0.06232607500243327,0.0147
 2026-12-27,kelly,pregame,6256,Nikola Topic,OKC,HOU,pts,fanduel,19.5,over,1058.0,0.0864,0.0808,0.2971,0.21069999999999997,0.2163,,5,0.0268,1.0,0.8946,pending,,,0.08738151371457252,0.001
-2026-12-27,kelly,pregame,6967,Brayden Burries,MIL,ORL,pts,draftkings,24.5,over,1440.0,0.0649,0.0607,0.2201,0.1552,0.1594,,5,0.0268,1.0,0.8946,pending,,,,
+2026-12-27,kelly,pregame,6967,Brayden Burries,MIL,ORL,pts,draftkings,24.5,over,1440.0,0.0649,0.0607,0.2201,0.1552,0.1594,,5,0.0268,1.0,0.8946,pending,,,0.07189072609633354,0.007
 2026-12-27,kelly,pregame,6927,Kingston Flemings,ATL,SAS,pts,draftkings,24.5,over,2000.0,0.0476,0.0445,0.1467,0.0991,0.1022,,6,0.0233,1.0,0.8946,pending,,,,
 2026-12-27,kelly,morning,6305,Jaylen Wells,MEM,LAL,pts,hardrock,19.5,over,2000.0,0.0476,0.0445,0.1392,0.09159999999999999,0.09469999999999999,,6,0.0215,1.0,0.8946,pending,,,,
 2026-12-27,kelly,morning,2811,Kevin Durant,HOU,OKC,pts,draftkings,34.5,over,1440.0,0.0649,0.0607,0.1892,0.12430000000000001,0.1285,,6,0.0268,1.0,0.8946,pending,,,0.05841121495327104,-0.0065
