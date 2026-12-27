@@ -45,11 +45,13 @@ player_id,name,team
 3882,Jamal Murray,DEN
 3888,Ivica Zubac,IND
 3894,Jaylen Brown,PHI
+3911,Dorian Finney-Smith,ATL
 3914,Caris LeVert,MIL
 3917,Georges Niang,GSW
 3919,Gary Payton,GSW
 3922,Pascal Siakam,IND
 3935,Fred VanVleet,HOU
+3977,Royce O'Neale,CHA
 4083,Derrick Jones,DEN
 4117,Malik Monk,SAC
 4119,Lauri Markkanen,UTA
@@ -201,6 +203,7 @@ player_id,name,team
 6256,Nikola Topic,OKC
 6257,Reed Sheppard,HOU
 6259,Cody Williams,MIN
+6260,Isaiah Collier,UTA
 6262,Tidjane Salaun,CHA
 6263,Zach Edey,MEM
 6266,Jared McCain,OKC
@@ -221,6 +224,7 @@ player_id,name,team
 6315,Spencer Jones,DEN
 6329,Malevy Leons,GSW
 6336,Daniss Jenkins,DET
+6354,Tolu Smith,DET
 6378,RayJ Dennis,ATL
 6543,Tre Johnson,WAS
 6547,Nique Clifford,OKC
