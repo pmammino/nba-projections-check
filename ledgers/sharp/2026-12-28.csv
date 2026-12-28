@@ -1,0 +1,6 @@
+date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-12-28,sharp,morning,4833,Charles Bassey,GSW,PHX,pts,fanduel,11.5,over,100.0,0.5,0.4677,0.6474,0.14739999999999998,0.17969999999999997,0.5323,7,1.0,1.0,100.0,pending,,,,
+2026-12-28,sharp,morning,3440,Rudy Gobert,MIN,DEN,pts,draftkings,11.5,under,-115.0,0.5349,0.5042,0.6504,0.11549999999999994,0.1462,0.5379,8,1.0,1.0,100.0,pending,,,,
+2026-12-28,sharp,morning,6562,Yaxel Lendeborg,GSW,PHX,threes,betmgm,1.5,under,-105.0,0.5122,0.4797,0.6194,0.10719999999999996,0.13969999999999994,0.5171,8,1.0,1.0,100.0,pending,,,,
+2026-12-28,sharp,morning,5221,Jaden McDaniels,MIN,DEN,threes,betmgm,1.5,under,-105.0,0.5122,0.4797,0.6124,0.10020000000000007,0.13270000000000004,0.5241,8,1.0,1.0,100.0,pending,,,,
+2026-12-28,sharp,morning,4108,Jayson Tatum,BOS,CLE,ast,betrivers,6.5,under,108.0,0.4808,0.4462,0.568,0.08719999999999994,0.12179999999999996,0.4858,8,1.0,1.0,100.0,pending,,,,
