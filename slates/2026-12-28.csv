@@ -26,6 +26,7 @@ player_id,name,team
 4383,Miles Bridges,PHX
 4397,Marvin Bagley,DEN
 4426,Mitchell Robinson,BOS
+4439,Donte DiVincenzo,MIN
 4767,RJ Barrett,TOR
 4777,Zion Williamson,NOP
 4778,Rui Hachimura,DEN
@@ -63,7 +64,9 @@ player_id,name,team
 5915,Julian Strawther,DEN
 5934,Cam Whitmore,DEN
 5942,Jordan Walsh,BOS
+6048,Malachi Smith,TOR
 6062,Craig Porter,CLE
+6259,Cody Williams,MIN
 6261,Ja'Kobe Walter,TOR
 6268,Yves Missi,NOP
 6276,Ryan Dunn,PHX
@@ -90,8 +93,11 @@ player_id,name,team
 6612,Alijah Martin,TOR
 6614,Ryan Nembhard,DEN
 6625,Will Richard,GSW
+6644,LJ Cryer,GSW
+6968,Graham Ike,GSW
 6975,Allen Graves,TOR
 6984,Chris Cenac,BOS
+6987,Isaiah Evans,MIN
 6989,Meleek Thomas,CLE
 6999,Trevon Brazile,DEN
 7007,Bryce Hopkins,DEN
