@@ -1,13 +1,13 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
 2026-12-28,kelly,morning,4767,RJ Barrett,TOR,NOP,reb,draftkings,11.5,over,1900.0,0.05,0.0468,0.1722,0.12219999999999999,0.12539999999999998,,4,0.0268,1.0,0.8946,pending,,,0.05051780752715332,0.0005
 2026-12-28,kelly,morning,6562,Yaxel Lendeborg,GSW,PHX,pts,betmgm,34.5,over,1600.0,0.0588,0.055,0.1767,0.1179,0.1217,,6,0.0268,1.0,0.8946,pending,,,,
-2026-12-28,kelly,pregame,5355,Evan Mobley,CLE,BOS,reb,hardrock,14.5,over,1600.0,0.0588,0.055,0.1717,0.1129,0.1167,,4,0.0268,1.0,0.8946,pending,,,,
+2026-12-28,kelly,pregame,5355,Evan Mobley,CLE,BOS,reb,hardrock,14.5,over,1600.0,0.0588,0.055,0.1717,0.1129,0.1167,,4,0.0268,1.0,0.8946,pending,,,0.06148548942449582,0.0027
 2026-12-28,kelly,morning,3882,Jamal Murray,DEN,MIN,ast,draftkings,10.5,over,1940.0,0.049,0.0459,0.1422,0.09319999999999999,0.0963,,2,0.0219,1.0,0.8946,pending,,,,
 2026-12-28,kelly,pregame,4383,Miles Bridges,PHX,GSW,ast,draftkings,5.5,over,1220.0,0.0758,0.0709,0.2136,0.1378,0.1427,,5,0.0268,1.0,0.8946,pending,,,,
 2026-12-28,kelly,pregame,6546,Jeremiah Fears,NOP,TOR,pts,thescore,24.5,over,1100.0,0.0833,0.0779,0.2226,0.13929999999999998,0.1447,,6,0.0268,1.0,0.8946,pending,,,0.08653513326410521,0.0032
-2026-12-28,kelly,pregame,3018,James Harden,CLE,BOS,pts,draftkings,29.5,over,1200.0,0.0769,0.0719,0.1897,0.11280000000000001,0.1178,,6,0.0268,1.0,0.8946,pending,,,,
+2026-12-28,kelly,pregame,3018,James Harden,CLE,BOS,pts,draftkings,29.5,over,1200.0,0.0769,0.0719,0.1897,0.11280000000000001,0.1178,,6,0.0268,1.0,0.8946,pending,,,0.08496176720475784,0.0081
 2026-12-28,kelly,pregame,6268,Yves Missi,NOP,TOR,reb,betmgm,9.5,over,700.0,0.125,0.1169,0.3071,0.18209999999999998,0.19019999999999998,,7,0.0268,1.0,0.8946,pending,,,0.09852826786181305,-0.0265
 2026-12-28,kelly,morning,5710,Christian Braun,DEN,MIN,pts,fanduel,19.5,over,1199.0,0.077,0.072,0.1812,0.1042,0.1092,,6,0.0253,1.0,0.8946,pending,,,,
-2026-12-28,kelly,pregame,4166,Donovan Mitchell,CLE,BOS,ast,hardrock,9.5,over,1750.0,0.0541,0.0506,0.1272,0.0731,0.0766,,6,0.0173,1.0,0.8946,pending,,,,
+2026-12-28,kelly,pregame,4166,Donovan Mitchell,CLE,BOS,ast,hardrock,9.5,over,1750.0,0.0541,0.0506,0.1272,0.0731,0.0766,,6,0.0173,1.0,0.8946,pending,,,0.06490134994807892,0.0108
 2026-12-28,kelly,morning,5738,Gui Santos,GSW,PHX,pts,thescore,19.5,over,900.0,0.1,0.0935,0.2301,0.1301,0.1366,,6,0.0268,1.0,0.8946,pending,,,,
 2026-12-28,kelly,morning,5221,Jaden McDaniels,MIN,DEN,pts,fanduel,29.5,over,1059.0,0.0863,0.0807,0.1877,0.1014,0.10700000000000001,,6,0.0248,1.0,0.8946,pending,,,,
