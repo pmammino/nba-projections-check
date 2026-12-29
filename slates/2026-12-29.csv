@@ -33,6 +33,7 @@ player_id,name,team
 3888,Ivica Zubac,IND
 3894,Jaylen Brown,PHI
 3911,Dorian Finney-Smith,ATL
+3914,Caris LeVert,MIL
 3922,Pascal Siakam,IND
 3935,Fred VanVleet,HOU
 3952,Alex Caruso,OKC
@@ -98,6 +99,7 @@ player_id,name,team
 5391,Quentin Grimes,LAL
 5400,Ziaire Williams,LAL
 5401,Trey Murphy,BKN
+5403,Isaiah Jackson,LAC
 5404,Alperen Sengun,HOU
 5418,Day'Ron Sharpe,BKN
 5428,Santi Aldama,DAL
@@ -127,6 +129,7 @@ player_id,name,team
 5903,Taylor Hendricks,MEM
 5910,Anthony Black,ORL
 5918,Jalen Pickett,LAC
+5926,Jalen Wilson,ATL
 5927,Gradey Dick,LAC
 5931,Amen Thompson,HOU
 5938,Matas Buzelis,CHI
@@ -153,6 +156,8 @@ player_id,name,team
 6297,Cam Spencer,MEM
 6298,Grant Nelson,BKN
 6305,Jaylen Wells,MEM
+6351,Cormac Ryan,MIL
+6378,RayJ Dennis,ATL
 6545,Jase Richardson,ORL
 6547,Nique Clifford,OKC
 6548,Cooper Flagg,DAL
@@ -168,14 +173,17 @@ player_id,name,team
 6575,Walter Clayton,DAL
 6578,Adou Thiero,LAL
 6581,Javon Small,MEM
+6582,Sion James,CHA
 6586,Noa Essengue,CHI
 6592,Cedric Coward,MEM
+6593,Sergio de Larrea,DAL
 6607,Micah Peavy,OKC
 6615,Zuby Ejiofor,ATL
 6616,Yanic Konan Niederhauser,LAC
 6619,Kobe Sanders,LAC
 6633,Brooks Barnhizer,OKC
 6688,Moussa Cisse,DAL
+6823,Jayson Kent,POR
 6923,Cameron Boozer,MEM
 6926,Caleb Wilson,CHI
 6927,Kingston Flemings,ATL
