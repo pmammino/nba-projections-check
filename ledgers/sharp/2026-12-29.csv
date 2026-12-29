@@ -1,0 +1,6 @@
+date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-12-29,sharp,morning,5896,Brandon Miller,CHA,ORL,reb,betrivers,4.5,under,110.0,0.4762,0.4425,0.6439,0.16770000000000002,0.20140000000000002,0.4788,8,1.0,1.0,100.0,pending,,,,
+2026-12-29,sharp,morning,5668,Ryan Rollins,MIL,OKC,threes,betrivers,2.5,under,-143.0,0.5885,0.5492,0.7154,0.1269,0.16620000000000001,0.5915,7,1.0,1.0,100.0,pending,,,,
+2026-12-29,sharp,morning,5379,Jalen Suggs,ORL,CHA,reb,betmgm,4.5,under,120.0,0.4545,0.4248,0.547,0.09250000000000003,0.12220000000000003,0.4739,8,1.0,1.0,100.0,pending,,,,
+2026-12-29,sharp,morning,6967,Brayden Burries,MIL,OKC,reb,draftkings,5.5,over,127.0,0.4405,0.412,0.53,0.08950000000000002,0.11800000000000005,0.4452,7,1.0,1.0,100.0,pending,,,,
+2026-12-29,sharp,morning,5152,Deni Avdija,POR,BKN,reb,betrivers,7.5,under,-108.0,0.5192,0.4831,0.6079,0.0887,0.12480000000000002,0.5351,7,1.0,1.0,100.0,pending,,,,

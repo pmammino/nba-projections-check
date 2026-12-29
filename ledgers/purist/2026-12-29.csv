@@ -1,0 +1,9 @@
+date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-12-29,purist,morning,5379,Jalen Suggs,ORL,CHA,pa,fanduel,21.5,under,-102.0,0.505,0.4718,0.9253,0.4203,0.4535,,6,4.0654,1.0,135.5135,pending,,,,
+2026-12-29,purist,morning,3572,Joel Embiid,PHI,SAC,pr,draftkings,29.5,under,-109.0,0.5215,0.4888,0.9273,0.40580000000000005,0.4385,,7,4.0654,1.0,135.5135,pending,,,,
+2026-12-29,purist,morning,3861,Brandon Ingram,LAC,IND,pa,caesars,22.5,under,-110.0,0.5238,0.4889,0.9103,0.38649999999999995,0.4214,,7,4.0654,1.0,135.5135,pending,,,,
+2026-12-29,purist,morning,6549,Dylan Harper,SAS,MEM,pra,betmgm,30.5,under,-105.0,0.5122,0.4797,0.8888,0.37660000000000005,0.4091,,6,4.0654,1.0,135.5135,pending,,,,
+2026-12-29,purist,morning,5159,Desmond Bane,ORL,CHA,pra,caesars,26.5,under,-106.0,0.5146,0.4791,0.8768,0.3622000000000001,0.3977,,5,4.0654,1.0,135.5135,pending,,,,
+2026-12-29,purist,morning,5118,Onyeka Okongwu,ATL,CHI,pr,thescore,24.5,under,-110.0,0.5238,0.4899,0.8833,0.35949999999999993,0.39339999999999997,,7,4.0654,1.0,135.5135,pending,,,,
+2026-12-29,purist,morning,5809,Victor Wembanyama,SAS,MEM,pra,betrivers,45.5,under,-113.0,0.5305,0.4931,0.8853,0.3548,0.3922,,1,4.0654,1.0,135.5135,pending,,,,
+2026-12-29,purist,morning,4387,Shai Gilgeous-Alexander,OKC,MIL,pr,fanduel,35.5,under,-104.0,0.5098,0.4759,0.8678,0.358,0.3919,,2,4.0654,1.0,135.5135,pending,,,,
