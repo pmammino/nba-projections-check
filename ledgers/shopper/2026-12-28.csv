@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-28,shopper,morning,4767,RJ Barrett,TOR,NOP,pra,fanduel,32.5,under,-104.0,0.5098,0.4759,0.9253,0.4155,0.4494,0.4759,7,1.0,1.0,100.0,pending,,,,
-2026-12-28,shopper,pregame,3870,Jakob Poeltl,TOR,NOP,pr,betmgm,18.5,under,-105.0,0.5122,0.4797,0.8848,0.37260000000000004,0.4051,,7,1.0,1.0,100.0,pending,,,,
-2026-12-28,shopper,morning,5151,LaMelo Ball,MIN,DEN,pra,draftkings,34.5,under,-115.0,0.5349,0.5042,0.8883,0.35339999999999994,0.3841,0.5061,8,1.0,1.0,100.0,pending,,,,
-2026-12-28,shopper,morning,3882,Jamal Murray,DEN,MIN,pr,draftkings,30.5,under,-108.0,0.5192,0.4858,0.8723,0.35309999999999997,0.38649999999999995,,7,1.0,1.0,100.0,pending,,,,
-2026-12-28,shopper,morning,5588,Brandon Williams,GSW,PHX,pa,hardrock,14.5,under,100.0,0.5,0.4694,0.8388,0.3388,0.3694,,5,1.0,1.0,100.0,pending,,,,
+2026-12-28,shopper,morning,4767,RJ Barrett,TOR,NOP,pra,fanduel,32.5,under,-104.0,0.5098,0.4759,0.9218,0.4119999999999999,0.44589999999999996,0.4759,7,1.0,1.0,100.0,pending,,,,
+2026-12-28,shopper,pregame,3870,Jakob Poeltl,TOR,NOP,pr,betmgm,18.5,under,-105.0,0.5122,0.4797,0.8913,0.3791,0.41159999999999997,,7,1.0,1.0,100.0,pending,,,,
+2026-12-28,shopper,morning,5151,LaMelo Ball,MIN,DEN,pra,draftkings,34.5,under,-115.0,0.5349,0.5042,0.8843,0.34939999999999993,0.3801,0.5061,8,1.0,1.0,100.0,pending,,,,
+2026-12-28,shopper,morning,3882,Jamal Murray,DEN,MIN,pr,draftkings,30.5,under,-108.0,0.5192,0.4858,0.8663,0.34709999999999996,0.38049999999999995,,7,1.0,1.0,100.0,pending,,,,
+2026-12-28,shopper,morning,5588,Brandon Williams,GSW,PHX,pa,hardrock,14.5,under,100.0,0.5,0.4694,0.8253,0.32530000000000003,0.35590000000000005,,5,1.0,1.0,100.0,pending,,,,
