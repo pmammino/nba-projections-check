@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-28,disciplined,pregame,4767,RJ Barrett,TOR,NOP,pra,draftkings,32.5,under,-110.0,0.5238,0.4899,0.9203,0.39649999999999996,0.4304,0.4747,7,1.0,1.0,100.0,pending,,,0.4894082884309431,-0.0344
-2026-12-28,disciplined,pregame,3870,Jakob Poeltl,TOR,NOP,pa,draftkings,12.5,under,-104.0,0.5098,0.4776,0.8683,0.35849999999999993,0.39069999999999994,,6,1.0,1.0,100.0,pending,,,0.48198198198198194,-0.0278
-2026-12-28,disciplined,morning,3882,Jamal Murray,DEN,MIN,pr,draftkings,30.5,under,-108.0,0.5192,0.4858,0.8748,0.3556,0.389,,7,1.0,1.0,100.0,pending,,,,
-2026-12-28,disciplined,morning,5151,LaMelo Ball,MIN,DEN,pra,draftkings,34.5,under,-115.0,0.5349,0.5042,0.8758,0.3409,0.37160000000000004,0.5061,8,1.0,1.0,100.0,pending,,,,
-2026-12-28,disciplined,morning,5588,Brandon Williams,GSW,PHX,pra,draftkings,17.5,under,-112.0,0.5283,0.4939,0.8393,0.31100000000000005,0.34540000000000004,,5,1.0,1.0,100.0,pending,,,,
+2026-12-28,disciplined,pregame,3738,Trey Lyles,MIN,DEN,pr,draftkings,15.5,under,-117.0,0.5392,0.5051,0.9133,0.3741,0.4082,,7,1.0,1.0,100.0,pending,,,,
+2026-12-28,disciplined,morning,3882,Jamal Murray,DEN,MIN,pr,draftkings,30.5,under,-108.0,0.5192,0.4858,0.8868,0.36760000000000004,0.401,,7,1.0,1.0,100.0,pending,,,,
+2026-12-28,disciplined,pregame,5588,Brandon Williams,GSW,PHX,pa,draftkings,14.5,under,-105.0,0.5122,0.4788,0.8203,0.30810000000000004,0.3415,,5,1.0,1.0,100.0,pending,,,0.5203045685279188,0.0081
+2026-12-28,disciplined,pregame,4108,Jayson Tatum,BOS,CLE,stl,draftkings,0.5,under,182.0,0.3546,0.3325,0.6494,0.29479999999999995,0.31689999999999996,,6,1.0,1.0,100.0,pending,,,0.3414634146341464,-0.0131
+2026-12-28,disciplined,morning,5230,Jalen Green,NOP,TOR,pts,draftkings,14.5,under,-109.0,0.5215,0.4917,0.8143,0.29280000000000006,0.3226,0.4718,8,1.0,1.0,100.0,pending,,,0.5,-0.0215
