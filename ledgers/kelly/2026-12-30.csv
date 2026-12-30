@@ -9,5 +9,5 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2026-12-30,kelly,morning,3741,Karl-Anthony Towns,NYK,UTA,pts,draftkings,34.5,over,1360.0,0.0685,0.0641,0.1802,0.1117,0.1161,,6,0.0227,1.0,0.7582,pending,,,,
 2026-12-30,kelly,morning,4383,Miles Bridges,PHX,PHI,pts,draftkings,29.5,over,1440.0,0.0649,0.0607,0.1677,0.10279999999999999,0.10699999999999998,,6,0.0208,1.0,0.7582,pending,,,,
 2026-12-30,kelly,morning,5158,Tyrese Maxey,PHI,PHX,ast,hardrock,10.5,over,2500.0,0.0385,0.036,0.0977,0.059199999999999996,0.0617,,2,0.0117,1.0,0.7582,pending,,,,
-2026-12-30,kelly,morning,6546,Jeremiah Fears,NOP,DET,pts,betmgm,24.5,over,1100.0,0.0833,0.0779,0.2046,0.1213,0.1267,,6,0.0227,1.0,0.7582,pending,,,,
-2026-12-30,kelly,morning,6336,Daniss Jenkins,DET,NOP,pts,fanduel,24.5,over,1056.0,0.0865,0.0809,0.2116,0.12510000000000002,0.1307,,6,0.0227,1.0,0.7582,pending,,,,
+2026-12-30,kelly,morning,6546,Jeremiah Fears,NOP,DET,pts,betmgm,24.5,over,1100.0,0.0833,0.0779,0.2046,0.1213,0.1267,,6,0.0227,1.0,0.7582,pending,,,0.14953271028037382,0.0662
+2026-12-30,kelly,morning,6336,Daniss Jenkins,DET,NOP,pts,fanduel,24.5,over,1056.0,0.0865,0.0809,0.2116,0.12510000000000002,0.1307,,6,0.0227,1.0,0.7582,pending,,,0.09345794392523363,0.007
