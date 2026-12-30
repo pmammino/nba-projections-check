@@ -19,6 +19,7 @@ player_id,name,team
 3856,Dejounte Murray,PHX
 3870,Jakob Poeltl,TOR
 3884,Buddy Hield,CHI
+3894,Jaylen Brown,PHI
 3917,Georges Niang,GSW
 3919,Gary Payton,GSW
 3935,Fred VanVleet,HOU
@@ -62,6 +63,8 @@ player_id,name,team
 5230,Jalen Green,NOP
 5264,Isaac Okoro,CHI
 5291,Isaiah Joe,DET
+5309,Anthony Gill,WAS
+5331,Tre Mann,WAS
 5333,Neemias Queta,BOS
 5338,Sam Hauser,BOS
 5358,Trendon Watford,NOP
@@ -75,6 +78,8 @@ player_id,name,team
 5588,Brandon Williams,GSW
 5643,Jabari Smith,HOU
 5670,Dominick Barlow,PHI
+5675,Jabari Walker,PHI
+5698,Bennedict Mathurin,NOP
 5703,Jalen Duren,DET
 5704,Tari Eason,HOU
 5719,Bryce McGowens,NOP
@@ -101,6 +106,7 @@ player_id,name,team
 6269,Kyshawn George,WAS
 6270,Bub Carrington,WAS
 6273,Tyler Kolek,NYK
+6274,Justin Edwards,PHI
 6276,Ryan Dunn,PHX
 6280,Baylor Scheierman,BOS
 6281,Pacome Dadiet,NYK
@@ -117,6 +123,7 @@ player_id,name,team
 6550,VJ Edgecombe,PHI
 6551,Ace Bailey,UTA
 6553,Hugo Gonzalez,BOS
+6558,Labaron Philon,PHI
 6562,Yaxel Lendeborg,GSW
 6564,Rasheer Fleming,PHX
 6585,Collin Murray-Boyles,TOR
