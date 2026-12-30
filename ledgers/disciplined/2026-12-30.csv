@@ -1,0 +1,6 @@
+date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-12-30,disciplined,morning,5124,Paul Reed,DET,NOP,pra,draftkings,23.5,under,-115.0,0.5349,0.501,0.9378,0.4028999999999999,0.43679999999999997,,6,1.0,1.0,100.0,pending,,,,
+2026-12-30,disciplined,morning,4767,RJ Barrett,TOR,WAS,pa,draftkings,27.5,under,-108.0,0.5192,0.4858,0.9053,0.3861,0.4195,,4,1.0,1.0,100.0,pending,,,,
+2026-12-30,disciplined,morning,5158,Tyrese Maxey,PHI,PHX,pra,draftkings,34.5,under,-107.0,0.5169,0.4847,0.9018,0.3849,0.4171,,7,1.0,1.0,100.0,pending,,,,
+2026-12-30,disciplined,morning,3870,Jakob Poeltl,TOR,WAS,pr,draftkings,21.5,under,-121.0,0.5475,0.5122,0.9213,0.3738,0.4091,,1,1.0,1.0,100.0,pending,,,,
+2026-12-30,disciplined,morning,5932,Ausar Thompson,DET,NOP,ra,draftkings,13.5,under,-107.0,0.5169,0.4838,0.8858,0.3689,0.402,,6,1.0,1.0,100.0,pending,,,,
