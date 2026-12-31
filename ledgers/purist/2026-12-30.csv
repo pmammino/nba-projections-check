@@ -1,9 +1,9 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
 2026-12-30,purist,morning,3572,Joel Embiid,PHI,PHX,pr,betmgm,29.5,under,-110.0,0.5238,0.4899,0.9408,0.4169999999999999,0.45089999999999997,,4,3.8144,1.0,127.1466,pending,,,,
 2026-12-30,purist,morning,5124,Paul Reed,DET,NOP,pr,fanduel,20.5,under,-104.0,0.5098,0.4759,0.9263,0.4165,0.4504,,1,3.8144,1.0,127.1466,pending,,,,
-2026-12-30,purist,pregame,3870,Jakob Poeltl,TOR,WAS,pra,caesars,23.5,under,-111.0,0.5261,0.4891,0.9313,0.4052,0.44220000000000004,,5,3.8144,1.0,127.1466,pending,,,,
+2026-12-30,purist,pregame,5158,Tyrese Maxey,PHI,PHX,pra,betmgm,37.5,under,-115.0,0.5349,0.5,0.9443,0.4094,0.44430000000000003,,3,3.8144,1.0,127.1466,pending,,,,
+2026-12-30,purist,pregame,3870,Jakob Poeltl,TOR,WAS,pra,caesars,23.5,under,-111.0,0.5261,0.4891,0.9313,0.4052,0.44220000000000004,,5,3.8144,1.0,127.1466,pending,,,0.47969543147208116,-0.0464
 2026-12-30,purist,morning,5932,Ausar Thompson,DET,NOP,pra,betrivers,26.5,under,-104.0,0.5098,0.4742,0.9128,0.4029999999999999,0.43859999999999993,,1,3.8144,1.0,127.1466,pending,,,0.5366076289090265,0.0268
 2026-12-30,purist,pregame,4767,RJ Barrett,TOR,WAS,pra,hardrock,33.5,under,-105.0,0.5122,0.4797,0.9073,0.3951,0.4276,,5,3.8144,1.0,127.1466,pending,,,,
-2026-12-30,purist,morning,5158,Tyrese Maxey,PHI,PHX,pra,betmgm,34.5,under,-105.0,0.5122,0.4797,0.9018,0.38960000000000006,0.42210000000000003,,7,3.8144,1.0,127.1466,pending,,,,
-2026-12-30,purist,morning,4384,Jaren Jackson Jr.,UTA,NYK,pra,caesars,18.5,under,-107.0,0.5169,0.482,0.8553,0.3383999999999999,0.37329999999999997,,3,3.8144,1.0,127.1466,pending,,,,
-2026-12-30,purist,morning,5899,Keyonte George,UTA,NYK,ra,hardrock,11.5,under,110.0,0.4762,0.4494,0.8168,0.34059999999999996,0.36739999999999995,,4,3.8144,1.0,127.1466,pending,,,,
+2026-12-30,purist,pregame,4457,Svi Mykhailiuk,UTA,NYK,pra,thescore,12.5,under,-105.0,0.5122,0.4797,0.8603,0.34809999999999997,0.38059999999999994,,2,3.8144,1.0,127.1466,pending,,,,
+2026-12-30,purist,pregame,5899,Keyonte George,UTA,NYK,ra,betmgm,12.5,under,-111.0,0.5261,0.491,0.8698,0.3437,0.3788,,7,3.8144,1.0,127.1466,pending,,,,

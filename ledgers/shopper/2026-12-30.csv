@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
 2026-12-30,shopper,morning,3572,Joel Embiid,PHI,PHX,pr,betmgm,29.5,under,-110.0,0.5238,0.4899,0.9408,0.4169999999999999,0.45089999999999997,,4,1.0,1.0,100.0,pending,,,,
 2026-12-30,shopper,morning,5124,Paul Reed,DET,NOP,pr,fanduel,20.5,under,-104.0,0.5098,0.4759,0.9263,0.4165,0.4504,,1,1.0,1.0,100.0,pending,,,,
-2026-12-30,shopper,pregame,3870,Jakob Poeltl,TOR,WAS,pra,caesars,23.5,under,-111.0,0.5261,0.4891,0.9313,0.4052,0.44220000000000004,,5,1.0,1.0,100.0,pending,,,,
+2026-12-30,shopper,pregame,5158,Tyrese Maxey,PHI,PHX,pra,betmgm,37.5,under,-115.0,0.5349,0.5,0.9443,0.4094,0.44430000000000003,,3,1.0,1.0,100.0,pending,,,,
+2026-12-30,shopper,pregame,3870,Jakob Poeltl,TOR,WAS,pra,caesars,23.5,under,-111.0,0.5261,0.4891,0.9313,0.4052,0.44220000000000004,,5,1.0,1.0,100.0,pending,,,0.47969543147208116,-0.0464
 2026-12-30,shopper,morning,5932,Ausar Thompson,DET,NOP,pra,betrivers,26.5,under,-104.0,0.5098,0.4742,0.9128,0.4029999999999999,0.43859999999999993,,1,1.0,1.0,100.0,pending,,,0.5366076289090265,0.0268
-2026-12-30,shopper,pregame,4767,RJ Barrett,TOR,WAS,pra,hardrock,33.5,under,-105.0,0.5122,0.4797,0.9073,0.3951,0.4276,,5,1.0,1.0,100.0,pending,,,,
