@@ -1,13 +1,13 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-30,kelly,pregame,6551,Ace Bailey,UTA,NYK,reb,fanduel,11.5,over,2998.0,0.0323,0.0302,0.1367,0.10439999999999999,0.10649999999999998,,4,0.0205,1.0,0.7582,pending,,,,
+2026-12-30,kelly,pregame,6551,Ace Bailey,UTA,NYK,reb,fanduel,11.5,over,2998.0,0.0323,0.0302,0.1367,0.10439999999999999,0.10649999999999998,,4,0.0205,1.0,0.7582,pending,,,0.03594536304816679,0.0036
 2026-12-30,kelly,morning,5931,Amen Thompson,HOU,GSW,pts,hardrock,29.5,over,2250.0,0.0426,0.0398,0.1382,0.09559999999999999,0.09839999999999999,,6,0.0189,1.0,0.7582,pending,,,,
 2026-12-30,kelly,morning,5333,Neemias Queta,BOS,CHI,reb,hardrock,14.5,over,2000.0,0.0476,0.0445,0.1527,0.1051,0.1082,,4,0.0209,1.0,0.7582,pending,,,0.05497526113249037,0.0074
 2026-12-30,kelly,morning,5889,Brandin Podziemski,GSW,HOU,pts,hardrock,29.5,over,1500.0,0.0625,0.0585,0.1897,0.1272,0.1312,,6,0.0227,1.0,0.7582,pending,,,,
 2026-12-30,kelly,morning,2811,Kevin Durant,HOU,GSW,pts,draftkings,34.5,over,1460.0,0.0641,0.06,0.1837,0.1196,0.1237,,6,0.0227,1.0,0.7582,pending,,,,
-2026-12-30,kelly,morning,4136,Josh Hart,NYK,UTA,pts,fanduel,19.5,over,1797.0,0.0527,0.0493,0.1482,0.0955,0.0989,,6,0.0191,1.0,0.7582,pending,,,,
+2026-12-30,kelly,morning,4136,Josh Hart,NYK,UTA,pts,fanduel,19.5,over,1797.0,0.0527,0.0493,0.1482,0.0955,0.0989,,6,0.0191,1.0,0.7582,pending,,,0.06230529595015574,0.0096
 2026-12-30,kelly,pregame,6925,AJ Dybantsa,WAS,TOR,ast,fanduel,7.5,over,1999.0,0.0476,0.0446,0.1322,0.08460000000000001,0.08760000000000001,,4,0.0168,1.0,0.7582,pending,,,0.047200981780421036,-0.0004
-2026-12-30,kelly,morning,4386,Mikal Bridges,NYK,UTA,reb,fanduel,7.5,over,1496.0,0.0627,0.0586,0.1667,0.10399999999999998,0.10809999999999999,,5,0.021,1.0,0.7582,pending,,,,
-2026-12-30,kelly,morning,4383,Miles Bridges,PHX,PHI,pts,draftkings,29.5,over,1440.0,0.0649,0.0607,0.1677,0.10279999999999999,0.10699999999999998,,6,0.0208,1.0,0.7582,pending,,,,
-2026-12-30,kelly,pregame,6276,Ryan Dunn,PHX,PHI,reb,betmgm,9.5,over,1400.0,0.0667,0.0623,0.1697,0.103,0.1074,,6,0.0209,1.0,0.7582,pending,,,,
+2026-12-30,kelly,morning,4386,Mikal Bridges,NYK,UTA,reb,fanduel,7.5,over,1496.0,0.0627,0.0586,0.1667,0.10399999999999998,0.10809999999999999,,5,0.021,1.0,0.7582,pending,,,0.07189072609633354,0.0092
+2026-12-30,kelly,morning,4383,Miles Bridges,PHX,PHI,pts,draftkings,29.5,over,1440.0,0.0649,0.0607,0.1677,0.10279999999999999,0.10699999999999998,,6,0.0208,1.0,0.7582,pending,,,0.07189072609633354,0.007
+2026-12-30,kelly,pregame,6276,Ryan Dunn,PHX,PHI,reb,betmgm,9.5,over,1400.0,0.0667,0.0623,0.1697,0.103,0.1074,,6,0.0209,1.0,0.7582,pending,,,0.072112611053421,0.0054
 2026-12-30,kelly,morning,6546,Jeremiah Fears,NOP,DET,pts,betmgm,24.5,over,1100.0,0.0833,0.0779,0.2046,0.1213,0.1267,,6,0.0227,1.0,0.7582,pending,,,0.14953271028037382,0.0662
 2026-12-30,kelly,morning,6336,Daniss Jenkins,DET,NOP,pts,fanduel,24.5,over,1056.0,0.0865,0.0809,0.2116,0.12510000000000002,0.1307,,6,0.0227,1.0,0.7582,pending,,,0.09345794392523363,0.007
