@@ -1,0 +1,6 @@
+date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2026-12-31,shopper,morning,5379,Jalen Suggs,ORL,IND,pra,fanduel,25.5,under,-114.0,0.5327,0.5,0.9248,0.3921,0.42479999999999996,,6,1.0,1.0,100.0,pending,,,,
+2026-12-31,shopper,morning,3861,Brandon Ingram,LAC,CLE,pra,draftkings,27.5,under,-105.0,0.5122,0.4815,0.9028,0.39060000000000006,0.42130000000000006,,3,1.0,1.0,100.0,pending,,,,
+2026-12-31,shopper,morning,3738,Trey Lyles,MIN,DEN,pr,draftkings,14.5,under,-103.0,0.5074,0.4747,0.8903,0.3829,0.41559999999999997,,6,1.0,1.0,100.0,pending,,,,
+2026-12-31,shopper,morning,4147,Isaiah Hartenstein,OKC,MIA,pra,caesars,24.5,under,-105.0,0.5122,0.4779,0.8893,0.3771,0.4114,,7,1.0,1.0,100.0,pending,,,,
+2026-12-31,shopper,morning,5809,Victor Wembanyama,SAS,CHA,pr,betmgm,39.5,under,-105.0,0.5122,0.4797,0.8848,0.37260000000000004,0.4051,,7,1.0,1.0,100.0,pending,,,,
