@@ -1,12 +1,12 @@
 # NBA paper trading report
 
-_Updated 2027-01-01 21:46Z_
+_Updated 2027-01-01 22:41Z_
 
 ## Personas
 
 | persona | bets | settled | staked | pnl | roi |
 |---|---|---|---|---|---|
-| firehose | 23387 | 13687 | 23387.0 | -594.73 | -2.5% |
+| firehose | 23409 | 13687 | 23409.0 | -594.73 | -2.5% |
 | disciplined | 173 | 121 | 173.0 | -2.30 | -1.3% |
 | shopper | 173 | 121 | 173.0 | +13.17 | +7.6% |
 | kelly | 385 | 256 | 174.3 | -99.51 | -57.1% |
@@ -21,10 +21,10 @@ far more bets, can say whether the simulator is real.
 
 | preset | bets | settled | roi | ±2σ | verdict | CLV beat rate |
 |---|---|---|---|---|---|---|
-| Realistic | 21262 | 12379 | -2.0% | 1.8% | negative | 20% (n=16076) |
-| Sharp books | 433 | 260 | -1.5% | 12.2% | indistinguishable from zero | 30% (n=365) |
-| Ladders | 86548 | 51173 | -21.3% | 1.8% | negative | 43% (n=49255) |
-| Everything | 425218 | 254609 | -21.8% | 0.7% | negative | 22% (n=308919) |
+| Realistic | 21295 | 12379 | -2.0% | 1.8% | negative | 20% (n=16076) |
+| Sharp books | 437 | 260 | -1.5% | 12.2% | indistinguishable from zero | 30% (n=365) |
+| Ladders | 86707 | 51173 | -21.3% | 1.8% | negative | 43% (n=49255) |
+| Everything | 426993 | 254609 | -21.8% | 0.7% | negative | 22% (n=308919) |
 
 ## Is the feed's floor/ceiling calibrated?
 

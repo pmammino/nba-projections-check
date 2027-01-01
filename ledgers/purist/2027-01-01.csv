@@ -5,5 +5,5 @@ date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,
 2027-01-01,purist,morning,3572,Joel Embiid,PHI,MIL,pr,caesars,29.5,under,-106.0,0.5146,0.4791,0.9343,0.4197000000000001,0.4552,,6,4.0697,1.0,135.6551,pending,,,,
 2027-01-01,purist,morning,5204,Naji Marshall,DAL,HOU,ra,draftkings,7.5,under,102.0,0.495,0.4637,0.8973,0.4023,0.4336,,6,4.0697,1.0,135.6551,pending,,,,
 2027-01-01,purist,pregame,5809,Victor Wembanyama,SAS,WAS,pra,fanduel,45.5,under,-108.0,0.5192,0.4896,0.9103,0.3911,0.4207,0.5101,7,4.0697,1.0,135.6551,pending,,,0.4847854078405106,-0.0344
-2027-01-01,purist,morning,3870,Jakob Poeltl,TOR,LAC,pra,draftkings,22.5,under,-108.0,0.5192,0.4858,0.9013,0.3821,0.4155,,5,4.0697,1.0,135.6551,pending,,,,
-2027-01-01,purist,morning,5159,Desmond Bane,ORL,DET,pra,betmgm,24.5,under,-105.0,0.5122,0.4797,0.8888,0.37660000000000005,0.4091,,5,4.0697,1.0,135.6551,pending,,,,
+2027-01-01,purist,pregame,5159,Desmond Bane,ORL,DET,pra,draftkings,25.5,under,-111.0,0.5261,0.4929,0.9133,0.3872,0.4204,0.5122,7,4.0697,1.0,135.6551,pending,,,,
+2027-01-01,purist,pregame,3870,Jakob Poeltl,TOR,LAC,pra,betrivers,22.5,under,-108.0,0.5192,0.4831,0.9013,0.3821,0.4182,,5,4.0697,1.0,135.6551,pending,,,,
