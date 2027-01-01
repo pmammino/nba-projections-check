@@ -1,6 +1,6 @@
 date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
-2026-12-31,sharp,pregame,4780,Tyler Herro,MIL,ATL,pra,draftkings,30.5,under,-109.0,0.5215,0.4878,0.8753,0.3538,0.38749999999999996,0.5241,8,1.0,1.0,100.0,pending,,,0.5101214574898785,-0.0114
-2026-12-31,sharp,pregame,3612,Nikola Jokic,DEN,MIN,pra,draftkings,46.5,under,-113.0,0.5305,0.496,0.8588,0.32830000000000004,0.3628,0.5331,5,1.0,1.0,100.0,pending,,,0.5289911813195891,-0.0015
-2026-12-31,sharp,pregame,4749,Darius Garland,LAC,CLE,ast,betrivers,6.5,under,-106.0,0.5146,0.4774,0.6619,0.1473000000000001,0.18450000000000005,0.5399,8,1.0,1.0,100.0,pending,,,,
-2026-12-31,sharp,pregame,3577,Aaron Gordon,LAC,CLE,reb,caesars,5.5,under,100.0,0.5,0.4694,0.6244,0.12439999999999996,0.15499999999999997,0.504,8,1.0,1.0,100.0,pending,,,,
-2026-12-31,sharp,pregame,4153,Bam Adebayo,MIA,OKC,ast,betmgm,3.5,under,-115.0,0.5349,0.5,0.6529,0.118,0.15290000000000004,0.5399,8,1.0,1.0,100.0,pending,,,0.5306122448979593,-0.0043
+2026-12-31,sharp,pregame,4780,Tyler Herro,MIL,ATL,pra,draftkings,30.5,under,-109.0,0.5215,0.4878,0.8753,0.3538,0.38749999999999996,0.5241,8,1.0,1.0,100.0,won,22.0,0.9174,0.5101214574898785,-0.0114
+2026-12-31,sharp,pregame,3612,Nikola Jokic,DEN,MIN,pra,draftkings,46.5,under,-113.0,0.5305,0.496,0.8588,0.32830000000000004,0.3628,0.5331,5,1.0,1.0,100.0,won,32.0,0.885,0.5289911813195891,-0.0015
+2026-12-31,sharp,pregame,4749,Darius Garland,LAC,CLE,ast,betrivers,6.5,under,-106.0,0.5146,0.4774,0.6619,0.1473000000000001,0.18450000000000005,0.5399,8,1.0,1.0,100.0,won,4.0,0.9434,,
+2026-12-31,sharp,pregame,3577,Aaron Gordon,LAC,CLE,reb,caesars,5.5,under,100.0,0.5,0.4694,0.6244,0.12439999999999996,0.15499999999999997,0.504,8,1.0,1.0,100.0,lost,6.0,-1.0,,
+2026-12-31,sharp,pregame,4153,Bam Adebayo,MIA,OKC,ast,betmgm,3.5,under,-115.0,0.5349,0.5,0.6529,0.118,0.15290000000000004,0.5399,8,1.0,1.0,100.0,won,3.0,0.8696,0.5306122448979593,-0.0043
