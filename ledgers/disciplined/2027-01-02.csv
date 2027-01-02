@@ -1,0 +1,6 @@
+date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2027-01-02,disciplined,morning,6067,Myron Gardner,MIA,NOP,ast,draftkings,1.5,under,141.0,0.4149,0.3891,0.8703,0.45539999999999997,0.48119999999999996,,3,1.0,1.0,100.0,pending,,,,
+2027-01-02,disciplined,morning,4457,Svi Mykhailiuk,UTA,OKC,ra,draftkings,4.5,under,115.0,0.4651,0.4354,0.8828,0.4177,0.4474,,7,1.0,1.0,100.0,pending,,,,
+2027-01-02,disciplined,morning,4147,Isaiah Hartenstein,OKC,UTA,ra,draftkings,14.5,under,-104.0,0.5098,0.4785,0.8803,0.37049999999999994,0.4018,,7,1.0,1.0,100.0,pending,,,,
+2027-01-02,disciplined,morning,6999,Trevon Brazile,DEN,NYK,reb,draftkings,5.5,under,106.0,0.4854,0.4542,0.8443,0.35890000000000005,0.39010000000000006,,6,1.0,1.0,100.0,pending,,,,
+2027-01-02,disciplined,morning,5151,LaMelo Ball,MIN,IND,pra,draftkings,32.5,under,-117.0,0.5392,0.504,0.8973,0.3581,0.3933,0.5323,7,1.0,1.0,100.0,pending,,,,

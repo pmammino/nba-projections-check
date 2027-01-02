@@ -1,18 +1,18 @@
 # NBA paper trading report
 
-_Updated 2027-01-02 02:16Z_
+_Updated 2027-01-02 15:12Z_
 
 ## Personas
 
 | persona | bets | settled | staked | pnl | roi |
 |---|---|---|---|---|---|
-| firehose | 23466 | 13687 | 23466.0 | -594.73 | -2.5% |
-| disciplined | 173 | 121 | 173.0 | -2.30 | -1.3% |
-| shopper | 173 | 121 | 173.0 | +13.17 | +7.6% |
-| kelly | 385 | 256 | 174.3 | -99.51 | -57.1% |
-| budget | 173 | 121 | 360.0 | +29.40 | +8.2% |
-| purist | 257 | 176 | 846.6 | +35.66 | +4.2% |
-| sharp | 171 | 117 | 171.0 | +17.47 | +10.2% |
+| firehose | 24326 | 13687 | 24326.0 | -594.73 | -2.4% |
+| disciplined | 178 | 121 | 178.0 | -2.30 | -1.3% |
+| shopper | 178 | 121 | 178.0 | +13.17 | +7.4% |
+| kelly | 397 | 256 | 174.5 | -99.51 | -57.0% |
+| budget | 178 | 121 | 370.0 | +29.40 | +7.9% |
+| purist | 265 | 176 | 879.2 | +35.66 | +4.1% |
+| sharp | 176 | 117 | 176.0 | +17.47 | +9.9% |
 
 Personas show what a strategy would have *felt* like. Only the filter table below, with
 far more bets, can say whether the simulator is real.
@@ -21,10 +21,10 @@ far more bets, can say whether the simulator is real.
 
 | preset | bets | settled | roi | ±2σ | verdict | CLV beat rate |
 |---|---|---|---|---|---|---|
-| Realistic | 21350 | 12379 | -2.0% | 1.8% | negative | 20% (n=16447) |
-| Sharp books | 438 | 260 | -1.5% | 12.2% | indistinguishable from zero | 29% (n=373) |
-| Ladders | 87015 | 51173 | -21.3% | 1.8% | negative | 43% (n=50313) |
-| Everything | 429466 | 254609 | -21.8% | 0.7% | negative | 22% (n=315154) |
+| Realistic | 22118 | 12379 | -2.0% | 1.8% | negative | 20% (n=16447) |
+| Sharp books | 458 | 260 | -1.5% | 12.2% | indistinguishable from zero | 29% (n=373) |
+| Ladders | 89750 | 51173 | -21.3% | 1.8% | negative | 43% (n=50313) |
+| Everything | 437946 | 254609 | -21.8% | 0.7% | negative | 22% (n=315154) |
 
 ## Is the feed's floor/ceiling calibrated?
 

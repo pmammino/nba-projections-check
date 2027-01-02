@@ -1,0 +1,13 @@
+date,persona,slot,player_id,name,team,opp,stat,book,line,side,odds,implied,fair,our_prob,edge,model_edge,p_sharp,n_books,stake_units,scaled_by,bankroll_before,status,actual,pnl_units,close_fair,clv
+2027-01-02,kelly,morning,4387,Shai Gilgeous-Alexander,OKC,UTA,pts,draftkings,49.5,over,1680.0,0.0562,0.0525,0.2001,0.1439,0.1476,,5,0.0146,1.0,0.4871,pending,,,,
+2027-01-02,kelly,morning,4153,Bam Adebayo,MIA,NOP,pts,hardrock,34.5,over,2250.0,0.0426,0.0398,0.1482,0.1056,0.1084,,6,0.0134,1.0,0.4871,pending,,,,
+2027-01-02,kelly,morning,4765,Nickeil Alexander-Walker,ATL,DAL,pts,hardrock,39.5,over,2250.0,0.0426,0.0398,0.1477,0.1051,0.1079,,6,0.0134,1.0,0.4871,pending,,,,
+2027-01-02,kelly,morning,3574,Julius Randle,BKN,GSW,pts,hardrock,39.5,over,2000.0,0.0476,0.0445,0.1627,0.11510000000000001,0.11820000000000001,,6,0.0146,1.0,0.4871,pending,,,,
+2027-01-02,kelly,morning,4383,Miles Bridges,PHX,SAC,ast,draftkings,6.5,over,1820.0,0.0521,0.0487,0.1707,0.11859999999999998,0.122,,3,0.0146,1.0,0.4871,pending,,,,
+2027-01-02,kelly,morning,3612,Nikola Jokic,DEN,NYK,pts,fanduel,39.5,over,1698.0,0.0556,0.052,0.1752,0.1196,0.1232,,6,0.0146,1.0,0.4871,pending,,,,
+2027-01-02,kelly,morning,5355,Evan Mobley,CLE,CHA,pts,draftkings,29.5,over,1820.0,0.0521,0.0487,0.1552,0.1031,0.10650000000000001,,6,0.0132,1.0,0.4871,pending,,,,
+2027-01-02,kelly,morning,3456,Giannis Antetokounmpo,MIA,NOP,pts,hardrock,44.5,over,1750.0,0.0541,0.0506,0.1597,0.1056,0.1091,,6,0.0136,1.0,0.4871,pending,,,,
+2027-01-02,kelly,morning,4777,Zion Williamson,NOP,MIA,pts,draftkings,34.5,over,1480.0,0.0633,0.0592,0.1822,0.1189,0.123,,6,0.0146,1.0,0.4871,pending,,,,
+2027-01-02,kelly,morning,6562,Yaxel Lendeborg,GSW,BKN,reb,draftkings,10.5,over,970.0,0.0935,0.0874,0.2631,0.1696,0.1757,,4,0.0146,1.0,0.4871,pending,,,,
+2027-01-02,kelly,morning,6932,Aday Mara,OKC,UTA,reb,hardrock,14.5,over,1750.0,0.0541,0.0506,0.1497,0.09559999999999999,0.0991,,2,0.0123,1.0,0.4871,pending,,,,
+2027-01-02,kelly,morning,5151,LaMelo Ball,MIN,IND,pts,fanduel,34.5,over,1399.0,0.0667,0.0624,0.1792,0.1125,0.1168,,6,0.0146,1.0,0.4871,pending,,,,
